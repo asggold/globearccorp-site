@@ -12,6 +12,11 @@ export default defineConfig({
   base,
   srcDir: './',
   integrations: [sitemap()],
+  // Old Google Sites addresses, so existing links and search results still work.
+  redirects: {
+    '/globearccorp-homepage': '/',
+    '/blog-posts': '/journal',
+  },
   vite: { plugins: [tailwindcss()], optimizeDeps: { include: ['number-flow'] } },
   image: { responsiveStyles: false },
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
