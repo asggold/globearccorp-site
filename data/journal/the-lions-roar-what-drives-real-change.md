@@ -12,6 +12,13 @@ author:
   image: /images/author-globearc.png
 ---
 
+<figure class="prose-video">
+  <video controls playsinline preload="metadata" poster="/videos/lion-roar-poster.jpg" aria-label="Video of a male lion roaring in tall grass in Kenya">
+    <source src="/videos/lion-roar.mp4" type="video/mp4" />
+  </video>
+  <figcaption>The lion that inspired this post, on safari in Kenya. Turn the sound on.</figcaption>
+</figure>
+
 Every organization faces moments when it must move with decisive clarity, purpose, and confidence, just like a lion’s roar cutting through the savannah. On my recent safari in Kenya, witnessing a lion roar reminded me of the forces that drive operational excellence in BPM and EA:
 
 - **Clarity of Purpose:** A lion roars to define territory, demonstrate strength, and unify its pride. Likewise, clarity in our process models and architectural vision unites teams and sets clear boundaries for action and innovation.
