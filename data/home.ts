@@ -1,120 +1,106 @@
-import { site } from '@/data/site';
+import { site, softwareSite } from '@/data/site';
 
 export const hero = {
-  lines: [{ text: 'GlobeArc Corp.' }, { text: 'before it', accent: 'passes.' }],
-  intro: `${site.name} reads your metrics, tickets and calls, then tells the right person what changed and why.`,
-};
-
-export const logosSection = {
-  label: 'Trusted by teams who would rather hear it first',
+  lines: [{ text: 'Where process' }, { text: 'meets global' }, { text: '', accent: 'vision.' }],
+  intro:
+    'GlobeArc Corp partners with organizations to improve their operations across Business Process Management and Enterprise Architecture. We work alongside your teams to align tools, processes and people.',
 };
 
 export const manifesto = {
   eyebrow: `Why ${site.name}`,
   parts: [
-    { text: 'Your company already knows what is about to go wrong.' },
-    { image: '/images/manifesto-face.jpg' },
-    { text: 'It is buried in a dashboard nobody opened, a ticket marked low,' },
-    { image: '/images/manifesto-city.jpg' },
-    { text: `a call that ended early. ${site.name} listens to all of it` },
-    { image: '/images/manifesto-hand.jpg' },
-    { text: 'and tells you while there is still time to act.' },
+    { text: 'Most transformations do not stall on software.' },
+    { image: '/images/capability-lights.jpg' },
+    { text: 'They stall on messy data, change fatigue and processes nobody can see end to end.' },
+    { image: '/images/gallery-corridor.jpg' },
+    { text: 'We help you see the whole picture' },
+    { image: '/images/about-studio.jpg' },
+    { text: 'and fix what is really holding you back.' },
   ] as ({ text: string } | { image: string })[],
   hint: 'Drag across the line, or tap it',
 };
 
-export const productStory = {
-  title: ['Signal,', 'not noise.'],
-  heroImage: '/images/journal-face.jpg',
-  tiles: [
-    'gallery-corridor',
-    'journal-noise',
-    'gallery-street',
-    'manifesto-city',
-    'gallery-desk',
-    'journal-light',
-    'gallery-tower',
-    'product-reveal',
-    'journal-blur',
-    'gallery-road',
-    'capability-lights',
-    'journal-swirl',
-    'about-city',
-    'gallery-window',
-  ].map((name) => `/images/${name}.jpg`),
-  acts: [
+export const services = {
+  eyebrow: 'Core consulting services',
+  title: 'Where we help.',
+  intro:
+    'Every engagement is shaped around your goals, your teams and the tools you already have. These are the four areas we work in most.',
+  items: [
     {
-      tab: 'Collect',
-      title: 'Every signal, in one place.',
-      body: 'Metrics, tickets, calls and docs stream in from the tools your team already uses.',
-      count: 12480,
-      unit: 'signals today',
+      title: 'Business Process Management',
+      body: 'Map, analyze and improve your end-to-end processes, with the risks and controls built into the process itself.',
+      points: [
+        'Current and future state process models',
+        'Risk and control mapping inside each process',
+        'Process documentation that gets you ready for automation and AI',
+      ],
     },
     {
-      tab: 'Filter',
-      title: 'The noise, filtered out.',
-      body: `${site.name} knows what normal looks like for each number, so routine movement stays quiet.`,
-      count: 37,
-      unit: 'real changes',
+      title: 'Enterprise Architecture Alignment',
+      body: 'Connect strategy to the capabilities, applications and data that deliver it, so every technology investment maps to an outcome.',
+      points: [
+        'Business capability mapping',
+        'Application portfolio analysis and rationalization',
+        'Architecture reporting for mergers and acquisitions',
+      ],
     },
     {
-      tab: 'Flag',
-      title: 'The moment, flagged.',
-      body: 'One change worth acting on, sent to the person who owns it, with the cause attached.',
-      count: 1,
-      unit: 'brief sent',
+      title: 'Business and Operations Analysis',
+      body: 'Find the bottlenecks, handoffs and duplicated effort that slow your operations down, and size the opportunity to fix them.',
+      points: [
+        'Process heatmaps and value stream analysis',
+        'Roles and responsibilities (RACI) models',
+        'Process consolidation across teams, regions and business units',
+      ],
+    },
+    {
+      title: 'Management and Strategic Consulting',
+      body: 'Turn strategy into objectives and measures your teams can own, and keep improvement going after the project ends.',
+      points: [
+        'Strategy deployment, objectives and measures',
+        'Governance and continuous improvement programs',
+        'Process improvement and Six Sigma training programs',
+      ],
     },
   ],
 };
 
-export const capabilities = {
-  title: 'Everything it takes to act first.',
-  detect: {
-    title: 'Spots the shift',
-    body: `Every metric gets its own normal range. ${site.name} flags what breaks it, with the likely cause.`,
-    label: 'Checkout errors 3x',
-  },
-  connect: {
-    title: 'Plugs into your stack',
-    body: 'Billing, CRM, support, product analytics and your warehouse. Read-only, connected in minutes.',
-    image: '/images/capability-lights.jpg',
-  },
-  rank: {
-    title: 'Ranks by impact',
-    body: 'Changes are sorted by what they cost, so the biggest one is always on top.',
-    items: [
-      { title: 'Enterprise renewals slipping', value: '$48k at risk' },
-      { title: 'Checkout errors in Germany', value: '212 orders' },
-      { title: 'Onboarding drop-off on step 3', value: '-9% this week' },
-    ],
-  },
-  brief: {
-    title: 'Writes the brief',
-    body: 'One short message with the cause, the size and an owner. Sent where that person works.',
-    text: 'Checkout errors in Germany tripled after Tuesday’s release. 212 orders failed. Likely cause: the new address check. Suggested owner: Payments.',
-  },
-  privacy: {
-    title: 'Private by default',
-    body: 'SSO, audit logs and field-level redaction. Your data never trains shared models.',
-  },
+export const approach = {
+  eyebrow: 'How we work',
+  title: 'Alongside your teams, not around them.',
+  steps: [
+    {
+      verb: 'Listen',
+      body: 'We start with your goals, your constraints and the people who run the work every day.',
+    },
+    {
+      verb: 'Map',
+      body: 'We document how processes, applications and data really connect today, gaps and workarounds included.',
+    },
+    {
+      verb: 'Improve',
+      body: 'We prioritize the changes with the biggest impact and design them with the teams who will own them.',
+    },
+    {
+      verb: 'Sustain',
+      body: 'We put the governance, measures and training in place so the improvements last.',
+    },
+  ],
 };
 
-export const howItWorks = {
-  title: 'Up and running in an afternoon.',
-  watchHint: 'Drag the line',
+export const softwareBand = {
+  text: 'Looking for our software platform?',
+  link: { label: `Visit ${softwareSite.name}`, href: softwareSite.url },
 };
 
-export const storiesSection = {
-  title: 'Teams that saw it coming.',
-  body: `Freight networks, labs and payment companies use ${site.name} to hear about problems while they are still small.`,
-  cta: { label: 'All customer stories', href: '/customers' },
-};
-
-export const proofSection = {
-  title: 'In their own words.',
+export const latestWriting = {
+  eyebrow: 'From the journal',
+  title: 'Recent thinking.',
+  cta: { label: 'All articles', href: '/journal' },
 };
 
 export const closingCta = {
-  title: 'Catch the next one before it lands.',
-  body: 'Connect your first source in twenty minutes. Free for small teams, no card needed.',
+  title: 'Let’s talk about your next move.',
+  body: 'Tell us where your processes or architecture are holding you back, and we will set up a time to talk.',
+  button: 'Let’s talk',
 };

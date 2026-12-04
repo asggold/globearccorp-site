@@ -1,24 +1,20 @@
 ---
-import Capabilities from '@/components/home/capabilities.astro';
+import Approach from '@/components/home/approach.astro';
 import Hero from '@/components/home/hero.astro';
-import HowItWorks from '@/components/home/how-it-works.astro';
-import Logos from '@/components/home/logos.astro';
+import LatestWriting from '@/components/home/latest-writing.astro';
 import Manifesto from '@/components/home/manifesto.astro';
-import ProductReveal from '@/components/home/product-reveal.astro';
-import Proof from '@/components/home/proof.astro';
-import Stories from '@/components/home/stories.astro';
+import Services from '@/components/home/services.astro';
+import SoftwareBand from '@/components/home/software-band.astro';
 import Cta from '@/components/shared/cta.astro';
 import Layout from '@/layouts/layout.astro';
 ---
 
-<Layout preloader>
+<Layout>
   <Hero />
-  <Logos />
   <Manifesto />
-  <ProductReveal />
-  <Capabilities />
-  <HowItWorks />
-  <Stories />
-  <Proof />
+  <Services />
+  <Approach />
+  <LatestWriting />
+  <SoftwareBand />
   <Cta />
 </Layout>

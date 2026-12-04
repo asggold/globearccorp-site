@@ -1,22 +1,26 @@
 import type { SiteConfig } from '@/interface';
 
 export const site: SiteConfig = {
-  name: 'Kairo',
-  legalName: 'Kairo Labs, Inc.',
-  url: 'https://kairo-astro.vercel.app',
-  title: 'Kairo - Know the moment before it passes',
+  name: 'GlobeArc Corp',
+  legalName: 'GlobeArc Corp',
+  url: 'https://www.globearccorp.com',
+  title: 'GlobeArc Corp | Business Process and Enterprise Architecture Consulting',
   description:
-    'Kairo reads your metrics, tickets and calls, then tells your team what changed, why it matters and who should act.',
-  email: 'hello@kairo.app',
-  careersEmail: 'careers@kairo.app',
-  accent: '#ff5b1f',
+    'GlobeArc Corp is a Virginia consulting firm that helps organizations improve business processes and align enterprise architecture with strategy.',
+  email: 'info@globearccorp.com',
+  phone: { label: '(804) 241-9793', href: 'tel:+18042419793' },
+  hours: '8am to 5pm, Monday through Friday',
+  location: 'Manakin Sabot, VA',
+  license: 'Licensed by the Virginia SCC as "GlobeArc Corp" and holds a Goochland County business license',
+  accent: '#f3932b',
   cta: {
-    primary: { label: 'Start free', href: '/pricing#sales' },
-    secondary: { label: 'Book a demo', href: '/pricing?intent=demo#sales' },
+    primary: { label: 'Request a consultation', href: '/request-consultation' },
+    secondary: { label: 'Our services', href: '/#services' },
   },
-  socials: [
-    { label: 'X', href: 'https://x.com', icon: 'x' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com', icon: 'linkedin' },
-    { label: 'GitHub', href: 'https://github.com', icon: 'github' },
-  ],
+  socials: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/company/globearccorp/', icon: 'linkedin' }],
+};
+
+export const softwareSite = {
+  name: 'GlobeArc Software',
+  url: 'https://globearcsoftware.com',
 };

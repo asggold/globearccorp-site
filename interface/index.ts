@@ -100,7 +100,10 @@ export interface SiteConfig {
   title: string;
   description: string;
   email: string;
-  careersEmail: string;
+  phone: { label: string; href: string };
+  hours: string;
+  location: string;
+  license: string;
   accent: string;
   cta: { primary: Cta; secondary: Cta };
   socials: SocialLink[];

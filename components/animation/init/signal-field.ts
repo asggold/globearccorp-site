@@ -8,8 +8,8 @@ interface Pulse {
   born: number;
 }
 
-const BONE = '235, 233, 226';
-const SIGNAL = '255, 91, 31';
+const BONE = '232, 239, 245';
+const SIGNAL = '243, 147, 43';
 const PULSE_LIFE = 2.8;
 const PULSE_SPEED = 240;
 const REPEL = 170;

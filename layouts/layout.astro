@@ -2,7 +2,6 @@
 import '@/styles/global.css';
 import { Font } from 'astro:assets';
 import Footer from '@/components/shared/layout/footer.astro';
-import Loader from '@/components/shared/layout/loader.astro';
 import Menu from '@/components/shared/layout/menu.astro';
 import Navbar from '@/components/shared/layout/navbar.astro';
 import Transition from '@/components/shared/layout/transition.astro';
@@ -21,7 +20,30 @@ interface Props {
 
 const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, image, preloader = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL(image ?? '/images/og-image.jpg', Astro.site);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const ogImage = new URL(`${base}${image ?? '/images/og-image.jpg'}`, Astro.site);
+const isPreview = base !== '';
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfessionalService',
+  name: site.name,
+  url: site.url,
+  logo: `${site.url}/images/logo-color.png`,
+  image: `${site.url}/images/og-image.jpg`,
+  description: site.description,
+  email: site.email,
+  telephone: '+1-804-241-9793',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Manakin Sabot',
+    addressRegion: 'VA',
+    addressCountry: 'US',
+  },
+  areaServed: 'US',
+  openingHours: 'Mo-Fr 08:00-17:00',
+  knowsAbout: ['Business Process Management', 'Enterprise Architecture', 'Business Analysis', 'Process Improvement'],
+  sameAs: site.socials.map((social) => social.href),
+};
 ---
 
 <!doctype html>
@@ -31,9 +53,12 @@ const ogImage = new URL(image ?? '/images/og-image.jpg', Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#0b0c0b" />
+    <meta name="theme-color" content="#04182b" />
+    {isPreview && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={`${base}/favicon-32.png`} type="image/png" sizes="32x32" />
+    <link rel="icon" href={`${base}/favicon-64.png`} type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:url" content={canonical} />
@@ -47,6 +72,7 @@ const ogImage = new URL(image ?? '/images/og-image.jpg', Astro.site);
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
     <meta name="generator" content={Astro.generator} />
+    <script type="application/ld+json" set:html={JSON.stringify(organization)} />
     <style is:inline set:html={accentVars}></style>
     <Font cssVariable="--font-display-face" preload />
     <Font cssVariable="--font-body-face" preload />
@@ -112,7 +138,6 @@ const ogImage = new URL(image ?? '/images/og-image.jpg', Astro.site);
       class="fixed top-3 left-3 z-[110] -translate-y-24 rounded-full bg-bone px-4 py-2 text-sm text-ink focus:translate-y-0">
       Skip to content
     </a>
-    {preloader && <Loader />}
     <Transition />
     <Navbar />
     <Menu />

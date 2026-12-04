@@ -23,6 +23,15 @@ jobs:
           cache: 'npm'
       - name: Install dependencies
         run: npm install
+      - name: Choose preview or live settings
+        run: |
+          # Until public/CNAME exists, build for the preview address
+          # (asggold.github.io/globearccorp-site) and hide it from search engines.
+          # Once the custom domain is set up, build for www.globearccorp.com.
+          if [ ! -f public/CNAME ]; then
+            echo "SITE_URL=https://asggold.github.io" >> "$GITHUB_ENV"
+            echo "SITE_BASE=/globearccorp-site" >> "$GITHUB_ENV"
+          fi
       - name: Build site
         run: npm run build
       - name: Upload artifact

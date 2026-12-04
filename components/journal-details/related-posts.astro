@@ -2,7 +2,6 @@
 import { journalPage } from '@/data/pages';
 import Media from '@/components/shared/ui/media.astro';
 import type { Post } from '@/utils/collections';
-import { formatDate } from '@/utils/text';
 
 interface Props {
   posts: Post[];
@@ -27,8 +26,6 @@ const { posts } = Astro.props;
           />
           <p class="font-mono text-label text-mute uppercase">
             {post.data.category}
-            <span class="mx-2 text-dim">/</span>
-            {formatDate(post.data.date)}
           </p>
           <h3 class="max-w-[24ch] font-display text-subtitle font-bold text-bone transition-colors duration-500 group-hover:text-signal">
             {post.data.title}

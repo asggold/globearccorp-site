@@ -1,0 +1,23 @@
+---
+import Icon from '@/components/shared/icons/icon.astro';
+import { softwareBand } from '@/data/home';
+---
+
+<section class="shell pb-24 md:pb-32" aria-label="GlobeArc Software">
+  <div
+    class="flex flex-col gap-5 rounded-3xl border border-line bg-ink-2 px-8 py-7 sm:flex-row sm:items-center sm:justify-between md:px-12"
+    data-reveal>
+    <p class="text-lead text-mute">{softwareBand.text}</p>
+    <a
+      href={softwareBand.link.href}
+      target="_blank"
+      rel="noopener"
+      class="group inline-flex items-center gap-3 text-bone transition-colors duration-300 hover:text-signal">
+      {softwareBand.link.label}
+      <span class="btn-icon size-5">
+        <Icon name="arrow-up-right" />
+        <Icon name="arrow-up-right" />
+      </span>
+    </a>
+  </div>
+</section>

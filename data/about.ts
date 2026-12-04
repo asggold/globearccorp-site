@@ -1,64 +1,59 @@
-import { site } from '@/data/site';
-import type { Milestone, Role, TeamMember, Value } from '@/interface';
+import type { Milestone, Value } from '@/interface';
 
 export const milestones: Milestone[] = [
   {
-    year: '2021',
-    title: 'A spreadsheet of missed moments',
-    body: 'Our founders listed every problem their last company found out about too late. The list had 214 rows.',
-    image: '/images/about-city.jpg',
-  },
-  {
-    year: '2022',
-    title: 'The first brief',
-    body: 'Twelve design partners. One Slack message every morning, written by a model and checked by a person.',
+    year: '2002',
+    title: 'Operations, risk and IT service management',
+    body: 'Started in financial services: owned an incident management tool, ran an incident management steering committee and earned a Six Sigma Black Belt.',
     image: '/images/gallery-desk.jpg',
   },
   {
-    year: '2024',
-    title: 'From reports to signals',
-    body: 'We stopped summarising dashboards and started watching the data underneath them, in real time.',
-    image: '/images/about-studio.jpg',
+    year: '2007',
+    title: 'Process improvement consulting',
+    body: 'Consulted across pharma, defense and financial services, including two award-winning implementations for a federal flight test program.',
+    image: '/images/capability-lights.jpg',
   },
   {
-    year: '2026',
-    title: 'Teams on four continents',
-    body: `Freight, energy, health and finance operators now start their day with a ${site.name} brief.`,
+    year: '2013',
+    title: 'Lean Six Sigma leadership',
+    body: 'Consolidated at least 24 separate help desk processes into two or three global ones, then helped a federal agency build its Black Belt training.',
+    image: '/images/step-connect.jpg',
+  },
+  {
+    year: '2016',
+    title: 'Enterprise architecture',
+    body: 'Worked as a solution architect for enterprise architecture platforms, connecting capabilities, applications and strategy.',
     image: '/images/gallery-tower.jpg',
+  },
+  {
+    year: '2018',
+    title: 'Professional services leadership',
+    body: 'Led implementation teams across the Americas, including aligning three business lines of a global manufacturer into a single value stream.',
+    image: '/images/about-city.jpg',
+  },
+  {
+    year: '2025',
+    title: 'GlobeArc Corp',
+    body: 'Founded GlobeArc Corp in Virginia to bring that experience directly to clients.',
+    image: '/images/about-studio.jpg',
   },
 ];
 
 export const values: Value[] = [
   {
-    title: 'Early beats perfect',
-    body: 'A rough signal on Tuesday is worth more than a polished report on Friday. We ship the useful version first.',
+    title: 'Clarity before tools',
+    body: 'Great transformation is less about buying tools and more about preparing your organization to use them well. We start by making the work visible.',
   },
   {
-    title: 'Quiet by default',
-    body: `Every alert costs someone their focus. ${site.name} stays silent unless it has something worth saying.`,
+    title: 'Control the risk',
+    body: 'Eliminating every risk is not realistic. We map where risks live inside each process and make sure the right controls are in place.',
   },
   {
-    title: 'Show the evidence',
-    body: 'No claim without a link to the data behind it. Trust is earned one checkable sentence at a time.',
+    title: 'Build to last',
+    body: 'Quick wins fade. We put governance, measures and training in place so improvements hold up when circumstances change.',
   },
   {
-    title: 'Operators first',
-    body: 'We build for the people who act on the numbers, not the people who admire them.',
+    title: 'Honest about AI',
+    body: 'AI is a tool that supports your people, not a replacement for good data and careful judgment. We help you use it where it adds real value.',
   },
-];
-
-export const team: TeamMember[] = [
-  { name: 'Amara Diallo', role: 'Co-founder, CEO', image: '/images/team-amara.jpg' },
-  { name: 'Jonas Weber', role: 'Co-founder, CTO', image: '/images/team-jonas.jpg' },
-  { name: 'Lin Takahashi', role: 'Head of Design', image: '/images/team-lin.jpg' },
-  { name: 'Rafael Costa', role: 'Head of Machine Learning', image: '/images/team-rafael.jpg' },
-  { name: 'Sade Adeyemi', role: 'Head of Customer Success', image: '/images/team-sade.jpg' },
-  { name: 'Viktor Lind', role: 'Chair, Board of Directors', image: '/images/team-viktor.jpg' },
-];
-
-export const roles: Role[] = [
-  { title: 'Senior Product Engineer', team: 'Engineering', location: 'Remote, Europe' },
-  { title: 'Machine Learning Engineer', team: 'Signals', location: 'Berlin or remote' },
-  { title: 'Product Designer', team: 'Design', location: 'Remote, Americas' },
-  { title: 'Customer Success Lead', team: 'Customers', location: 'London' },
 ];

@@ -6,7 +6,8 @@ import { navLinks } from '@/data/navbar';
 import { site } from '@/data/site';
 import { cn } from '@/utils/cn';
 
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const path = Astro.url.pathname.replace(base, '').replace(/\/$/, '') || '/';
 const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`);
 ---
 
@@ -50,14 +51,7 @@ const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`)
       </ul>
     </nav>
     <div class="pointer-events-auto flex items-center gap-2" data-nav-item>
-      <Button
-        label={site.cta.secondary.label}
-        href={site.cta.secondary.href}
-        variant="outline"
-        icon={false}
-        class="hidden h-11 xl:inline-flex"
-      />
-      <Button label={site.cta.primary.label} href={site.cta.primary.href} class="h-11 max-xs:px-4" />
+      <Button label={site.cta.primary.label} href={site.cta.primary.href} class="hidden h-11 sm:inline-flex" />
       <button
         type="button"
         class="grid size-11 place-items-center rounded-full border border-line bg-ink-2/70 backdrop-blur-xl lg:hidden"

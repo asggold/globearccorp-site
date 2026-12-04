@@ -1,0 +1,64 @@
+---
+import Icon from '@/components/shared/icons/icon.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import { consultationPage as page } from '@/data/pages';
+import { site } from '@/data/site';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+---
+
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+  <PageHero lines={page.hero.lines} intro={page.hero.intro} />
+  <section class="shell pb-28 md:pb-40" aria-label={page.form.title}>
+    <div class="grid grid-cols-1 gap-12 border-t border-line pt-10 lg:grid-cols-12 lg:gap-10">
+      <aside class="lg:col-span-4" data-reveal>
+        <h2 class="font-display text-subtitle font-bold text-bone">{page.contact.title}</h2>
+        <dl class="mt-8 flex flex-col gap-6">
+          <div>
+            <dt class="font-mono text-label text-mute uppercase">Email</dt>
+            <dd class="mt-2">
+              <a href={`mailto:${site.email}`} class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">
+                {site.email}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-mono text-label text-mute uppercase">Phone</dt>
+            <dd class="mt-2">
+              <a href={site.phone.href} class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">
+                {site.phone.label}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-mono text-label text-mute uppercase">{page.contact.hoursLabel}</dt>
+            <dd class="mt-2 text-bone">{site.hours}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-label text-mute uppercase">{page.contact.officeLabel}</dt>
+            <dd class="mt-2 text-bone">{site.location}</dd>
+          </div>
+        </dl>
+      </aside>
+      <div class="lg:col-span-8" data-reveal>
+        <div class="overflow-hidden rounded-3xl border border-line bg-bone">
+          <iframe
+            src={page.form.src}
+            title={page.form.title}
+            class="block h-[1100px] w-full md:h-[960px]"
+            loading="lazy"
+            allowfullscreen
+            style="border: none; max-width: 100%;"></iframe>
+        </div>
+        <a
+          href={page.form.fallbackHref}
+          target="_blank"
+          rel="noopener"
+          class="group mt-5 inline-flex items-center gap-2 text-sm text-mute hover:text-bone">
+          {page.form.fallback}
+          <Icon name="arrow-up-right" class="size-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

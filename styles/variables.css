@@ -1,14 +1,16 @@
 @theme {
-  --color-ink: #0b0c0b;
-  --color-ink-2: #121312;
-  --color-ink-3: #1b1c1a;
-  --color-line: rgb(235 233 226 / 0.12);
-  --color-line-strong: rgb(235 233 226 / 0.24);
-  --color-bone: #ebe9e2;
-  --color-mute: #a3a199;
-  --color-dim: #75736c;
-  --color-signal: #ff5b1f;
-  --color-signal-soft: rgb(255 91 31 / 0.14);
+  --color-ink: #04182b;
+  --color-ink-2: #072238;
+  --color-ink-3: #0b2c47;
+  --color-line: rgb(232 239 245 / 0.12);
+  --color-line-strong: rgb(232 239 245 / 0.24);
+  --color-bone: #e8eff5;
+  --color-mute: #a2b6c7;
+  --color-dim: #6f879b;
+  --color-signal: #f3932b;
+  --color-signal-soft: rgb(243 147 43 / 0.14);
+  --color-sky: #03aee6;
+  --color-teal: #2cc0b6;
 
   --font-display: var(--font-display-face), sans-serif;
   --font-body: var(--font-body-face), sans-serif;

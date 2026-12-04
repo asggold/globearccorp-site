@@ -1,12 +1,17 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, fontProviders } from 'astro/config';
-import { site } from './data/site';
+import sitemap from '@astrojs/sitemap';
+
+// The live site runs at the root of www.globearccorp.com. For a preview on
+// asggold.github.io/globearccorp-site, the deploy workflow sets SITE_URL and SITE_BASE.
+const siteUrl = process.env.SITE_URL || 'https://www.globearccorp.com';
+const base = process.env.SITE_BASE || '/';
 
 export default defineConfig({
-  site: 'https://asggold.github.io',
-  base: '/globearccorp-site',
+  site: siteUrl,
+  base,
   srcDir: './',
-  site: site.url,
+  integrations: [sitemap()],
   vite: { plugins: [tailwindcss()], optimizeDeps: { include: ['number-flow'] } },
   image: { responsiveStyles: false },
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },

@@ -2,40 +2,38 @@ import type { Moment } from '@/interface';
 
 export const moments: Moment[] = [
   {
-    client: 'Halden Freight',
-    label: 'fewer stockouts',
-    value: 34,
-    suffix: '%',
+    client: 'Experience',
+    label: 'years of experience',
+    value: 25,
+    suffix: '+',
+    image: '/images/about-studio.jpg',
+    alt: 'Hands sketching a process on paper around a table',
+  },
+  {
+    client: 'Facilities services',
+    label: 'processes merged into 3',
+    value: 24,
+    suffix: '+',
+    image: '/images/step-connect.jpg',
+    alt: 'Network cables connected in a server rack',
+  },
+  {
+    client: 'Federal flight testing',
+    label: 'award-winning projects',
+    value: 2,
+    image: '/images/gallery-corridor.jpg',
+    alt: 'A long corridor of light and shadow',
+  },
+  {
+    client: 'Global manufacturer',
+    label: 'lines in one value stream',
+    value: 3,
     image: '/images/story-halden.jpg',
-    alt: 'A long, brightly lit warehouse aisle at night',
-  },
-  {
-    client: 'Solvane Energy',
-    label: 'earlier fault warnings',
-    value: 7,
-    suffix: ' days',
-    image: '/images/story-solvane.jpg',
-    alt: 'A field engineer walking past solar panels at sunset',
-  },
-  {
-    client: 'Mirelab',
-    label: 'faster sample turnaround',
-    value: 19,
-    suffix: '%',
-    image: '/images/story-mirelab.jpg',
-    alt: 'Two lab technicians in white coats crossing a red-lit room',
-  },
-  {
-    client: 'Aerowin',
-    label: 'fewer ground delays',
-    value: 23,
-    suffix: '%',
-    image: '/images/story-aerowin.jpg',
-    alt: 'An empty airport walkway striped with light and shadow',
+    alt: 'A long, brightly lit warehouse aisle',
   },
 ];
 
 export const briefPortrait = {
-  image: '/images/step-brief.jpg',
-  alt: 'A person in the dark, face lit by a phone screen',
+  image: '/images/gallery-window.jpg',
+  alt: 'A laptop on a desk by a window at sunset',
 };

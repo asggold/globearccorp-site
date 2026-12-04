@@ -1,29 +1,16 @@
 {
-  "name": "kairo-astro",
+  "name": "globearccorp-site",
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "Kairo: a cinematic, motion-heavy SaaS marketing theme built with Astro, Tailwind CSS 4 and GSAP.",
+  "description": "GlobeArc Corp website, built on the Kairo Astro template.",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/Pixels71/kairo-astro.git"
-  },
-  "keywords": [
-    "astro",
-    "astro-theme",
-    "template",
-    "saas",
-    "landing-page",
-    "gsap",
-    "tailwindcss"
-  ],
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/apply-base.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "check": "astro check",
@@ -31,6 +18,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
+    "@astrojs/sitemap": "^3.7.7",
     "@phosphor-icons/core": "^2.1.1",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.5",

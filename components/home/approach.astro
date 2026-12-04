@@ -1,0 +1,24 @@
+---
+import { approach } from '@/data/home';
+---
+
+<section id="approach" class="scroll-mt-24 border-t border-line" aria-labelledby="approach-title">
+  <div class="shell py-28 md:py-40">
+    <p class="font-mono text-label text-mute uppercase" data-reveal>{approach.eyebrow}</p>
+    <h2 id="approach-title" class="mt-6 max-w-[16ch] font-display text-title font-bold text-bone" data-split>
+      {approach.title}
+    </h2>
+    <ol class="mt-16 grid grid-cols-1 gap-10 sm:grid-cols-2 md:mt-24 lg:grid-cols-4 lg:gap-6">
+      {approach.steps.map((step, i) => (
+        <li class="flex flex-col gap-5 border-t border-line-strong pt-6" data-reveal>
+          <span class="font-mono text-label text-mute uppercase">Step {i + 1}</span>
+          <h3 class="font-display text-[clamp(2rem,3.2vw,3.25rem)] leading-none font-bold tracking-[-0.03em] text-bone">
+            {step.verb}
+            <span class="text-signal">.</span>
+          </h3>
+          <p class="max-w-[32ch] text-mute">{step.body}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

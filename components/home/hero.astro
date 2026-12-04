@@ -24,7 +24,7 @@ const [first] = moments;
       data-moments
       role="group"
       aria-roledescription="slideshow"
-      aria-label="Customer results">
+      aria-label="Highlights from our work">
       <div class="mb-4 flex items-end justify-between gap-4 border-b border-line pb-3" data-intro>
         <div class="min-w-0 overflow-hidden">
           <p class="truncate font-mono text-label text-bone uppercase" data-moment-text="client">
@@ -118,7 +118,8 @@ const [first] = moments;
       {hero.lines.map((line) => (
         <span class="block overflow-hidden pb-[0.06em]" data-hero-line>
           <span class="block">
-            {line.accent ? `${line.text} ` : line.text}
+            {line.text}
+            {line.accent && line.text ? ' ' : ''}
             {line.accent && <span class="text-signal">{line.accent}</span>}
           </span>
         </span>

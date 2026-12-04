@@ -4,7 +4,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { onIntro, releaseIntro } from '@/components/animation/intro';
 import { scrollToTarget } from '@/components/animation/lenis-instance';
-import playLoader from '@/components/animation/loader';
 import { playArrive } from '@/components/animation/page-transition';
 import initSmoothScroll from '@/components/animation/smooth-scroll';
 
@@ -16,8 +15,7 @@ initSmoothScroll();
 for (const module of Object.values(modules)) module.default();
 
 const root = document.documentElement;
-if (root.classList.contains('is-loading')) playLoader(releaseIntro);
-else if (root.classList.contains('is-arriving')) playArrive(releaseIntro);
+if (root.classList.contains('is-arriving')) playArrive(releaseIntro);
 else releaseIntro();
 
 const watchLayout = () => {
