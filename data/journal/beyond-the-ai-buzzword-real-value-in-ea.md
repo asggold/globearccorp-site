@@ -5,6 +5,7 @@ excerpt: "“AI-enabled” is on every feature list. The real question is whethe
 category: AI
 readTime: 1 min read
 cover: /images/journal/beyond-the-ai-buzzword-real-value-in-ea.jpg
+coverAlt: "Pie chart of where AI adds value in enterprise architecture"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

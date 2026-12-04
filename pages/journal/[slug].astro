@@ -5,6 +5,7 @@ import RelatedPosts from '@/components/journal-details/related-posts.astro';
 import Cta from '@/components/shared/cta.astro';
 import Layout from '@/layouts/layout.astro';
 import { getPosts, type Post } from '@/utils/collections';
+import { founder, site } from '@/data/site';
 import { pageTitle } from '@/utils/generate-meta-data';
 
 export async function getStaticPaths() {
@@ -21,9 +22,19 @@ interface Props {
 }
 
 const { post, related } = Astro.props;
+const article = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.title,
+  description: post.data.excerpt,
+  articleSection: post.data.category,
+  author: { '@type': 'Person', name: founder.name, jobTitle: 'Founder' },
+  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+};
 ---
 
 <Layout title={pageTitle(post.data.title)} description={post.data.excerpt}>
+  <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />
   <RelatedPosts posts={related} />

@@ -1,0 +1,16 @@
+---
+import Services from '@/components/home/services.astro';
+import Cta from '@/components/shared/cta.astro';
+import Engagements from '@/components/shared/engagements.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import { servicesPage as page } from '@/data/services';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+---
+
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+  <PageHero lines={page.hero.lines} intro={page.hero.intro} />
+  <Services showHeader={false} />
+  <Engagements />
+  <Cta />
+</Layout>

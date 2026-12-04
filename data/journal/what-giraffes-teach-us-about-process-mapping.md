@@ -5,6 +5,7 @@ excerpt: "A giraffe’s vantage point lets it spot opportunities and threats ear
 category: Process Improvement
 readTime: 1 min read
 cover: /images/journal/what-giraffes-teach-us-about-process-mapping.jpg
+coverAlt: "A giraffe on the savannah in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

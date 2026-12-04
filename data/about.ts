@@ -5,37 +5,37 @@ export const milestones: Milestone[] = [
     year: '2002',
     title: 'Operations, risk and IT service management',
     body: 'Started in financial services: owned an incident management tool, ran an incident management steering committee and earned a Six Sigma Black Belt.',
-    image: '/images/gallery-desk.jpg',
+    image: '/images/photos/timeline-2002.jpg',
   },
   {
     year: '2007',
     title: 'Process improvement consulting',
     body: 'Consulted across pharma, defense and financial services, including two award-winning implementations for a federal flight test program.',
-    image: '/images/capability-lights.jpg',
+    image: '/images/photos/timeline-2007.jpg',
   },
   {
     year: '2013',
     title: 'Lean Six Sigma leadership',
     body: 'Consolidated at least 24 separate help desk processes into two or three global ones, then helped a federal agency build its Black Belt training.',
-    image: '/images/step-connect.jpg',
+    image: '/images/photos/timeline-2013.jpg',
   },
   {
     year: '2016',
     title: 'Enterprise architecture',
     body: 'Worked as a solution architect for enterprise architecture platforms, connecting capabilities, applications and strategy.',
-    image: '/images/gallery-tower.jpg',
+    image: '/images/photos/timeline-2016.jpg',
   },
   {
     year: '2018',
     title: 'Professional services leadership',
     body: 'Led implementation teams across the Americas, including aligning three business lines of a global manufacturer into a single value stream.',
-    image: '/images/about-city.jpg',
+    image: '/images/photos/timeline-2018.jpg',
   },
   {
     year: '2025',
     title: 'GlobeArc Corp',
     body: 'Founded GlobeArc Corp in Virginia to bring that experience directly to clients.',
-    image: '/images/about-studio.jpg',
+    image: '/images/photos/timeline-2025.jpg',
   },
 ];
 

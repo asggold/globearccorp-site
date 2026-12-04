@@ -30,7 +30,7 @@ const posts = (await getPosts()).slice(0, 3);
     <div class="mt-14 grid grid-cols-1 gap-x-6 gap-y-14 md:grid-cols-3">
       {posts.map((post) => (
         <a href={`/journal/${post.id}`} class="group flex flex-col gap-5" data-chip="Read" data-label="Journal">
-          <Media src={post.data.cover} alt="" class="media-zoom aspect-[4/3]" sizes="(min-width: 768px) 30vw, 100vw" />
+          <Media src={post.data.cover} alt={post.data.coverAlt} class="media-zoom aspect-[4/3]" sizes="(min-width: 768px) 30vw, 100vw" />
           <p class="font-mono text-label text-mute uppercase">{post.data.category}</p>
           <h3 class="font-display text-[clamp(1.375rem,1.8vw,1.75rem)] leading-[1.1] font-bold tracking-[-0.02em] text-bone transition-colors duration-500 group-hover:text-signal">
             {post.data.title}

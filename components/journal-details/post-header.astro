@@ -52,7 +52,7 @@ const { post } = Astro.props;
   </div>
   <Media
     src={post.data.cover}
-    alt=""
+    alt={post.data.coverAlt}
     class="mt-14 aspect-[16/9] md:mt-20 md:aspect-[21/9]"
     sizes="100vw"
     parallax={0.2}

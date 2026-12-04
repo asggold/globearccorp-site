@@ -5,6 +5,7 @@ excerpt: "Chelsea’s new ownership chose long-term systems over short-term fixe
 category: Leadership
 readTime: 1 min read
 cover: /images/journal/chelsea-fc-long-game.jpg
+coverAlt: "Alan Goldstein at a Chelsea FC match at Stamford Bridge"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

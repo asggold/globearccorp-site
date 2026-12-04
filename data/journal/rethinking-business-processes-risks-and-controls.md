@@ -5,6 +5,7 @@ excerpt: "Many companies treat risk management and process design as separate di
 category: Risk Management
 readTime: 1 min read
 cover: /images/journal/rethinking-business-processes-risks-and-controls.jpg
+coverAlt: "Illustration of a process flow with risk warnings and a control shield"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

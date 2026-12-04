@@ -5,6 +5,7 @@ excerpt: "AI tools and automation bots are like new team members. They need clea
 category: AI
 readTime: 1 min read
 cover: /images/journal/process-documentation-for-ai-and-automation.jpg
+coverAlt: "A printed process flowchart with a pen"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

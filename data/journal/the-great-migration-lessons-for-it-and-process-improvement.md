@@ -5,6 +5,7 @@ excerpt: "Watching the herd cross crocodile-infested rivers in Kenya is a lesson
 category: Risk Management
 readTime: 1 min read
 cover: /images/journal/the-great-migration-lessons-for-it-and-process-improvement.jpg
+coverAlt: "Wildebeest and zebras during the Great Migration in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

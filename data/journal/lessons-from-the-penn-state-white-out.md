@@ -5,6 +5,7 @@ excerpt: "The Penn State White Out is a masterclass in coordination, shared comm
 category: Leadership
 readTime: 1 min read
 cover: /images/journal/lessons-from-the-penn-state-white-out.jpg
+coverAlt: "Beaver Stadium filled with fans dressed in white for the Penn State White Out"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

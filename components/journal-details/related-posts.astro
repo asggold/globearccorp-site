@@ -20,7 +20,7 @@ const { posts } = Astro.props;
         <a href={`/journal/${post.id}`} class="group flex flex-col gap-5" data-chip="Read" data-label="Journal">
           <Media
             src={post.data.cover}
-            alt=""
+            alt={post.data.coverAlt}
             class={`media-zoom ${i === 0 ? 'aspect-[4/3]' : 'aspect-[4/3] md:mt-24'}`}
             sizes="(min-width: 768px) 45vw, 100vw"
           />

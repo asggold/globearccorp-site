@@ -5,7 +5,8 @@ export const footerGroups: FooterGroup[] = [
   {
     title: 'Consulting',
     links: [
-      { label: 'Services', href: '/#services' },
+      { label: 'Services', href: '/services' },
+      { label: 'Advisory engagements', href: '/services#engagements-title' },
       { label: 'How we work', href: '/#approach' },
       { label: 'Request a consultation', href: site.cta.primary.href },
     ],

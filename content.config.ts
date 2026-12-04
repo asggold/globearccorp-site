@@ -11,6 +11,7 @@ const journal = defineCollection({
     order: z.number(),
     readTime: z.string(),
     cover: z.string(),
+    coverAlt: z.string(),
     author: z.object({ name: z.string(), role: z.string(), image: z.string() }),
     featured: z.boolean().optional(),
   }),

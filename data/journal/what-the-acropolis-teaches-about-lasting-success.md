@@ -5,6 +5,7 @@ excerpt: "Anything built to last, whether a monument or a resilient business, st
 category: Process Improvement
 readTime: 1 min read
 cover: /images/journal/what-the-acropolis-teaches-about-lasting-success.jpg
+coverAlt: "Alan Goldstein in front of the Parthenon on the Acropolis in Athens"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

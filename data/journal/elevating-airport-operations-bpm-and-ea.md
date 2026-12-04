@@ -5,6 +5,7 @@ excerpt: "Airports must balance strict safety and compliance with efficiency and
 category: Enterprise Architecture
 readTime: 1 min read
 cover: /images/journal/elevating-airport-operations-bpm-and-ea.jpg
+coverAlt: "Infographic on optimizing airport operations with BPM and enterprise architecture"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

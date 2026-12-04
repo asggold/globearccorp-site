@@ -5,6 +5,7 @@ excerpt: "Messy data, change fatigue and missing executive buy-in: the hidden bo
 category: Digital Transformation
 readTime: 1 min read
 cover: /images/journal/the-real-bottlenecks-in-digital-transformation.jpg
+coverAlt: "A cheetah hidden in tall grass on safari"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

@@ -8,7 +8,9 @@ The website for GlobeArc Corp (www.globearccorp.com), built with Astro on the MI
 | What | File |
 | --- | --- |
 | Company name, contact details, main buttons | `data/site.ts` |
-| Home page text (hero, services, how we work) | `data/home.ts`, `data/hero.ts` |
+| Home page text (hero, how we work) | `data/home.ts`, `data/hero.ts` |
+| Service pages and advisory engagement types | `data/services.ts` |
+| Homepage and timeline photos (with credits) | `assets/images/photos/` |
 | About page text and career timeline | `data/pages.ts`, `data/about.ts` |
 | Journal articles | `data/journal/*.md` (one file per article; `order: 1` is shown first) |
 | Journal cover images | `assets/images/journal/` (file name matches the article file name) |

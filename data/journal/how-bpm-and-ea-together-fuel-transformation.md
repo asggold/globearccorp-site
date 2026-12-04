@@ -5,6 +5,7 @@ excerpt: "Lasting transformation needs both a blueprint and an execution engine.
 category: Digital Transformation
 readTime: 1 min read
 cover: /images/journal/how-bpm-and-ea-together-fuel-transformation.jpg
+coverAlt: "Infographic of BPM and EA gears driving cost savings, operational excellence and digital transformation"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

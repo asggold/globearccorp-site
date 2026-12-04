@@ -5,6 +5,7 @@ excerpt: "The obvious impacts of a strike are easy to see. The hidden second and
 category: Risk Management
 readTime: 2 min read
 cover: /images/journal/taxi-strikes-hidden-process-and-risk-impacts.jpg
+coverAlt: "Water taxis and a vaporetto on the Grand Canal in Venice"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

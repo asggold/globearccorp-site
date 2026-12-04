@@ -5,6 +5,7 @@ excerpt: "Workforce reductions offer short-term relief. Sustainable success come
 category: Enterprise Architecture
 readTime: 1 min read
 cover: /images/journal/enterprise-architecture-and-process-improvement-navigate-change.jpg
+coverAlt: "Infographic comparing process improvement with layoffs as cost strategies"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

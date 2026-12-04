@@ -115,6 +115,11 @@ const [first] = moments;
     <h1
       id="hero-title"
       class="pointer-events-none relative z-30 order-2 font-display text-hero font-extrabold text-bone lg:order-none lg:col-span-12 lg:col-start-1 lg:row-start-2">
+      <span
+        class="mb-5 block max-w-[52ch] font-mono text-label font-normal tracking-[0.06em] text-mute uppercase md:mb-7"
+        data-intro>
+        {hero.eyebrow}
+      </span>
       {hero.lines.map((line) => (
         <span class="block overflow-hidden pb-[0.06em]" data-hero-line>
           <span class="block">

@@ -1,9 +1,10 @@
 import { site, softwareSite } from '@/data/site';
 
 export const hero = {
+  eyebrow: 'Business process and enterprise architecture consulting in Richmond, Virginia',
   lines: [{ text: 'Where process' }, { text: 'meets global' }, { text: '', accent: 'vision.' }],
   intro:
-    'GlobeArc Corp partners with organizations to improve their operations across Business Process Management and Enterprise Architecture. We work alongside your teams to align tools, processes and people.',
+    'GlobeArc Corp is an advisory firm that helps organizations improve their operations through business process management and enterprise architecture. We work alongside your teams to align tools, processes and people.',
 };
 
 export const manifesto = {
@@ -25,44 +26,6 @@ export const services = {
   title: 'Where we help.',
   intro:
     'Every engagement is shaped around your goals, your teams and the tools you already have. These are the four areas we work in most.',
-  items: [
-    {
-      title: 'Business Process Management',
-      body: 'Map, analyze and improve your end-to-end processes, with the risks and controls built into the process itself.',
-      points: [
-        'Current and future state process models',
-        'Risk and control mapping inside each process',
-        'Process documentation that gets you ready for automation and AI',
-      ],
-    },
-    {
-      title: 'Enterprise Architecture Alignment',
-      body: 'Connect strategy to the capabilities, applications and data that deliver it, so every technology investment maps to an outcome.',
-      points: [
-        'Business capability mapping',
-        'Application portfolio analysis and rationalization',
-        'Architecture reporting for mergers and acquisitions',
-      ],
-    },
-    {
-      title: 'Business and Operations Analysis',
-      body: 'Find the bottlenecks, handoffs and duplicated effort that slow your operations down, and size the opportunity to fix them.',
-      points: [
-        'Process heatmaps and value stream analysis',
-        'Roles and responsibilities (RACI) models',
-        'Process consolidation across teams, regions and business units',
-      ],
-    },
-    {
-      title: 'Management and Strategic Consulting',
-      body: 'Turn strategy into objectives and measures your teams can own, and keep improvement going after the project ends.',
-      points: [
-        'Strategy deployment, objectives and measures',
-        'Governance and continuous improvement programs',
-        'Process improvement and Six Sigma training programs',
-      ],
-    },
-  ],
 };
 
 export const approach = {

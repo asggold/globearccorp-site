@@ -17,7 +17,7 @@ const { post } = Astro.props;
     data-label="Journal">
     <Media
       src={post.data.cover}
-      alt=""
+      alt={post.data.coverAlt}
       class="media-zoom aspect-[4/3] md:col-span-7 md:aspect-[16/11]"
       sizes="(min-width: 768px) 58vw, 100vw"
       priority

@@ -5,6 +5,7 @@ excerpt: "Enterprise and Business Architecture have moved far beyond static mode
 category: Enterprise Architecture
 readTime: 1 min read
 cover: /images/journal/beyond-diagrams-ea-business-transformation.jpg
+coverAlt: "GlobeArc Corp graphic connecting global reach, process optimization and network solutions"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

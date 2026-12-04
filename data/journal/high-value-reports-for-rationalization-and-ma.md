@@ -5,6 +5,7 @@ excerpt: "The right reports can mean the difference between a smooth integration
 category: Enterprise Architecture
 readTime: 3 min read
 cover: /images/journal/high-value-reports-for-rationalization-and-ma.jpg
+coverAlt: "Infographic of M&A benefits: cost optimization, risk reduction, synergy, efficiency and alignment"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

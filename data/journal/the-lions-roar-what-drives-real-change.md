@@ -5,6 +5,7 @@ excerpt: "A lion’s roar on safari in Kenya is a reminder of what drives operat
 category: Leadership
 readTime: 1 min read
 cover: /images/journal/the-lions-roar-what-drives-real-change.jpg
+coverAlt: "A male lion roaring in tall grass in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

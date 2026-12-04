@@ -5,6 +5,7 @@ excerpt: "There is no easy button for getting your architecture into an EA tool.
 category: AI
 readTime: 2 min read
 cover: /images/journal/ai-and-enterprise-architecture-human-effort.jpg
+coverAlt: "Illustration of a person documenting architecture with a checklist and computer"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp

@@ -6,7 +6,7 @@ import Menu from '@/components/shared/layout/menu.astro';
 import Navbar from '@/components/shared/layout/navbar.astro';
 import Transition from '@/components/shared/layout/transition.astro';
 import ViewChip from '@/components/shared/layout/view-chip.astro';
-import { site } from '@/data/site';
+import { founder, site } from '@/data/site';
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE_NAME } from '@/utils/generate-meta-data';
 
 const accentVars = `:root{--color-signal:${site.accent};--color-signal-soft:color-mix(in srgb, ${site.accent} 14%, transparent);}`;
@@ -39,9 +39,28 @@ const organization = {
     addressRegion: 'VA',
     addressCountry: 'US',
   },
-  areaServed: 'US',
+  areaServed: [
+    { '@type': 'City', name: 'Richmond, Virginia' },
+    { '@type': 'State', name: 'Virginia' },
+    { '@type': 'Country', name: 'United States' },
+  ],
+  founder: {
+    '@type': 'Person',
+    name: founder.name,
+    jobTitle: 'Founder',
+    description: `Business process and enterprise architecture consultant. ${founder.credentials.join(' and ')} certified.`,
+  },
   openingHours: 'Mo-Fr 08:00-17:00',
-  knowsAbout: ['Business Process Management', 'Enterprise Architecture', 'Business Analysis', 'Process Improvement'],
+  knowsAbout: [
+    'Business Process Management',
+    'Enterprise Architecture',
+    'Business Capability Mapping',
+    'Application Portfolio Rationalization',
+    'Mergers and Acquisitions Integration',
+    'Process Improvement',
+    'Lean Six Sigma',
+    'Risk and Controls',
+  ],
   sameAs: site.socials.map((social) => social.href),
 };
 ---
