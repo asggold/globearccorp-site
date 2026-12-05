@@ -29,7 +29,9 @@ Articles and talks reflect the views of their authors at the time they were writ
 
 ## Travel partner credit
 
-Some journal posts include a "Travel provided by Journeys Inc." credit. Journeys Inc. is our travel partner and arranged the travel described in those posts. Opinions in those posts are our own.
+Some journal posts include a "Travel provided by Journeys Inc." credit. Journeys Inc. is our travel partner and arranged the travel described in those posts.
+
+**Disclosure:** Journeys Inc. is owned by a member of our founder's family, and our founder is also a part owner of the company. The "Travel partner" link in our footer and the credits on those posts reflect that relationship. Opinions in those posts are our own.
 
 ## GlobeArc Software
 

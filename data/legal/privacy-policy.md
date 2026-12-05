@@ -31,7 +31,8 @@ We do not sell or rent your personal information, and we do not share it with th
 
 We use a small number of trusted providers to run our business. They process information on our behalf and under their own privacy and security terms:
 
-- **Microsoft** hosts our consultation request form (Microsoft Forms) and our business email and files (Microsoft 365).
+- **Microsoft** hosts our consultation request form (Microsoft Forms).
+- **Google** provides the mailbox for our @globearccorp.com email addresses (Gmail).
 - **GitHub** hosts this Site.
 - **Squarespace** manages our domain name and email forwarding.
 

@@ -31,6 +31,7 @@ export const travelPartner = {
   url: 'https://www.journeysinc.com',
   credit: 'Travel provided by',
   footerLabel: 'Travel partner',
+  disclosure: "Disclosure: Journeys Inc. is owned by a member of our founder's family, and our founder is a part owner.",
   logo: '/images/journeys-logo-white.png',
 };
 
