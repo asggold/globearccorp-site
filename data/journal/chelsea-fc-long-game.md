@@ -3,6 +3,7 @@ order: 3
 title: "Chelsea FC’s Long Game: Why Sustainable Success Starts with the Right Process"
 excerpt: "Chelsea’s new ownership chose long-term systems over short-term fixes. Lasting transformation in business works the same way."
 category: Leadership
+travelCredit: true
 readTime: 1 min read
 cover: /images/journal/chelsea-fc-long-game.jpg
 coverAlt: "Alan Goldstein at a Chelsea FC match at Stamford Bridge"
