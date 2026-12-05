@@ -49,3 +49,26 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tell Bing (and other IndexNow search engines) which pages exist, right after each live deploy.
+  # The key file public/fc63a801eb1329c0a91fb3284f70a793.txt proves we own the domain. A failure here never fails the deploy.
+  indexnow:
+    runs-on: ubuntu-latest
+    needs: deploy
+    continue-on-error: true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Submit page list to IndexNow
+        run: |
+          if [ ! -f public/CNAME ]; then echo "Preview build, skipping."; exit 0; fi
+          HOST=www.globearccorp.com
+          KEY=fc63a801eb1329c0a91fb3284f70a793
+          sleep 60  # give GitHub Pages a moment to publish the new files
+          URLS=$(curl -fsSL "https://$HOST/sitemap-0.xml" | grep -o '<loc>[^<]*</loc>' | sed -e 's/<loc>//' -e 's#</loc>##')
+          JSON=$(printf '%s\n' $URLS | jq -R . | jq -s --arg host "$HOST" --arg key "$KEY" \
+            '{host: $host, key: $key, keyLocation: ("https://" + $host + "/" + $key + ".txt"), urlList: .}')
+          echo "Submitting $(printf '%s\n' $URLS | wc -l) URLs"
+          STATUS=$(curl -s -o /dev/null -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$JSON")
+          echo "IndexNow responded with HTTP $STATUS (200 or 202 means accepted)"

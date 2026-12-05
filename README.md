@@ -40,3 +40,7 @@ Every push to `main` builds and deploys the site to GitHub Pages
 ## Legal pages
 
 Privacy Policy, Terms of Service, Cookie Policy, Disclaimer and Security live in `data/legal/*.md` and are rendered by `pages/[legal].astro`. Edit the text and the `updated` date in each file. The footer links come from `legalLinks` in `data/footer.ts`. Security is intentionally left out of the footer and the sitemap; it is listed in `public/.well-known/security.txt`, whose `Expires` date should be renewed each year.
+
+## IndexNow (Bing)
+
+After each live deploy, the `indexnow` job in the deploy workflow sends the sitemap's page list to IndexNow so Bing picks up changes quickly. The key file in `public/` (a 32-character name ending in `.txt`) must stay in place. A failed submission never fails the deploy.
