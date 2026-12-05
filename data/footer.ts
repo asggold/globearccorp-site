@@ -16,6 +16,7 @@ export const footerGroups: FooterGroup[] = [
     links: [
       { label: 'About', href: '/about' },
       { label: 'Journal', href: '/journal' },
+      { label: 'Speaking and press', href: '/speaking' },
       { label: softwareSite.name, href: softwareSite.url },
     ],
   },

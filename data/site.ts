@@ -31,7 +31,7 @@ export const travelPartner = {
   url: 'https://www.journeysinc.com',
   credit: 'Travel provided by',
   footerLabel: 'Travel partner',
-  logo: '',
+  logo: '/images/journeys-logo-white.png',
 };
 
 export const softwareSite = {

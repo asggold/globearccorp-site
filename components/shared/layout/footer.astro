@@ -4,7 +4,7 @@ import PulseUnderline from '@/components/shared/ui/pulse-underline.astro';
 import SignalLine from '@/components/shared/ui/signal-line.astro';
 import TextRoll from '@/components/shared/ui/text-roll.astro';
 import { footerCopy, footerGroups } from '@/data/footer';
-import { site } from '@/data/site';
+import { site, travelPartner } from '@/data/site';
 import { chars } from '@/utils/text';
 
 const word = chars(site.name.toUpperCase()).map((c) => (c === ' ' ? '\u00a0' : c));
@@ -32,14 +32,31 @@ const wordSize = `clamp(3rem, ${Math.min(23, 118 / word.length).toFixed(2)}vw, 2
           <li>{site.hours}</li>
           <li>{site.location}</li>
         </ul>
-        <img
-          src="/images/vcu-alumni-owned-business.png"
-          alt={footerCopy.badgeAlt}
-          width="360"
-          height="210"
-          loading="lazy"
-          class="mt-8 h-auto w-32"
-        />
+        <div class="mt-8 flex flex-wrap items-end gap-8">
+          <img
+            src="/images/vcu-alumni-owned-business.png"
+            alt={footerCopy.badgeAlt}
+            width="360"
+            height="210"
+            loading="lazy"
+            class="h-auto w-32"
+          />
+          <a
+            href={travelPartner.url}
+            target="_blank"
+            rel="noopener"
+            class="group flex flex-col items-start gap-2 text-mute transition-colors duration-300 hover:text-bone">
+            <span class="font-mono text-label uppercase">{travelPartner.footerLabel}</span>
+            <img
+              src={travelPartner.logo}
+              alt={travelPartner.name}
+              width="351"
+              height="292"
+              loading="lazy"
+              class="h-16 w-auto opacity-90 transition-opacity duration-300 group-hover:opacity-100"
+            />
+          </a>
+        </div>
       </div>
       <div class="grid grid-cols-2 gap-10 md:col-span-6 lg:col-span-5 lg:col-start-8 lg:grid-cols-3">
         {footerGroups.map((group) => (
