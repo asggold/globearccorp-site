@@ -3,6 +3,7 @@ order: 8
 title: "See the Whole Picture: What Giraffes Teach Us About Process Mapping"
 excerpt: "A giraffe’s vantage point lets it spot opportunities and threats early. Process mapping gives your organization the same view."
 category: Process Improvement
+travelCredit: true
 readTime: 1 min read
 cover: /images/journal/what-giraffes-teach-us-about-process-mapping.jpg
 coverAlt: "A giraffe on the savannah in Kenya"

@@ -12,6 +12,7 @@ export interface Service {
   includes: { title: string; body: string }[];
   outcomes: string[];
   categories: string[];
+  faqs: { q: string; a: string }[];
 }
 
 export const services: Service[] = [
@@ -59,6 +60,24 @@ export const services: Service[] = [
       'A clear starting point for automation',
     ],
     categories: ['Process Improvement', 'Risk Management'],
+    faqs: [
+      {
+        q: 'What is business process management (BPM)?',
+        a: 'BPM is the discipline of documenting, analyzing, improving and governing the way work flows across an organization. It looks at the whole process from start to finish, across teams and systems, rather than one department at a time.',
+      },
+      {
+        q: 'How long does a process mapping and improvement engagement take?',
+        a: 'It depends on scope. Mapping and improving a single end-to-end process typically takes a few weeks, while a broader program across several processes is planned in phases. We agree on scope and timeline before any work starts.',
+      },
+      {
+        q: 'Do we need special software to get started?',
+        a: 'No. We can start with the tools you already have, from simple flowcharts to an enterprise BPM platform. If a dedicated tool would help, we will tell you why and help you choose, but the method matters more than the tool.',
+      },
+      {
+        q: 'How does process documentation help with automation and AI?',
+        a: 'Automation and AI need clear instructions: the steps, who is responsible and how exceptions are handled. Documented processes show which tasks are ready to automate and which need fixing first, which reduces rework and failed projects.',
+      },
+    ],
   },
   {
     slug: 'enterprise-architecture',
@@ -104,6 +123,24 @@ export const services: Service[] = [
       'An architecture practice leaders rely on',
     ],
     categories: ['Enterprise Architecture', 'Digital Transformation'],
+    faqs: [
+      {
+        q: 'What does enterprise architecture alignment mean?',
+        a: 'It means connecting your business strategy to the capabilities, processes, applications and data that deliver it, so leaders can see how a decision in one area affects the others and where technology money is best spent.',
+      },
+      {
+        q: 'Can you help if we already have an enterprise architecture team?',
+        a: 'Yes. Many engagements support an existing team, for example by setting up capability maps, improving data quality in the architecture repository, or producing the reports leaders need for a specific decision.',
+      },
+      {
+        q: 'How does enterprise architecture help with mergers and acquisitions?',
+        a: 'It gives you a clear view of overlapping capabilities, duplicate applications, data flows and integration risks on both sides, so integration plans are realistic and decisions are made early instead of discovered late.',
+      },
+      {
+        q: 'Do you work with a specific enterprise architecture tool?',
+        a: 'We have worked with a range of enterprise architecture and BPM platforms and are not tied to any one vendor. We work in the tool you have, or help you decide what you need.',
+      },
+    ],
   },
   {
     slug: 'business-operations-analysis',
@@ -149,6 +186,24 @@ export const services: Service[] = [
       'Options to manage cost without losing capability',
     ],
     categories: ['Process Improvement', 'Enterprise Architecture'],
+    faqs: [
+      {
+        q: 'What is a process heatmap?',
+        a: 'A process heatmap is a visual view of your processes, colored by where delays, rework, cost or risk concentrate. It helps leaders see at a glance where improvement will have the biggest impact.',
+      },
+      {
+        q: 'What is a RACI model and why does it matter?',
+        a: 'A RACI model shows who is Responsible, Accountable, Consulted and Informed for each step or decision. Clear ownership reduces handoff delays, duplicated work and decisions that fall through the cracks.',
+      },
+      {
+        q: 'Can you help consolidate processes across regions or business units?',
+        a: 'Yes. We compare how different teams do the same work, agree on a standard way with the people involved, and bring many variations together into a small set of shared or global processes.',
+      },
+      {
+        q: 'What data do you need to start?',
+        a: 'Whatever you already have: process documents, system reports, volumes and cycle times. We combine it with interviews and workshops with the people who do the work, so a lack of perfect data is not a reason to wait.',
+      },
+    ],
   },
   {
     slug: 'management-strategic-consulting',
@@ -194,6 +249,24 @@ export const services: Service[] = [
       'Teams with the skills to keep improving',
     ],
     categories: ['Leadership', 'Digital Transformation'],
+    faqs: [
+      {
+        q: 'What is strategy deployment?',
+        a: 'Strategy deployment is the practice of cascading strategic objectives into team-level objectives and measures, then rolling results back up, so everyone can see how their work contributes to the strategy.',
+      },
+      {
+        q: 'How do you keep improvements going after the project ends?',
+        a: 'We put the governance, measures, review cycles and skills in place before we step back, so ownership sits with your teams rather than with us.',
+      },
+      {
+        q: 'Do you offer process improvement or Six Sigma training?',
+        a: 'Yes. We build training programs around your own processes, tools and examples, from awareness sessions to deeper practitioner programs.',
+      },
+      {
+        q: 'Can GlobeArc Corp provide interim leadership?',
+        a: 'Yes. For a defined period, we can lead a process or architecture function while you build or rebuild your team, then hand it over with a clear plan.',
+      },
+    ],
   },
 ];
 
@@ -248,5 +321,6 @@ export const servicesPage = {
     related: 'Related articles',
     more: 'Learn more',
     other: 'Other services',
+    faq: 'Frequently asked questions',
   },
 };

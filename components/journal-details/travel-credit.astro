@@ -1,0 +1,23 @@
+---
+import { travelPartner } from '@/data/site';
+---
+
+<aside class="shell pb-16 md:pb-24" aria-label={`${travelPartner.credit} ${travelPartner.name}`}>
+  <div class="mx-auto max-w-[68ch] text-lead">
+    <a
+      href={travelPartner.url}
+      target="_blank"
+      rel="noopener"
+      class="group inline-flex items-center gap-4 rounded-2xl border border-line bg-ink-2 px-5 py-4 text-base text-mute transition-colors duration-300 hover:text-bone">
+      {travelPartner.logo && (
+        <img src={travelPartner.logo} alt="" width="120" height="60" class="h-10 w-auto" loading="lazy" decoding="async" />
+      )}
+      <span>
+        {travelPartner.credit}{' '}
+        <span class="text-bone underline decoration-signal underline-offset-4 group-hover:text-signal">
+          {travelPartner.name}
+        </span>
+      </span>
+    </a>
+  </div>
+</aside>

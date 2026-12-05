@@ -26,6 +26,14 @@ export const founder = {
   credentials: ['Six Sigma Black Belt', 'ITIL'],
 };
 
+export const travelPartner = {
+  name: 'Journeys Inc.',
+  url: 'https://www.journeysinc.com',
+  credit: 'Travel provided by',
+  footerLabel: 'Travel partner',
+  logo: '',
+};
+
 export const softwareSite = {
   name: 'GlobeArc Software',
   url: 'https://globearcsoftware.com',

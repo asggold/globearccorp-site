@@ -3,6 +3,7 @@ order: 13
 title: "The Lion’s Roar: What Drives Real Change in Business Processes and Architecture?"
 excerpt: "A lion’s roar on safari in Kenya is a reminder of what drives operational excellence: clarity, leadership, adaptability and improvement."
 category: Leadership
+travelCredit: true
 readTime: 1 min read
 cover: /images/journal/the-lions-roar-what-drives-real-change.jpg
 coverAlt: "A male lion roaring in tall grass in Kenya"

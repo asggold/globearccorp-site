@@ -1,5 +1,6 @@
 ---
 import PostBody from '@/components/journal-details/post-body.astro';
+import TravelCredit from '@/components/journal-details/travel-credit.astro';
 import PostHeader from '@/components/journal-details/post-header.astro';
 import RelatedPosts from '@/components/journal-details/related-posts.astro';
 import Cta from '@/components/shared/cta.astro';
@@ -37,6 +38,7 @@ const article = {
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />
+  {post.data.travelCredit && <TravelCredit />}
   <RelatedPosts posts={related} />
   <Cta />
 </Layout>

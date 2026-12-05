@@ -3,6 +3,7 @@ order: 15
 title: "The Great Migration: Lessons for IT and Process Improvement"
 excerpt: "Watching the herd cross crocodile-infested rivers in Kenya is a lesson in seeing the full landscape before following the latest trend."
 category: Risk Management
+travelCredit: true
 readTime: 1 min read
 cover: /images/journal/the-great-migration-lessons-for-it-and-process-improvement.jpg
 coverAlt: "Wildebeest and zebras during the Great Migration in Kenya"

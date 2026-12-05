@@ -3,6 +3,7 @@ order: 5
 title: "What Taxi Strikes in Italy and Greece Taught Me About Hidden Process and Risk Impacts"
 excerpt: "The obvious impacts of a strike are easy to see. The hidden second and third level impacts are where the real business cost lies."
 category: Risk Management
+travelCredit: true
 readTime: 2 min read
 cover: /images/journal/taxi-strikes-hidden-process-and-risk-impacts.jpg
 coverAlt: "Water taxis and a vaporetto on the Grand Canal in Venice"

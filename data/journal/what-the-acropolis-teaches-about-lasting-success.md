@@ -3,6 +3,7 @@ order: 4
 title: "What the Acropolis Can Teach Us About Building Lasting Success"
 excerpt: "Anything built to last, whether a monument or a resilient business, starts with strong foundations and ongoing maintenance."
 category: Process Improvement
+travelCredit: true
 readTime: 1 min read
 cover: /images/journal/what-the-acropolis-teaches-about-lasting-success.jpg
 coverAlt: "Alan Goldstein in front of the Parthenon on the Acropolis in Athens"
