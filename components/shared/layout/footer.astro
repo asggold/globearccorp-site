@@ -3,7 +3,7 @@ import Icon from '@/components/shared/icons/icon.astro';
 import PulseUnderline from '@/components/shared/ui/pulse-underline.astro';
 import SignalLine from '@/components/shared/ui/signal-line.astro';
 import TextRoll from '@/components/shared/ui/text-roll.astro';
-import { footerCopy, footerGroups } from '@/data/footer';
+import { footerCopy, footerGroups, legalLinks } from '@/data/footer';
 import { site, travelPartner } from '@/data/site';
 import { chars } from '@/utils/text';
 
@@ -101,8 +101,22 @@ const wordSize = `clamp(3rem, ${Math.min(23, 118 / word.length).toFixed(2)}vw, 2
     </div>
 
     <SignalLine class="mt-8 h-20 md:mt-10 md:h-20" spike={0.18} />
-    <div class="flex items-center justify-between gap-6 pt-4 text-sm text-mute">
-      <p class="max-w-[70ch]">{footerCopy.legal}</p>
+    <div class="flex items-end justify-between gap-6 pt-4 text-sm text-mute">
+      <div class="flex max-w-[80ch] flex-col gap-2">
+        <p class="text-bone">{footerCopy.copyright}</p>
+        <nav aria-label={footerCopy.legalNavLabel}>
+          <ul class="flex flex-wrap gap-x-5 gap-y-1">
+            {legalLinks.map((link) => (
+              <li>
+                <a href={link.href} class="underline-offset-4 transition-colors duration-300 hover:text-bone hover:underline">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <p class="text-xs">{footerCopy.license}</p>
+      </div>
       <button
         type="button"
         class="group flex items-center gap-3 text-bone"

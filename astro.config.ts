@@ -11,7 +11,8 @@ export default defineConfig({
   site: siteUrl,
   base,
   srcDir: './',
-  integrations: [sitemap()],
+  // The Security page stays reachable (and is listed in security.txt) but is kept out of the sitemap.
+  integrations: [sitemap({ filter: (page) => !/\/security\/?$/.test(page) })],
   // Old Google Sites addresses, so existing links and search results still work.
   redirects: {
     '/globearccorp-homepage': '/',

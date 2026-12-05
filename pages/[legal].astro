@@ -1,0 +1,32 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import PageHero from '@/components/shared/page-hero.astro';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+
+// Privacy Policy, Terms of Service, Cookie Policy, Disclaimer and Security.
+// Edit the wording in data/legal/*.md; the file name is the page address.
+export async function getStaticPaths() {
+  const pages = await getCollection('legal');
+  return pages.map((page) => ({ params: { legal: page.id }, props: { page } }));
+}
+
+interface Props {
+  page: CollectionEntry<'legal'>;
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+
+<Layout title={pageTitle(page.data.title)} description={page.data.description}>
+  <PageHero lines={page.data.lines} intro={page.data.intro} accent={page.data.lines.length - 1} />
+  <article class="shell pb-24 md:pb-32">
+    <div class="border-t border-line pt-10">
+      <div class="prose-kairo mx-auto" data-reveal>
+        <p class="font-mono text-label text-mute uppercase">Last updated {page.data.updated}</p>
+        <Content />
+      </div>
+    </div>
+  </article>
+</Layout>

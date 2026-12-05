@@ -18,4 +18,17 @@ const journal = defineCollection({
   }),
 });
 
-export const collections = { journal };
+const legal = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './data/legal' }),
+  schema: z.object({
+    title: z.string(),
+    lines: z.array(z.string()),
+    description: z.string(),
+    intro: z.string(),
+    updated: z.string(),
+    order: z.number(),
+    hidden: z.boolean().optional(),
+  }),
+});
+
+export const collections = { journal, legal };

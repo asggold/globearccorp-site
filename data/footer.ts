@@ -1,6 +1,11 @@
 import { site, softwareSite } from '@/data/site';
 import type { FooterGroup } from '@/interface';
 
+// Shows "2026" now and becomes a range (for example "2026–2027") automatically in later years.
+const firstYear = 2026;
+const thisYear = new Date().getFullYear();
+const copyrightYears = thisYear > firstYear ? `${firstYear}–${thisYear}` : `${firstYear}`;
+
 export const footerGroups: FooterGroup[] = [
   {
     title: 'Consulting',
@@ -27,5 +32,15 @@ export const footerCopy = {
   followTitle: 'Follow',
   backToTop: 'Back to top',
   badgeAlt: 'VCU Alumni Owned Business',
-  legal: `© ${new Date().getFullYear()} ${site.legalName}. ${site.license}.`,
+  copyright: `© ${copyrightYears} ${site.legalName}. All rights reserved.`,
+  license: `${site.license}.`,
+  legalNavLabel: 'Legal',
 };
+
+// Footer bottom bar. The Security page is left out on purpose (it is linked from the policies and security.txt).
+export const legalLinks = [
+  { label: 'Privacy Policy', href: '/privacy-policy' },
+  { label: 'Terms of Service', href: '/terms-of-service' },
+  { label: 'Cookie Policy', href: '/cookie-policy' },
+  { label: 'Disclaimer', href: '/disclaimer' },
+];

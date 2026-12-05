@@ -36,3 +36,7 @@ Every push to `main` builds and deploys the site to GitHub Pages
   `https://asggold.github.io/globearccorp-site/` and tells search engines not to index it.
 - **Live mode:** add a `public/CNAME` file containing `www.globearccorp.com` and the site builds for
   the custom domain, with search indexing and a sitemap.
+
+## Legal pages
+
+Privacy Policy, Terms of Service, Cookie Policy, Disclaimer and Security live in `data/legal/*.md` and are rendered by `pages/[legal].astro`. Edit the text and the `updated` date in each file. The footer links come from `legalLinks` in `data/footer.ts`. Security is intentionally left out of the footer and the sitemap; it is listed in `public/.well-known/security.txt`, whose `Expires` date should be renewed each year.
