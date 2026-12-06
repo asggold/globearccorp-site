@@ -20,13 +20,13 @@ export const services: Service[] = [
     slug: 'business-process-management',
     title: 'Business Process Management',
     short:
-      'Map, analyze and improve your end-to-end processes, with the risks and controls built into the process itself.',
+      'Cut delays, rework and risk by mapping and improving your end-to-end processes, with controls built into the process itself.',
     metaTitle: 'Business Process Management Consulting in Richmond, VA',
     metaDescription:
       'Business process management (BPM) consulting from GlobeArc Corp: process mapping, process improvement, risk and control mapping, and process documentation that prepares you for automation and AI.',
     heroLines: ['Business process', 'management.'],
     intro:
-      'Most organizations know their processes could be better. Fewer can see them end to end. We help you map how work really gets done, find what slows it down, and redesign it with the people who run it every day.',
+      'Faster, lower-cost and lower-risk work starts with seeing your processes end to end. We help you map how work really gets done, remove what slows it down, and redesign it with the people who run it every day, so the gains stick.',
     image: '/images/photos/hero-experience.jpg',
     imageAlt: 'A consultant mapping a process on a wall of sticky notes',
     problems: [
@@ -38,26 +38,26 @@ export const services: Service[] = [
     includes: [
       {
         title: 'Process discovery and mapping',
-        body: 'Current state process models built with the teams who do the work, at the level of detail your decisions need.',
+        body: 'A shared, accurate picture of how work gets done today, built with the teams who do it and detailed enough to support real decisions.',
       },
       {
         title: 'Process improvement',
-        body: 'Bottleneck, waste and handoff analysis using Lean and Six Sigma methods, with a future state the teams can actually adopt.',
+        body: 'Shorter cycle times and less rework, using Lean and Six Sigma to remove bottlenecks, waste and handoffs, with a future state the teams can actually adopt.',
       },
       {
         title: 'Risk and control mapping',
-        body: 'Where risks occur in each process step, which controls cover them, and where the gaps are.',
+        body: 'Fewer surprises and audit findings: see where risks occur in each process step, which controls cover them, and where the gaps are.',
       },
       {
         title: 'Automation and AI readiness',
-        body: 'Process documentation that shows which tasks and processes are ready to automate, and what has to be fixed first.',
+        body: 'Automation spending aimed at processes that are ready, with a clear view of what has to be fixed first.',
       },
     ],
     outcomes: [
-      'A shared, end-to-end view of how work flows',
-      'Fewer handoffs, delays and duplicated effort',
-      'Controls mapped to the risks they manage',
-      'A clear starting point for automation',
+      'Faster cycle times with fewer handoffs, delays and duplicated effort',
+      'Lower risk, with controls mapped to the risks they manage',
+      'Processes anyone involved can find, follow and improve',
+      'Automation and AI spending aimed at processes that are ready',
     ],
     categories: ['Process Improvement', 'Risk Management'],
     faqs: [
@@ -83,13 +83,13 @@ export const services: Service[] = [
     slug: 'enterprise-architecture',
     title: 'Enterprise Architecture Alignment',
     short:
-      'Connect strategy to the capabilities, applications and data that deliver it, so every technology investment maps to an outcome.',
+      'Make every technology dollar count by connecting strategy to the capabilities, applications and data that deliver it.',
     metaTitle: 'Enterprise Architecture Consulting in Richmond, VA',
     metaDescription:
       'Enterprise architecture consulting from GlobeArc Corp: business capability mapping, application portfolio rationalization, and architecture reporting for mergers, acquisitions and transformation.',
     heroLines: ['Enterprise', 'architecture.'],
     intro:
-      'Enterprise architecture earns its keep when it connects strategy to execution. We help you build an architecture practice that answers real business questions, from which applications to retire to how two companies should come together.',
+      'Spend less on overlapping technology and more on what moves your strategy. We help you build an architecture practice that answers real business questions, from which applications to retire to how two companies should come together.',
     image: '/images/photos/timeline-2016.jpg',
     imageAlt: 'A consultant drawing a system diagram on a whiteboard',
     problems: [
@@ -101,26 +101,26 @@ export const services: Service[] = [
     includes: [
       {
         title: 'Business capability mapping',
-        body: 'A capability map that shows what your business does, how well it does it, and which systems support it.',
+        body: 'Invest where it matters most, with a capability map that shows what your business does, how well it does it, and which systems support it.',
       },
       {
         title: 'Application portfolio rationalization',
-        body: 'Technical condition, business value and cost for each application, with clear retire, replace or invest decisions.',
+        body: 'Lower licensing and support costs, with clear retire, replace or invest decisions based on each application’s condition, business value and cost.',
       },
       {
         title: 'M&A and integration support',
-        body: 'Capability overlaps, application and data landscapes, and integration readiness reports for mergers, acquisitions and divestitures.',
+        body: 'Faster, lower-risk integrations, with capability overlaps, application and data landscapes, and readiness reports for mergers, acquisitions and divestitures.',
       },
       {
         title: 'Architecture practice setup',
-        body: 'The data, governance and reporting an architecture team needs to stay current and useful, including where AI genuinely helps.',
+        body: 'An architecture practice leaders actually use, with the data, governance and reporting to stay current, including where AI genuinely helps.',
       },
     ],
     outcomes: [
-      'Technology investments mapped to business outcomes',
-      'A smaller, better-understood application portfolio',
+      'Technology spending tied to business outcomes',
+      'Lower costs from a smaller, better-understood application portfolio',
       'Faster, better-informed integration decisions',
-      'An architecture practice leaders rely on',
+      'An architecture practice leaders rely on for decisions',
     ],
     categories: ['Enterprise Architecture', 'Digital Transformation'],
     faqs: [
@@ -146,13 +146,13 @@ export const services: Service[] = [
     slug: 'business-operations-analysis',
     title: 'Business and Operations Analysis',
     short:
-      'Find the bottlenecks, handoffs and duplicated effort that slow your operations down, and size the opportunity to fix them.',
+      'Find where time and money really go, remove bottlenecks and duplicated effort, and know the size of the prize before you invest.',
     metaTitle: 'Business and Operations Analysis Consulting in Richmond, VA',
     metaDescription:
       'Business and operations analysis from GlobeArc Corp: process heatmaps, value stream analysis, RACI models and process consolidation across teams, regions and business units.',
     heroLines: ['Business and', 'operations analysis.'],
     intro:
-      'Before you restructure, reorganize or buy new tools, it pays to know where the time and money actually go. We analyze your operations with the data you have and the people who know the work, then show you where the biggest opportunities are.',
+      'Know where the time and money actually go before you restructure, reorganize or buy new tools. We analyze your operations with the data you have and the people who know the work, then show you where the biggest savings and gains are.',
     image: '/images/photos/timeline-2013.jpg',
     imageAlt: 'A large open-plan operations office',
     problems: [
@@ -164,24 +164,24 @@ export const services: Service[] = [
     includes: [
       {
         title: 'Process heatmaps and value streams',
-        body: 'A visual view of where delays, rework and cost concentrate across your operations.',
+        body: 'See at a glance where delays, rework and cost concentrate, so effort goes where it pays back most.',
       },
       {
         title: 'Roles and responsibilities (RACI)',
-        body: 'Clear ownership for every step and decision, agreed with the teams involved.',
+        body: 'Faster decisions and fewer dropped handoffs, with clear ownership for every step agreed with the teams involved.',
       },
       {
         title: 'Process consolidation',
-        body: 'Bringing variations of the same process together into a smaller set of global or shared processes.',
+        body: 'Lower cost to run and train, by bringing variations of the same process together into a smaller set of global or shared processes.',
       },
       {
         title: 'Opportunity sizing',
-        body: 'The likely impact of each improvement, so you can prioritize with confidence.',
+        body: 'Invest with confidence, knowing the likely impact of each improvement before you commit.',
       },
     ],
     outcomes: [
-      'Fewer process variations to support',
-      'Clear ownership and accountability',
+      'Lower cost to support fewer process variations',
+      'Faster decisions with clear ownership and accountability',
       'A prioritized list of improvements with sized benefits',
       'Options to manage cost without losing capability',
     ],
@@ -209,13 +209,13 @@ export const services: Service[] = [
     slug: 'management-strategic-consulting',
     title: 'Management and Strategic Consulting',
     short:
-      'Turn strategy into objectives and measures your teams can own, and keep improvement going after the project ends.',
+      'Turn strategy into results your teams own, with improvement that keeps paying off after the project ends.',
     metaTitle: 'Management and Strategic Consulting in Richmond, VA',
     metaDescription:
       'Management and strategic consulting from GlobeArc Corp: strategy deployment, objectives and measures, governance, continuous improvement programs and process improvement training.',
     heroLines: ['Management and', 'strategic consulting.'],
     intro:
-      'Strategy only matters if it reaches the work. We help leaders cascade objectives into measures teams can own, set up the governance to keep them on track, and build the skills to keep improving long after we leave.',
+      'Strategy only pays off when it reaches the work. We help leaders cascade objectives into measures teams can own, set up the governance to keep them on track, and build the skills to keep improving long after we leave.',
     image: '/images/photos/timeline-2018.jpg',
     imageAlt: 'A team meeting in a glass-walled conference room',
     problems: [
@@ -227,26 +227,26 @@ export const services: Service[] = [
     includes: [
       {
         title: 'Strategy deployment',
-        body: 'Cascading strategic objectives into team objectives and measures, and rolling results back up.',
+        body: 'Every team sees how its work moves the strategy, with objectives and measures cascaded down and results rolled back up.',
       },
       {
         title: 'Governance and operating rhythm',
-        body: 'Steering committees, decision rights and review cycles that keep work moving.',
+        body: 'Faster decisions, with steering committees, decision rights and review cycles that keep work moving.',
       },
       {
         title: 'Continuous improvement programs',
-        body: 'The structure, measures and habits that keep improvement going year after year.',
+        body: 'Gains that keep growing year after year, with the structure, measures and habits to sustain them.',
       },
       {
         title: 'Training and enablement',
-        body: 'Process improvement and Six Sigma training programs built around your own processes and tools.',
+        body: 'Skills that stay in-house, with process improvement and Six Sigma training built around your own processes and tools.',
       },
     ],
     outcomes: [
       'A clear line of sight from strategy to daily work',
       'Governance that speeds decisions up',
-      'Improvement that lasts beyond the project',
-      'Teams with the skills to keep improving',
+      'Improvement that keeps paying off beyond the project',
+      'Teams with the skills to keep improving without outside help',
     ],
     categories: ['Leadership', 'Digital Transformation'],
     faqs: [
@@ -274,31 +274,31 @@ export const engagements = {
   eyebrow: 'Ways to work together',
   title: 'Advisory engagements.',
   intro:
-    'Every engagement is scoped to what you need. These are the most common ways organizations bring GlobeArc Corp in.',
+    'Every engagement is scoped to the value you need. These are the most common ways organizations bring GlobeArc Corp in.',
   items: [
     {
       title: 'Assessments',
-      body: 'A focused review of a process, an architecture practice or an operation, with findings and priorities.',
+      body: 'Know where your biggest opportunities and risks are, from a focused review of a process, an architecture practice or an operation.',
     },
     {
       title: 'Roadmaps',
-      body: 'A practical, sequenced plan that connects where you are today to where you want to be.',
+      body: 'Spend in the right order, with a practical, sequenced plan from where you are today to where you want to be.',
     },
     {
       title: 'M&A and rationalization support',
-      body: 'Capability, application and process analysis for mergers, acquisitions, divestitures and portfolio cleanup.',
+      body: 'Integrate faster and avoid paying twice, with capability, application and process analysis for mergers, acquisitions, divestitures and portfolio cleanup.',
     },
     {
       title: 'Process mapping and documentation',
-      body: 'Clear, current process documentation your teams, auditors and automation projects can rely on.',
+      body: 'Consistent work and safer changes, from current process documentation your teams, auditors and automation projects can rely on.',
     },
     {
       title: 'Interim and fractional leadership',
-      body: 'Experienced process or architecture leadership for a defined period while you build or rebuild a team.',
+      body: 'Keep critical process or architecture work moving, with experienced leadership for a defined period while you build or rebuild a team.',
     },
     {
       title: 'Training and enablement',
-      body: 'Workshops and programs that build lasting process improvement and architecture skills in your teams.',
+      body: 'Skills that stay with your teams, from workshops and programs in process improvement and architecture.',
     },
   ],
 };
@@ -312,12 +312,12 @@ export const servicesPage = {
   hero: {
     lines: ['Consulting', 'services.'],
     intro:
-      'GlobeArc Corp helps organizations improve how work gets done and connect it to the technology and strategy behind it. Here is where we help, and how we can work together.',
+      'Lower costs, faster delivery, less risk and better decisions, from improving how work gets done and connecting it to the technology and strategy behind it. Here is where we create that value, and how we can work together.',
   },
   labels: {
     problems: 'Sound familiar?',
     includes: 'What we help with',
-    outcomes: 'What you get',
+    outcomes: 'The value you get',
     related: 'Related articles',
     more: 'Learn more',
     other: 'Other services',

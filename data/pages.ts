@@ -25,7 +25,7 @@ export const aboutPage = {
     lines: ['Process first.', 'Then the tools.'],
     accent: 1,
     intro:
-      'GlobeArc Corp is the consulting practice of founder Alan Goldstein, who has spent about 25 years helping organizations improve their business processes and connect them to enterprise architecture. He is a certified Six Sigma Black Belt and ITIL practitioner.',
+      'GlobeArc Corp helps organizations get more value from how they work: lower costs, faster results and decisions leaders can trust. It is the consulting practice of founder Alan Goldstein, who has spent about 25 years improving business processes and connecting them to enterprise architecture. He is a certified Six Sigma Black Belt and ITIL practitioner.',
     image: '/images/about-globearc.jpg',
     imageAlt: 'The GlobeArc Corp logo on a round wall sign',
     facts: [
@@ -36,7 +36,7 @@ export const aboutPage = {
   },
   timeline: {
     title: 'The experience behind it.',
-    body: 'Two decades across operations, process consulting, enterprise architecture and professional services leadership.',
+    body: 'Two decades of delivering results across operations, process consulting, enterprise architecture and professional services leadership.',
   },
   values: { title: 'How we approach the work.' },
   fit: {
@@ -54,7 +54,7 @@ export const consultationPage = {
   hero: {
     lines: ['Let’s talk.'],
     intro:
-      'Tell us a little about your organization and what you are working on. We will follow up to set up a time to talk about tailored services and project pricing.',
+      'Tell us what you want to improve, whether that is cost, speed, risk or better decisions. We will follow up to talk about the value we can deliver, tailored services and project pricing.',
   },
   form: {
     title: 'Consultation request form',

@@ -4,7 +4,7 @@ export const hero = {
   eyebrow: 'Business process and enterprise architecture consulting in Richmond, Virginia',
   lines: [{ text: 'Where process' }, { text: 'meets global' }, { text: '', accent: 'vision.' }],
   intro:
-    'GlobeArc Corp is an advisory firm that helps organizations improve their operations through business process management and enterprise architecture. We work alongside your teams to align tools, processes and people.',
+    'Lower costs, faster results and less risk, from processes your teams can see, own and improve. GlobeArc Corp is a business process management and enterprise architecture advisory firm that works alongside your teams to align tools, processes and people.',
 };
 
 export const manifesto = {
@@ -25,7 +25,7 @@ export const services = {
   eyebrow: 'Core consulting services',
   title: 'Where we help.',
   intro:
-    'Every engagement is shaped around your goals, your teams and the tools you already have. These are the four areas we work in most.',
+    'Every engagement is aimed at a result you can measure: lower cost, faster delivery, less risk or better decisions. These are the four areas where we deliver it most.',
 };
 
 export const approach = {
@@ -34,19 +34,19 @@ export const approach = {
   steps: [
     {
       verb: 'Listen',
-      body: 'We start with your goals, your constraints and the people who run the work every day.',
+      body: 'We start with your goals, your constraints and the people who run the work, so every step is aimed at the results that matter most to you.',
     },
     {
       verb: 'Map',
-      body: 'We document how processes, applications and data really connect today, gaps and workarounds included.',
+      body: 'We show how processes, applications and data really connect today, so you can see where time, money and risk are going.',
     },
     {
       verb: 'Improve',
-      body: 'We prioritize the changes with the biggest impact and design them with the teams who will own them.',
+      body: 'We deliver the biggest gains first and design each change with the teams who will own it.',
     },
     {
       verb: 'Sustain',
-      body: 'We put the governance, measures and training in place so the improvements last.',
+      body: 'We put governance, measures and training in place, so the value keeps growing after we leave.',
     },
   ],
 };
@@ -64,6 +64,6 @@ export const latestWriting = {
 
 export const closingCta = {
   title: 'Let’s talk about your next move.',
-  body: 'Tell us where your processes or architecture are holding you back, and we will set up a time to talk.',
+  body: 'Tell us where your processes or architecture are costing you time, money or opportunity, and we will set up a time to talk about the value we can deliver.',
   button: 'Let’s talk',
 };
