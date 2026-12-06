@@ -1,0 +1,129 @@
+---
+import CaseCard from '@/components/cases/case-card.astro';
+import Icon from '@/components/shared/icons/icon.astro';
+import Cta from '@/components/shared/cta.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import Media from '@/components/shared/ui/media.astro';
+import { caseStudies, caseStudiesPage, type CaseStudy } from '@/data/cases';
+import { industries } from '@/data/industries';
+import { services } from '@/data/services';
+import { founder, site } from '@/data/site';
+import Layout from '@/layouts/layout.astro';
+
+export function getStaticPaths() {
+  return caseStudies.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+
+interface Props {
+  item: CaseStudy;
+}
+
+const { item } = Astro.props;
+const { labels, note } = caseStudiesPage;
+const industry = industries.find((i) => i.id === item.industry);
+const usedServices = services.filter((s) => item.services.includes(s.slug));
+const others = caseStudies.filter((c) => c.slug !== item.slug).slice(0, 2);
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: item.title,
+  description: item.metaDescription,
+  author: { '@type': 'Person', name: founder.name },
+  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+  about: usedServices.map((s) => s.title),
+};
+---
+
+<Layout title={`${item.metaTitle} | ${site.name}`} description={item.metaDescription} image={item.image}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <PageHero lines={item.heroLines} accent={item.heroLines.length - 1}>
+    <div class="md:col-span-6 md:col-start-7 lg:col-span-5 lg:col-start-8" data-intro>
+      <p class="font-mono text-label text-signal uppercase">
+        {item.client}{industry && <span class="text-mute"> · {industry.name}</span>}
+      </p>
+      <p class="mt-4 max-w-[46ch] text-lead text-mute">{item.valueHeadline}</p>
+    </div>
+  </PageHero>
+
+  <section class="shell pb-20 md:pb-28" aria-label={labels.results}>
+    <ul class={`grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 ${item.stats.length > 2 ? 'lg:grid-cols-3' : ''}`}>
+      {item.stats.map((stat) => (
+        <li class="flex flex-col gap-2 bg-ink p-8 md:p-10" data-reveal>
+          <span class="font-display text-[clamp(2.5rem,4vw,3.5rem)] leading-none font-extrabold tracking-[-0.03em] text-signal">{stat.value}</span>
+          <span class="text-mute">{stat.label}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="value-title">
+    <div class="shell grid grid-cols-1 gap-12 py-24 md:py-32 lg:grid-cols-12 lg:gap-10">
+      <div class="lg:col-span-6">
+        <h2 id="value-title" class="font-display text-title font-bold text-bone" data-split>{labels.value}</h2>
+        <ul class="mt-10 flex flex-col gap-5">
+          {item.value.map((v) => (
+            <li class="flex gap-3 text-lead text-bone" data-reveal>
+              <Icon name="check" class="mt-1.5 size-5 shrink-0 text-signal" />
+              {v}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <Media src={item.image} alt={item.imageAlt} class="aspect-[4/3] lg:col-span-5 lg:col-start-8" sizes="(min-width: 1024px) 40vw, 100vw" />
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="challenge-title">
+    <div class="shell grid grid-cols-1 gap-12 py-24 md:py-32 lg:grid-cols-2 lg:gap-16">
+      <div data-reveal>
+        <h2 id="challenge-title" class="font-mono text-label text-mute uppercase">{labels.challenge}</h2>
+        <div class="mt-6 flex flex-col gap-5">
+          {item.challenge.map((p) => <p class="max-w-[56ch] text-lead text-mute">{p}</p>)}
+        </div>
+      </div>
+      <div data-reveal>
+        <h2 class="font-mono text-label text-mute uppercase">{labels.approach}</h2>
+        <ol class="mt-6 flex flex-col gap-5">
+          {item.approach.map((step, i) => (
+            <li class="flex gap-4 text-lead text-mute">
+              <span class="font-mono text-label text-signal">{String(i + 1).padStart(2, '0')}</span>
+              {step}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="services-title">
+    <div class="shell py-20 md:py-28">
+      <h2 id="services-title" class="font-mono text-label text-mute uppercase">{labels.services}</h2>
+      <ul class="mt-6">
+        {usedServices.map((s) => (
+          <li>
+            <a href={`/services/${s.slug}`} class="group flex items-center justify-between gap-6 border-b border-line py-6 font-display text-[clamp(1.5rem,2.6vw,2.5rem)] leading-[1.05] font-bold tracking-[-0.03em] text-bone transition-colors duration-500 hover:text-signal">
+              {s.title}
+              <span class="grid size-10 shrink-0 place-items-center rounded-full border border-line text-bone transition-[background-color,color,rotate] duration-500 group-hover:-rotate-45 group-hover:bg-bone group-hover:text-ink">
+                <Icon name="arrow-right" />
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-10 max-w-[70ch] text-sm text-mute">{note}</p>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="more-title">
+    <div class="shell py-24 md:py-32">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <h2 id="more-title" class="font-display text-title font-bold text-bone" data-split>{labels.more}</h2>
+        <a href="/case-studies" class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">{labels.all}</a>
+      </div>
+      <div class="mt-14 grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
+        {others.map((o) => <CaseCard item={o} compact />)}
+      </div>
+    </div>
+  </section>
+  <Cta />
+</Layout>

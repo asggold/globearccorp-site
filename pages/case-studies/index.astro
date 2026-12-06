@@ -1,0 +1,21 @@
+---
+import CaseCard from '@/components/cases/case-card.astro';
+import Testimonials from '@/components/cases/testimonials.astro';
+import Cta from '@/components/shared/cta.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import { caseStudies, caseStudiesPage as page } from '@/data/cases';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+---
+
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+  <PageHero lines={page.hero.lines} intro={page.hero.intro} accent={1} />
+  <section class="shell pb-24 md:pb-32" aria-label={page.meta.title}>
+    <div class="grid grid-cols-1 gap-x-10 gap-y-20 border-t border-line pt-14 md:grid-cols-2">
+      {caseStudies.map((item) => <CaseCard item={item} />)}
+    </div>
+    <p class="mt-20 max-w-[70ch] text-sm text-mute" data-reveal>{page.note}</p>
+  </section>
+  <Testimonials />
+  <Cta />
+</Layout>

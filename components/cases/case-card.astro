@@ -1,0 +1,30 @@
+---
+import Media from '@/components/shared/ui/media.astro';
+import type { CaseStudy } from '@/data/cases';
+
+interface Props {
+  item: CaseStudy;
+  compact?: boolean;
+}
+
+const { item, compact = false } = Astro.props;
+---
+
+<a href={`/case-studies/${item.slug}`} class="group flex flex-col gap-5" data-chip="Read" data-label="Case study" data-reveal>
+  <Media src={item.image} alt={item.imageAlt} class="media-zoom aspect-[4/3]" sizes="(min-width: 768px) 40vw, 100vw" />
+  <p class="font-mono text-label text-mute uppercase">{item.client}</p>
+  <h3 class="font-display text-[clamp(1.5rem,2vw,2rem)] leading-[1.05] font-bold tracking-[-0.02em] text-bone transition-colors duration-500 group-hover:text-signal">
+    {item.title}
+  </h3>
+  {!compact && <p class="max-w-[52ch] text-mute">{item.valueHeadline}</p>}
+  {!compact && item.stats.length > 0 && (
+    <ul class="flex flex-wrap gap-x-8 gap-y-3 border-t border-line pt-4">
+      {item.stats.map((stat) => (
+        <li class="flex flex-col">
+          <span class="font-display text-[1.75rem] leading-none font-bold text-signal">{stat.value}</span>
+          <span class="mt-1 max-w-[18ch] text-sm text-mute">{stat.label}</span>
+        </li>
+      ))}
+    </ul>
+  )}
+</a>

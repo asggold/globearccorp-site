@@ -322,5 +322,7 @@ export const servicesPage = {
     more: 'Learn more',
     other: 'Other services',
     faq: 'Frequently asked questions',
+    results: 'Results we have delivered',
+    allResults: 'All case studies',
   },
 };

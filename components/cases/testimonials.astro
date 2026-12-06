@@ -1,0 +1,23 @@
+---
+import { testimonials, testimonialsLabel } from '@/data/testimonials';
+---
+
+{testimonials.length > 0 && (
+  <section class="border-t border-line" aria-labelledby="quotes-title">
+    <div class="shell py-24 md:py-32">
+      <h2 id="quotes-title" class="font-display text-title font-bold text-bone" data-split>{testimonialsLabel}</h2>
+      <ul class="mt-14 grid grid-cols-1 gap-10 md:grid-cols-2">
+        {testimonials.map((t) => (
+          <li class="flex flex-col gap-6 border-t border-line-strong pt-8" data-reveal>
+            <blockquote class="text-lead text-bone">“{t.quote}”</blockquote>
+            <p class="text-sm text-mute">
+              <span class="text-bone">{t.name}</span>
+              <br />
+              {t.title}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}

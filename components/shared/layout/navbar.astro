@@ -15,13 +15,13 @@ const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`)
   <div class="shell flex h-20 items-center justify-between gap-6">
     <a
       href="/"
-      class="group pointer-events-auto text-bone"
+      class="group pointer-events-auto shrink-0 text-bone"
       aria-label={`${site.name} home`}
       data-nav-item
       data-label="Home">
       <Logo />
     </a>
-    <nav aria-label="Primary" class="pointer-events-auto hidden lg:block" data-nav-item>
+    <nav aria-label="Primary" class="pointer-events-auto hidden xl:block" data-nav-item>
       <ul
         class="relative flex items-center rounded-full border border-line bg-ink-2/70 p-1 backdrop-blur-xl"
         data-nav-pill>
@@ -54,7 +54,7 @@ const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`)
       <Button label={site.cta.primary.label} href={site.cta.primary.href} class="hidden h-11 sm:inline-flex" />
       <button
         type="button"
-        class="grid size-11 place-items-center rounded-full border border-line bg-ink-2/70 backdrop-blur-xl lg:hidden"
+        class="grid size-11 place-items-center rounded-full border border-line bg-ink-2/70 backdrop-blur-xl xl:hidden"
         aria-expanded="false"
         aria-controls="menu"
         aria-label="Open menu"

@@ -3,6 +3,8 @@ import Icon from '@/components/shared/icons/icon.astro';
 import Cta from '@/components/shared/cta.astro';
 import PageHero from '@/components/shared/page-hero.astro';
 import Media from '@/components/shared/ui/media.astro';
+import CaseCard from '@/components/cases/case-card.astro';
+import { caseStudiesFor } from '@/data/cases';
 import { servicesPage, services, type Service } from '@/data/services';
 import { site } from '@/data/site';
 import Layout from '@/layouts/layout.astro';
@@ -19,6 +21,7 @@ interface Props {
 const { service } = Astro.props;
 const { labels } = servicesPage;
 const related = (await getPosts()).filter((post) => service.categories.includes(post.data.category)).slice(0, 3);
+const cases = caseStudiesFor({ service: service.slug }).slice(0, 2);
 const others = services.filter((item) => item.slug !== service.slug);
 const schema = {
   '@context': 'https://schema.org',
@@ -97,6 +100,20 @@ const faqSchema = {
       </div>
     </div>
   </section>
+
+  {cases.length > 0 && (
+    <section class="border-t border-line" aria-labelledby="results-title">
+      <div class="shell py-24 md:py-32">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <h2 id="results-title" class="font-display text-title font-bold text-bone" data-split>{labels.results}</h2>
+          <a href="/case-studies" class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">{labels.allResults}</a>
+        </div>
+        <div class="mt-14 grid grid-cols-1 gap-x-10 gap-y-14 md:grid-cols-2">
+          {cases.map((c) => <CaseCard item={c} />)}
+        </div>
+      </div>
+    </section>
+  )}
 
   <section class="border-t border-line" aria-labelledby="faq-title">
     <div class="shell grid grid-cols-1 gap-10 py-24 md:py-32 lg:grid-cols-12">
