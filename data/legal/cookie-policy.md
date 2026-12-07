@@ -3,7 +3,7 @@ title: Cookie Policy
 lines: ['Cookie', 'policy.']
 description: GlobeArc Corp's website does not use tracking or advertising cookies. Learn what the Site stores in your browser and which third-party services may set cookies.
 intro: Short version. We do not use tracking or advertising cookies on this Site.
-updated: December 5, 2026
+updated: December 7, 2026
 order: 3
 ---
 
@@ -26,11 +26,12 @@ Cookies are small text files a website stores in your browser. Similar technolog
 Some parts of the Site connect to services run by other companies, which may set their own cookies under their own policies:
 
 - **Microsoft Forms.** The consultation request form on our [Request a consultation](/request-consultation) page is provided by Microsoft and may set cookies needed for the form to work. See the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
+- **MailerLite and Google reCAPTCHA.** The signup form on our white paper page is provided by MailerLite, which loads its own script on that page only, along with Google reCAPTCHA to block spam signups. Both may set cookies needed for the form and the spam check to work. See the [MailerLite Privacy Policy](https://www.mailerlite.com/legal/privacy-policy) and the [Google Privacy Policy](https://policies.google.com/privacy).
 - **Links to other websites.** When you follow a link to LinkedIn, Journeys Inc., GlobeArc Software or another site, that site's cookie policy applies.
 
 ## Managing cookies
 
-You can block or delete cookies in your browser settings. Because we do not set cookies, blocking them will not affect how this Site works. Blocking third-party cookies may stop the embedded Microsoft form from loading. If that happens, use the link on that page to open the form directly or email [info@globearccorp.com](mailto:info@globearccorp.com).
+You can block or delete cookies in your browser settings. Because we do not set cookies, blocking them will not affect how this Site works. Blocking third-party cookies may stop the embedded Microsoft or MailerLite forms from loading. If that happens, use the link on that page to open the form directly or email [info@globearccorp.com](mailto:info@globearccorp.com).
 
 ## Changes to this policy
 

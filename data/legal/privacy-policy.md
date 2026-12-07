@@ -3,7 +3,7 @@ title: Privacy Policy
 lines: ['Privacy', 'policy.']
 description: How GlobeArc Corp collects, uses and protects the information you share through globearccorp.com, email and consultation requests.
 intro: What we collect when you visit this site or contact us, why we collect it, and the choices you have.
-updated: December 5, 2026
+updated: December 7, 2026
 order: 1
 ---
 
@@ -13,6 +13,8 @@ This Privacy Policy explains how GlobeArc Corp ("GlobeArc Corp," "we," "us" or "
 
 **Information you give us.** When you request a consultation, email us or call us, you may share your name, email address, phone number, company, job title and details about your business needs. Please do not send confidential business information through the Site or by email before we have agreed on how it will be protected.
 
+**Information you give us to receive a resource.** When you request a white paper or similar resource, we ask for your first and last name, email address and company. We send a confirmation email first, and we only send the resource after you confirm your address. You can also choose, with a separate optional checkbox, to receive occasional insights from GlobeArc Corp. If you leave it unchecked, we only send the resource you asked for.
+
 **Information collected automatically.** This Site is a static website. It has no user accounts and does not use analytics, advertising or tracking cookies. Like most hosting providers, our host (GitHub Pages) may record basic technical information such as IP addresses, browser type and the pages requested, for security and to keep the service running. See our [Cookie Policy](/cookie-policy) for more detail.
 
 ## How we use your information
@@ -20,6 +22,8 @@ This Privacy Policy explains how GlobeArc Corp ("GlobeArc Corp," "we," "us" or "
 We use the information you share to:
 
 - respond to your questions and consultation requests
+- send you the white papers and other resources you request
+- send occasional insights, only if you opted in
 - schedule calls and prepare proposals
 - deliver and manage consulting engagements you choose to start with us
 - keep business records required for tax, accounting and legal purposes
@@ -35,6 +39,7 @@ We use a small number of trusted providers to run our business. They process inf
 - **Google** provides the mailbox for our @globearccorp.com email addresses (Gmail).
 - **GitHub** hosts this Site.
 - **Squarespace** manages our domain name and email forwarding.
+- **MailerLite** stores resource requests and sends our confirmation and resource emails. Its signup form uses **Google reCAPTCHA** to block automated spam signups.
 
 We may also disclose information if the law requires it, to protect our rights or the safety of others, or as part of a sale or reorganization of our business.
 
@@ -49,7 +54,7 @@ You may ask us to:
 - tell you what personal information we hold about you
 - correct information that is wrong
 - delete your information, unless we must keep it for legal or business record reasons
-- stop contacting you
+- stop contacting you (every email we send also includes an unsubscribe link)
 
 Email [info@globearccorp.com](mailto:info@globearccorp.com) with your request. We will respond within 45 days. Depending on where you live, you may have additional rights under local privacy laws, and we will honor them where they apply.
 

@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { whitePaper } from './data/resources';
 
 // The live site runs at the root of www.globearccorp.com. For a preview on
 // asggold.github.io/globearccorp-site, the deploy workflow sets SITE_URL and SITE_BASE.
@@ -11,8 +12,16 @@ export default defineConfig({
   site: siteUrl,
   base,
   srcDir: './',
-  // The Security page stays reachable (and is listed in security.txt) but is kept out of the sitemap.
-  integrations: [sitemap({ filter: (page) => !/\/security\/?$/.test(page) })],
+  // Kept out of the sitemap: the Security page (listed in security.txt instead), the white paper's
+  // "check your email" page, and the white paper page itself until the MailerLite form is live.
+  integrations: [
+    sitemap({
+      filter: (page) =>
+        !/\/security\/?$/.test(page) &&
+        !/\/check-your-email\/?$/.test(page) &&
+        (whitePaper.live || !page.includes(whitePaper.href)),
+    }),
+  ],
   // Old Google Sites addresses, so existing links and search results still work.
   redirects: {
     '/globearccorp-homepage': '/',
