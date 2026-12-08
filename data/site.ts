@@ -9,7 +9,7 @@ export const site: SiteConfig = {
     'GlobeArc Corp is a Richmond, Virginia consulting and advisory firm for business process management, enterprise architecture, operations analysis and M&A integration support.',
   email: 'info@globearccorp.com',
   phone: { label: '(804) 241-9793', href: 'tel:+18042419793' },
-  hours: '8am to 5pm, Monday through Friday',
+  hours: '8am to 6pm, Monday through Friday',
   location: 'Manakin Sabot, VA',
   license: 'Licensed by the Virginia SCC as "GlobeArc Corp" and holds a Goochland County business license',
   accent: '#f3932b',
