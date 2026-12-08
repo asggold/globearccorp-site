@@ -1,23 +1,37 @@
 ---
-import { testimonials, testimonialsLabel } from '@/data/testimonials';
+import { testimonials, testimonialsLabel, testimonialsSource } from '@/data/testimonials';
+
+interface Props {
+  limit?: number;
+}
+
+const { limit } = Astro.props;
+const items = limit ? testimonials.slice(0, limit) : testimonials;
 ---
 
-{testimonials.length > 0 && (
+{items.length > 0 && (
   <section class="border-t border-line" aria-labelledby="quotes-title">
     <div class="shell py-24 md:py-32">
       <h2 id="quotes-title" class="font-display text-title font-bold text-bone" data-split>{testimonialsLabel}</h2>
-      <ul class="mt-14 grid grid-cols-1 gap-10 md:grid-cols-2">
-        {testimonials.map((t) => (
+      <ul class="mt-14 grid grid-cols-1 gap-x-10 gap-y-12 md:grid-cols-2">
+        {items.map((t) => (
           <li class="flex flex-col gap-6 border-t border-line-strong pt-8" data-reveal>
             <blockquote class="text-lead text-bone">“{t.quote}”</blockquote>
             <p class="text-sm text-mute">
-              <span class="text-bone">{t.name}</span>
-              <br />
-              {t.title}
+              {t.nameApproved ? (
+                <>
+                  <span class="text-bone">{t.name}</span>
+                  <br />
+                  {t.role}
+                </>
+              ) : (
+                <span class="text-bone">{t.role}</span>
+              )}
             </p>
           </li>
         ))}
       </ul>
+      <p class="mt-12 text-xs text-mute">{testimonialsSource}</p>
     </div>
   </section>
 )}
