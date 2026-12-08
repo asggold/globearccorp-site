@@ -15,7 +15,7 @@ www.globearccorp.com is a static website. It has no user accounts, logins, datab
 - All pages are served over HTTPS, and secure connections are enforced.
 - The Site is hosted on GitHub Pages, and changes are published only through a controlled deployment process.
 - Consultation requests are collected through Microsoft Forms rather than stored on this Site.
-- The Site does not use third-party tracking scripts. See our [Cookie Policy](/cookie-policy).
+- The Site does not use advertising or cross-site tracking scripts. Visit statistics come from a cookieless service. See our [Cookie Policy](/cookie-policy).
 
 ## Protecting client information
 

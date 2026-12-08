@@ -156,7 +156,7 @@ const organization = {
     {analytics.cloudflareToken && !isPreview && (
       <script
         is:inline
-        defer
+        type="module"
         src="https://static.cloudflareinsights.com/beacon.min.js"
         data-cf-beacon={JSON.stringify({ token: analytics.cloudflareToken })}
       ></script>

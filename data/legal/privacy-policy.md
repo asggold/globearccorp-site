@@ -3,7 +3,7 @@ title: Privacy Policy
 lines: ['Privacy', 'policy.']
 description: How GlobeArc Corp collects, uses and protects the information you share through globearccorp.com, email and consultation requests.
 intro: What we collect when you visit this site or contact us, why we collect it, and the choices you have.
-updated: December 7, 2026
+updated: December 8, 2026
 order: 1
 ---
 
@@ -15,7 +15,7 @@ This Privacy Policy explains how GlobeArc Corp ("GlobeArc Corp," "we," "us" or "
 
 **Information you give us to receive a resource.** When you request a white paper or similar resource, we ask for your first and last name, email address and company. We send a confirmation email first, and we only send the resource after you confirm your address. You can also choose, with a separate optional checkbox, to receive occasional insights from GlobeArc Corp. If you leave it unchecked, we only send the resource you asked for.
 
-**Information collected automatically.** This Site is a static website. It has no user accounts and does not use analytics, advertising or tracking cookies. Like most hosting providers, our host (GitHub Pages) may record basic technical information such as IP addresses, browser type and the pages requested, for security and to keep the service running. See our [Cookie Policy](/cookie-policy) for more detail.
+**Information collected automatically.** This Site is a static website. It has no user accounts and does not use advertising or tracking cookies. We use Cloudflare Web Analytics, a cookieless service, to count page views and understand which pages are useful. It does not identify individual visitors or follow you across websites. Like most hosting providers, our host (GitHub Pages) may record basic technical information such as IP addresses, browser type and the pages requested, for security and to keep the service running. See our [Cookie Policy](/cookie-policy) for more detail.
 
 ## How we use your information
 
@@ -38,6 +38,7 @@ We use a small number of trusted providers to run our business. They process inf
 - **Microsoft** hosts our consultation request form (Microsoft Forms).
 - **Google** provides the mailbox for our @globearccorp.com email addresses (Gmail).
 - **GitHub** hosts this Site.
+- **Cloudflare** provides cookieless visit statistics for this Site.
 - **Squarespace** manages our domain name and email forwarding.
 - **MailerLite** stores resource requests and sends our confirmation and resource emails. Its signup form uses **Google reCAPTCHA** to block automated spam signups.
 

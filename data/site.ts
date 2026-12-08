@@ -44,5 +44,5 @@ export const softwareSite = {
 // Cloudflare > Analytics & Logs > Web Analytics to switch it on. Empty = off.
 // When switching it on, also update data/legal/cookie-policy.md and privacy-policy.md.
 export const analytics = {
-  cloudflareToken: '',
+  cloudflareToken: '2986f7c81ebd4434a56f79552106a13c',
 };
