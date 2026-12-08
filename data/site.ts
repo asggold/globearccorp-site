@@ -35,6 +35,19 @@ export const travelPartner = {
   logo: '/images/journeys-logo-white.png',
 };
 
+// Public-sector purchasing. Paste the eVA vendor number (starts with "VS")
+// into vendorId to show it on the site. Empty = show "Registered" only.
+export const procurement = {
+  eva: {
+    name: 'eVA',
+    vendorId: '',
+    url: 'https://eva.virginia.gov',
+    heading: 'Buying for a Virginia public body?',
+    body: 'GlobeArc Corp is a registered vendor in eVA, Virginia’s procurement system. State agencies, localities and public universities can contract with us through the process they already use, with no new vendor setup.',
+    contactLabel: 'eVA vendor',
+  },
+};
+
 export const softwareSite = {
   name: 'GlobeArc Software',
   url: 'https://globearcsoftware.com',

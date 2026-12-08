@@ -2,7 +2,7 @@
 import Icon from '@/components/shared/icons/icon.astro';
 import PageHero from '@/components/shared/page-hero.astro';
 import { consultationPage as page } from '@/data/pages';
-import { site } from '@/data/site';
+import { procurement, site } from '@/data/site';
 import Layout from '@/layouts/layout.astro';
 import { pageTitle } from '@/utils/generate-meta-data';
 ---
@@ -37,6 +37,13 @@ import { pageTitle } from '@/utils/generate-meta-data';
           <div>
             <dt class="font-mono text-label text-mute uppercase">{page.contact.officeLabel}</dt>
             <dd class="mt-2 text-bone">{site.location}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-label text-mute uppercase">{procurement.eva.contactLabel}</dt>
+            <dd class="mt-2 text-bone">
+              {procurement.eva.vendorId ? procurement.eva.vendorId : 'Registered in Virginia eVA'}
+              <span class="mt-1 block text-sm text-mute">Virginia public bodies can buy from us through eVA.</span>
+            </dd>
           </div>
         </dl>
       </aside>

@@ -5,6 +5,7 @@ import Icon from '@/components/shared/icons/icon.astro';
 import Cta from '@/components/shared/cta.astro';
 import PageHero from '@/components/shared/page-hero.astro';
 import { caseStudiesFor } from '@/data/cases';
+import EvaNote from '@/components/shared/eva-note.astro';
 import { industries, roles, whoWeHelpPage as page } from '@/data/industries';
 import { services } from '@/data/services';
 import Layout from '@/layouts/layout.astro';
@@ -75,6 +76,7 @@ const serviceTitle = (slug: string) => services.find((s) => s.slug === slug)?.ti
                 </li>
               ))}
             </ul>
+            {ind.id === 'public-sector' && <EvaNote class="mt-12" />}
           </div>
           <div class="flex flex-col gap-14 lg:col-span-5 lg:col-start-8">
             {cases.map((c) => (
