@@ -12,6 +12,7 @@ const { showHeader = true } = Astro.props;
 ---
 
 <section id="services" class="shell scroll-mt-24 py-28 md:py-40" aria-labelledby={showHeader ? 'services-title' : undefined} aria-label={showHeader ? undefined : 'Services'}>
+  {!showHeader && <h2 class="sr-only">Services</h2>}
   {showHeader && (
     <div class="grid grid-cols-1 gap-8 md:grid-cols-12 md:items-end">
       <div class="md:col-span-7">

@@ -6,7 +6,7 @@ import Menu from '@/components/shared/layout/menu.astro';
 import Navbar from '@/components/shared/layout/navbar.astro';
 import Transition from '@/components/shared/layout/transition.astro';
 import ViewChip from '@/components/shared/layout/view-chip.astro';
-import { founder, site } from '@/data/site';
+import { analytics, founder, site } from '@/data/site';
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE_NAME } from '@/utils/generate-meta-data';
 
 const accentVars = `:root{--color-signal:${site.accent};--color-signal-soft:color-mix(in srgb, ${site.accent} 14%, transparent);}`;
@@ -153,6 +153,14 @@ const organization = {
       }
     </style>
     <slot name="head" />
+    {analytics.cloudflareToken && !isPreview && (
+      <script
+        is:inline
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: analytics.cloudflareToken })}
+      ></script>
+    )}
   </head>
   <body>
     <a

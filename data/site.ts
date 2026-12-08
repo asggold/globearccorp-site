@@ -39,3 +39,10 @@ export const softwareSite = {
   name: 'GlobeArc Software',
   url: 'https://globearcsoftware.com',
 };
+
+// Cloudflare Web Analytics (cookieless). Paste the site token from
+// Cloudflare > Analytics & Logs > Web Analytics to switch it on. Empty = off.
+// When switching it on, also update data/legal/cookie-policy.md and privacy-policy.md.
+export const analytics = {
+  cloudflareToken: '',
+};
