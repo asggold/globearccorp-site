@@ -1,7 +1,7 @@
 ---
 order: 11
 title: "High-Value Reports for Rationalization and M&A in Enterprise Architecture"
-excerpt: "The right reports can mean the difference between a smooth integration and unexpected roadblocks. Here are five that deliver the most value."
+excerpt: "Five reports that help you avoid integration surprises, lower costs and make faster, better decisions during rationalization and M&A."
 category: Enterprise Architecture
 readTime: 3 min read
 cover: /images/journal/high-value-reports-for-rationalization-and-ma.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how enterprise architecture supports faster, lower-risk integrations"
+relatedHref: "/services/enterprise-architecture"
 ---
 
 When navigating a major Rationalization or M&A, the right reports can mean the difference between a smooth integration and unexpected roadblocks in both Rationalization initiatives and Mergers & Acquisitions (M&A). Having a clear understanding of the current technology and process landscape is essential for making effective decisions. The most useful insights often come from targeted reports that combine perspectives from Enterprise Architecture (EA) and Business Process Modeling (BPM). These tools help decision-makers see beyond daily operations and anticipate the impacts of integration, consolidation, or transformation.

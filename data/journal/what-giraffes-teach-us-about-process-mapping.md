@@ -1,7 +1,7 @@
 ---
 order: 8
 title: "See the Whole Picture: What Giraffes Teach Us About Process Mapping"
-excerpt: "A giraffe’s vantage point lets it spot opportunities and threats early. Process mapping gives your organization the same view."
+excerpt: "How process mapping gives you a giraffe’s-eye view to spot problems and opportunities early, even if you are not a process expert."
 category: Process Improvement
 travelCredit: true
 readTime: 1 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how mapping 24+ help desk processes led to faster incident resolution"
+relatedHref: "/case-studies/help-desk-process-consolidation"
 ---
 
 Ever notice how a giraffe’s vantage point lets it see across the savannah, spotting opportunities and threats long before others do? That’s the same edge business analysts and process improvement leaders can bring to your organizations.

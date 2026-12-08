@@ -1,7 +1,7 @@
 ---
 order: 12
 title: "Leveraging Enterprise Architecture and Process Improvement to Navigate Change"
-excerpt: "Workforce reductions offer short-term relief. Sustainable success comes from process optimization guided by Enterprise Architecture insight."
+excerpt: "Before cutting headcount, learn how process and architecture insight can lower costs without hurting productivity or resilience."
 category: Enterprise Architecture
 readTime: 1 min read
 cover: /images/journal/enterprise-architecture-and-process-improvement-navigate-change.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Find where time and money really go before you restructure"
+relatedHref: "/services/business-operations-analysis"
 ---
 
 In today’s complex business environment, companies face ongoing pressures from tariffs, shifting demand, and economic uncertainty. While workforce reductions have been a visible response in many industries, the key to sustainable success lies deeper in process optimization and leveraging insights from Enterprise Architecture reporting.

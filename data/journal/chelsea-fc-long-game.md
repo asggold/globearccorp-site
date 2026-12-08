@@ -1,7 +1,7 @@
 ---
 order: 3
 title: "Chelsea FC’s Long Game: Why Sustainable Success Starts with the Right Process"
-excerpt: "Chelsea’s new ownership chose long-term systems over short-term fixes. Lasting transformation in business works the same way."
+excerpt: "Why lasting results come from building the right systems and processes instead of quick fixes, and what that means for your organization."
 category: Leadership
 travelCredit: true
 readTime: 1 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how a global manufacturer built one value stream that cut costs and adapted fast during COVID"
+relatedHref: "/case-studies/manufacturing-value-stream-alignment"
 ---
 
 When Chelsea FC’s new ownership group took over just a few years ago, they inherited a club with an incredible history but also real challenges. The transition could have stalled momentum, but instead the organization doubled down on building for the future by investing in young talent, reshaping leadership, and committing to long-term strategy rather than chasing short-term fixes.

@@ -1,7 +1,7 @@
 ---
 order: 13
 title: "The Lion’s Roar: What Drives Real Change in Business Processes and Architecture?"
-excerpt: "A lion’s roar on safari in Kenya is a reminder of what drives operational excellence: clarity, leadership, adaptability and improvement."
+excerpt: "What a lion’s roar on safari teaches about the clarity, leadership and adaptability that drive real change in processes and architecture."
 category: Leadership
 travelCredit: true
 readTime: 1 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Turn strategy into results your teams own"
+relatedHref: "/services/management-strategic-consulting"
 ---
 
 <figure class="prose-video">

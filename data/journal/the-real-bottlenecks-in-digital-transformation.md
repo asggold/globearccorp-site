@@ -1,7 +1,7 @@
 ---
 order: 6
 title: "Nobody Talks About This: The Real Bottlenecks in Digital Transformation"
-excerpt: "Messy data, change fatigue and missing executive buy-in: the hidden bottlenecks I see stall transformation again and again."
+excerpt: "The hidden bottlenecks that stall digital transformation, from messy data to change fatigue, and how to clear them before they cost you."
 category: Digital Transformation
 readTime: 1 min read
 cover: /images/journal/the-real-bottlenecks-in-digital-transformation.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Get the free white paper on knowing what is ready before you spend"
+relatedHref: "/resources/ai-readiness-white-paper"
 ---
 
 Everyone is talking about new technologies, AI, and automation but few discuss the real challenges stalling progress. Most digital transformation efforts slow down not because of software, but because of the “hidden bottlenecks” nobody wants to address.

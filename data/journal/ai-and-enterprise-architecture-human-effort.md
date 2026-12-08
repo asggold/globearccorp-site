@@ -1,7 +1,7 @@
 ---
 order: 7
 title: "AI and Enterprise Architecture: Why Human Effort Still Powers Your EA Foundation"
-excerpt: "There is no easy button for getting your architecture into an EA tool. AI adds the most value once your data is in good shape."
+excerpt: "Learn why getting your architecture data in shape comes first, and how to make AI pay off in your EA practice once it is."
 category: AI
 readTime: 2 min read
 cover: /images/journal/ai-and-enterprise-architecture-human-effort.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how a readiness review kept automation spend on the processes that pay off"
+relatedHref: "/case-studies/biopharma-automation-readiness"
 ---
 
 With all the discussions around companies pushing everything towards AI, we need to realize there is no real “easy button” for using AI to get your company’s architecture into your Enterprise Architecture (EA) tool. AI tools are transforming EA by helping with analysis, planning, and generating reports once your architecture data is ready, but the real work starts much earlier when getting the information into your EA tool in the first place.

@@ -1,7 +1,7 @@
 ---
 order: 9
 title: "Why Process Documentation Is Your Secret Weapon for AI and Automation Readiness"
-excerpt: "AI tools and automation bots are like new team members. They need clear, up-to-date process documentation to do the job."
+excerpt: "Why clear, current process documentation is the fastest way to get value from AI and automation, and how to start even if yours is basic."
 category: AI
 readTime: 1 min read
 cover: /images/journal/process-documentation-for-ai-and-automation.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how process standards made documentation faster and kept processes current"
+relatedHref: "/case-studies/process-modeling-standards-financial-services"
 ---
 
 AI and automation are transforming how we run our businesses. Even the most advanced technology can’t work magic without something foundational. It needs clear, up-to-date, process documentation.

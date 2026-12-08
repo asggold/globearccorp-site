@@ -2,6 +2,7 @@
 import PostBody from '@/components/journal-details/post-body.astro';
 import TravelCredit from '@/components/journal-details/travel-credit.astro';
 import PostHeader from '@/components/journal-details/post-header.astro';
+import PutIntoPractice from '@/components/journal-details/put-into-practice.astro';
 import RelatedPosts from '@/components/journal-details/related-posts.astro';
 import Cta from '@/components/shared/cta.astro';
 import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
@@ -39,6 +40,7 @@ const article = {
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />
+  <PutIntoPractice post={post} />
   {['process-documentation-for-ai-and-automation', 'ai-and-enterprise-architecture-human-effort', 'beyond-the-ai-buzzword-real-value-in-ea'].includes(post.id) && <WhitePaperCallout />}
   {post.data.travelCredit && <TravelCredit />}
   <RelatedPosts posts={related} />

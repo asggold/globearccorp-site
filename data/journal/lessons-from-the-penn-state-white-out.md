@@ -1,7 +1,7 @@
 ---
 order: 2
 title: "Lessons from the Penn State White Out: What Coordinated Team Effort Teaches Us About Business Success"
-excerpt: "The Penn State White Out is a masterclass in coordination, shared commitment and branding, with clear lessons for business."
+excerpt: "What a packed stadium moving in sync teaches about coordination, shared commitment and turning a vision into results."
 category: Leadership
 readTime: 1 min read
 cover: /images/journal/lessons-from-the-penn-state-white-out.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how strategy reaches the work when every team knows its part"
+relatedHref: "/services/management-strategic-consulting"
 ---
 
 The Penn State White Out is more than just a football game, it’s a masterclass in coordination, shared commitment, and branding. Although the output of the game itself was not what I was hoping for, the day from ESPN’s College Game Day to the Penn State White Out was amazing. The sea of fans dressed head-to-toe in white, the white pom-poms, and the white fireworks, creates an atmosphere unlike any other, a visual symbol of unity designed to intimidate opponents and energize the home team.

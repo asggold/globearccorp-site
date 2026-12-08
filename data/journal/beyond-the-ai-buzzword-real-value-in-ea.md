@@ -1,7 +1,7 @@
 ---
 order: 16
 title: "Beyond the AI Buzzword: What Real Value Looks Like in Enterprise Architecture"
-excerpt: "“AI-enabled” is on every feature list. The real question is whether those capabilities add value to your work or just check a box."
+excerpt: "A practical test for telling AI features that make your architecture work faster and better from the ones that just check a box."
 category: AI
 readTime: 1 min read
 cover: /images/journal/beyond-the-ai-buzzword-real-value-in-ea.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See where AI and automation were worth the investment in a 250+ process review"
+relatedHref: "/case-studies/biopharma-automation-readiness"
 ---
 
 In today’s tech landscape, “AI-enabled” has become the feature du jour across enterprise tools. Yet beneath the marketing hype, a critical question emerges: Are these AI capabilities genuinely adding value to your workflow, or simply checking a box on a feature list?

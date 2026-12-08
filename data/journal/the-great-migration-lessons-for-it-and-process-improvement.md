@@ -1,7 +1,7 @@
 ---
 order: 15
 title: "The Great Migration: Lessons for IT and Process Improvement"
-excerpt: "Watching the herd cross crocodile-infested rivers in Kenya is a lesson in seeing the full landscape before following the latest trend."
+excerpt: "Lessons from Kenya’s Great Migration on seeing the full landscape before you follow the latest IT trend, so you avoid costly missteps."
 category: Risk Management
 travelCredit: true
 readTime: 1 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how checking readiness first kept a company from automating the wrong things"
+relatedHref: "/case-studies/biopharma-automation-readiness"
 ---
 
 I just returned from a family safari in Kenya, where we witnessed the incredible Great Migration. Watching thousands of wildebeest and zebra cross crocodile-infested rivers, I was struck by how many simply followed the herd, often unaware of the lurking risks. This reminded me of organizations that frequently redesign processes to follow the latest regulatory trend, sometimes losing sight of existing risks that haven’t gone away.

@@ -1,7 +1,7 @@
 ---
 order: 17
 title: "Rethinking Business Processes: Integrating Risks and Controls"
-excerpt: "Many companies treat risk management and process design as separate disciplines. Mapping risks and controls inside each process changes that."
+excerpt: "How mapping risks and controls inside each process reduces surprises and makes your operations more resilient to change."
 category: Risk Management
 readTime: 1 min read
 cover: /images/journal/rethinking-business-processes-risks-and-controls.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Explore risk and control mapping inside your own processes"
+relatedHref: "/services/business-process-management"
 ---
 
 After 25 years of working with organizations to review and improve their business processes, one pattern stands out: many companies treat risk management and process design as separate disciplines. While most organizations have systems to flag and manage risks, and build complex process maps with decision gateways, these efforts often focus only on today’s known challenges.

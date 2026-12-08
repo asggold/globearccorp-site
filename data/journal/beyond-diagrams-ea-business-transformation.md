@@ -1,7 +1,7 @@
 ---
 order: 1
 title: "Beyond Diagrams: How Enterprise and Business Architecture Drive Real Business Transformation"
-excerpt: "Enterprise and Business Architecture have moved far beyond static models. Their real power is connecting strategy with execution."
+excerpt: "See how to turn enterprise and business architecture from static diagrams into a practice that links strategy to execution and keeps delivering value."
 category: Enterprise Architecture
 readTime: 1 min read
 cover: /images/journal/beyond-diagrams-ea-business-transformation.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Explore how enterprise architecture connects your strategy to execution"
+relatedHref: "/services/enterprise-architecture"
 ---
 
 Enterprise Architecture (EA) and Business Architecture have moved far beyond static models and tedious documentation. Today, their true power lies in enabling organizations to connect strategy with execution through clear process visibility, alignment of teams, and adaptive governance.

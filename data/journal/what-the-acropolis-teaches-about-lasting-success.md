@@ -1,7 +1,7 @@
 ---
 order: 4
 title: "What the Acropolis Can Teach Us About Building Lasting Success"
-excerpt: "Anything built to last, whether a monument or a resilient business, starts with strong foundations and ongoing maintenance."
+excerpt: "What the Acropolis teaches about building processes that last: strong foundations and steady upkeep that keep paying off."
 category: Process Improvement
 travelCredit: true
 readTime: 1 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "See how a 6-month review standard keeps processes current"
+relatedHref: "/case-studies/process-modeling-standards-financial-services"
 ---
 
 Standing at the foot of the Acropolis in Greece, it’s impossible not to be inspired by its sheer scale and durability. These ancient structures have endured wars, disasters, and endless change for over two millennia and not by accident, but through careful planning, ongoing maintenance, and adaptability.

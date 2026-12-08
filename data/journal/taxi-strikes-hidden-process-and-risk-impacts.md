@@ -1,7 +1,7 @@
 ---
 order: 5
 title: "What Taxi Strikes in Italy and Greece Taught Me About Hidden Process and Risk Impacts"
-excerpt: "The obvious impacts of a strike are easy to see. The hidden second and third level impacts are where the real business cost lies."
+excerpt: "How to spot the hidden second and third level impacts of a disruption before they cost you, using lessons from taxi strikes in Italy and Greece."
 category: Risk Management
 travelCredit: true
 readTime: 2 min read
@@ -11,6 +11,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Find the hidden costs in your operations before a disruption does"
+relatedHref: "/services/business-operations-analysis"
 ---
 
 Traveling through Italy and Greece recently, the well publicized taxi and transportation strikes immediately highlight some obvious disruptions. Things like long waits, canceled rides, and frustrated travelers quickly come to mind. However, as I navigated these cities, I realized the true impact of these strikes goes deeper and mirrors challenges many organizations face with hidden process risks and overlooked dependencies.

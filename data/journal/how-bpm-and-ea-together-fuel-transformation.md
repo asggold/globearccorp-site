@@ -1,7 +1,7 @@
 ---
 order: 14
 title: "Breaking Down Barriers: How BPM and EA Together Fuel Real Transformation"
-excerpt: "Lasting transformation needs both a blueprint and an execution engine. That is where BPM and Enterprise Architecture converge."
+excerpt: "How pairing BPM with enterprise architecture gives you both the blueprint and the engine to turn transformation plans into results."
 category: Digital Transformation
 readTime: 1 min read
 cover: /images/journal/how-bpm-and-ea-together-fuel-transformation.jpg
@@ -10,6 +10,8 @@ author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
+relatedLabel: "Explore how process management makes work faster, cheaper and lower risk"
+relatedHref: "/services/business-process-management"
 ---
 
 In today’s hyper-competitive business environment, incremental change isn’t enough. Lasting transformation demands both a blueprint and an execution engine. That’s where the worlds of Business Process Management (BPM) and Enterprise Architecture (EA) converge.
