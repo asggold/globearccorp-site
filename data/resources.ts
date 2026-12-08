@@ -4,7 +4,7 @@
 // and the links around the site.
 
 export const whitePaper = {
-  live: false,
+  live: true,
   slug: 'ai-readiness-white-paper',
   href: '/resources/ai-readiness-white-paper',
   checkEmailHref: '/resources/ai-readiness-white-paper/check-your-email',
@@ -13,6 +13,11 @@ export const whitePaper = {
   cover: '/images/white-paper-ai-readiness-cover.jpg',
   coverAlt: 'Cover of the GlobeArc Corp white paper "Is Your Process Ready for AI and Automation?"',
   details: '9 pages · PDF · Free',
+  callout: {
+    eyebrow: 'Free white paper',
+    body: 'Know which processes are ready for AI and automation before you spend, and put your budget where it will pay off.',
+    button: 'Get the free white paper',
+  },
   mailerlite: { account: '2854310', form: 'ngJzbf' },
   meta: {
     title: 'Free White Paper: Is Your Process Ready for AI and Automation?',

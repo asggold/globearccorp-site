@@ -4,6 +4,7 @@ import TravelCredit from '@/components/journal-details/travel-credit.astro';
 import PostHeader from '@/components/journal-details/post-header.astro';
 import RelatedPosts from '@/components/journal-details/related-posts.astro';
 import Cta from '@/components/shared/cta.astro';
+import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
 import Layout from '@/layouts/layout.astro';
 import { getPosts, type Post } from '@/utils/collections';
 import { founder, site } from '@/data/site';
@@ -38,6 +39,7 @@ const article = {
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />
+  {['process-documentation-for-ai-and-automation', 'ai-and-enterprise-architecture-human-effort', 'beyond-the-ai-buzzword-real-value-in-ea'].includes(post.id) && <WhitePaperCallout />}
   {post.data.travelCredit && <TravelCredit />}
   <RelatedPosts posts={related} />
   <Cta />

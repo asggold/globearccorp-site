@@ -4,6 +4,7 @@ import Cta from '@/components/shared/cta.astro';
 import PageHero from '@/components/shared/page-hero.astro';
 import Media from '@/components/shared/ui/media.astro';
 import CaseCard from '@/components/cases/case-card.astro';
+import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
 import { caseStudiesFor } from '@/data/cases';
 import { servicesPage, services, type Service } from '@/data/services';
 import { site } from '@/data/site';
@@ -114,6 +115,8 @@ const faqSchema = {
       </div>
     </section>
   )}
+
+  {['business-process-management', 'business-operations-analysis'].includes(service.slug) && <WhitePaperCallout />}
 
   <section class="border-t border-line" aria-labelledby="faq-title">
     <div class="shell grid grid-cols-1 gap-10 py-24 md:py-32 lg:grid-cols-12">
