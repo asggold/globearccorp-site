@@ -4,7 +4,7 @@ export const hero = {
   eyebrow: 'Business process and enterprise architecture consulting in Richmond, Virginia',
   lines: [{ text: 'Where process' }, { text: 'meets global' }, { text: '', accent: 'vision.' }],
   intro:
-    'Lower costs, faster results and less risk, from processes your teams can see, own and improve. GlobeArc Corp is a business process management and enterprise architecture advisory firm that works alongside your teams to align tools, processes and people.',
+    'GlobeArc Corp is a business process management and enterprise architecture advisory firm. We start by understanding how work really gets done in your organization, then work alongside your teams to align tools, processes and people. The result is processes your teams can see, own and improve, with lower costs, faster results and less risk.',
 };
 
 export const manifesto = {
