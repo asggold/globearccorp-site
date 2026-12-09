@@ -26,7 +26,7 @@ export const services: Service[] = [
       'Business process management (BPM) consulting from GlobeArc Corp: process mapping, process improvement, risk and control mapping, and process documentation that prepares you for automation and AI.',
     heroLines: ['Business process', 'management.'],
     intro:
-      'Faster, lower-cost and lower-risk work starts with seeing your processes end to end. We help you map how work really gets done, remove what slows it down, and redesign it with the people who run it every day, so the gains stick.',
+      'We help you map how work really gets done, end to end, then remove what slows it down and redesign it with the people who run it every day. Seeing the whole process is where faster, lower-cost and lower-risk work starts, and building it with your people is what makes the gains stick.',
     image: '/images/photos/hero-experience.jpg',
     imageAlt: 'A consultant mapping a process on a wall of sticky notes',
     problems: [
@@ -89,7 +89,7 @@ export const services: Service[] = [
       'Enterprise architecture consulting from GlobeArc Corp: business capability mapping, application portfolio rationalization, and architecture reporting for mergers, acquisitions and transformation.',
     heroLines: ['Enterprise', 'architecture.'],
     intro:
-      'Spend less on overlapping technology and more on what moves your strategy. We help you build an architecture practice that answers real business questions, from which applications to retire to how two companies should come together.',
+      'We help you build an architecture practice that answers real business questions, from which applications to retire to how two companies should come together. The result is less spent on overlapping technology and more on what moves your strategy.',
     image: '/images/photos/timeline-2016.jpg',
     imageAlt: 'A consultant drawing a system diagram on a whiteboard',
     problems: [
@@ -152,7 +152,7 @@ export const services: Service[] = [
       'Business and operations analysis from GlobeArc Corp: process heatmaps, value stream analysis, RACI models and process consolidation across teams, regions and business units.',
     heroLines: ['Business and', 'operations analysis.'],
     intro:
-      'Know where the time and money actually go before you restructure, reorganize or buy new tools. We analyze your operations with the data you have and the people who know the work, then show you where the biggest savings and gains are.',
+      'We analyze your operations with the data you already have and the people who know the work, so you know where the time and money actually go before you restructure, reorganize or buy new tools, and where the biggest savings and gains are.',
     image: '/images/photos/timeline-2013.jpg',
     imageAlt: 'A large open-plan operations office',
     problems: [
@@ -312,7 +312,7 @@ export const servicesPage = {
   hero: {
     lines: ['Consulting', 'services.'],
     intro:
-      'Lower costs, faster delivery, less risk and better decisions, from improving how work gets done and connecting it to the technology and strategy behind it. Here is where we create that value, and how we can work together.',
+      'We help organizations improve how work gets done and connect it to the technology and strategy behind it. Here are the four areas we focus on and the ways we can work together, each aimed at lower costs, faster delivery, less risk and better decisions.',
   },
   labels: {
     problems: 'Sound familiar?',

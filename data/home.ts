@@ -25,7 +25,7 @@ export const services = {
   eyebrow: 'Core consulting services',
   title: 'Where we help.',
   intro:
-    'Every engagement is aimed at a result you can measure: lower cost, faster delivery, less risk or better decisions. These are the four areas where we deliver it most.',
+    'We focus on four areas, and every engagement is aimed at a result you can measure: lower cost, faster delivery, less risk or better decisions.',
 };
 
 export const approach = {

@@ -210,7 +210,7 @@ export const caseStudiesPage = {
   },
   hero: {
     lines: ['Case', 'studies.'],
-    intro: 'The value our work has delivered: lower costs, faster results and processes that keep working after we leave.',
+    intro: 'Real engagements, what we did and the value it delivered: lower costs, faster results and processes that keep working after we leave.',
   },
   note: 'These engagements were led by Alan Goldstein, GlobeArc Corp’s founder, including work completed with previous employers before GlobeArc Corp was founded. Client names are withheld to respect confidentiality.',
   labels: {
