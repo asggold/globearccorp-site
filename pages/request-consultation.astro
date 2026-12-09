@@ -41,7 +41,8 @@ import { pageTitle } from '@/utils/generate-meta-data';
           <div>
             <dt class="font-mono text-label text-mute uppercase">{procurement.eva.contactLabel}</dt>
             <dd class="mt-2 text-bone">
-              {procurement.eva.vendorId ? procurement.eva.vendorId : 'Registered in Virginia eVA'}
+              {procurement.eva.vendorId ? `Vendor Customer Code ${procurement.eva.vendorId}` : 'Registered in Virginia eVA'}
+              {procurement.eva.vlin && <span class="block">VLIN {procurement.eva.vlin}</span>}
               <span class="mt-1 block text-sm text-mute">Virginia public bodies can buy from us through eVA.</span>
             </dd>
           </div>

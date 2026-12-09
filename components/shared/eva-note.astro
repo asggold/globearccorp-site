@@ -15,7 +15,12 @@ const eva = procurement.eva;
   {
     eva.vendorId && (
       <p class="mt-5 font-mono text-sm text-mute">
-        eVA vendor ID: <span class="text-bone">{eva.vendorId}</span>
+        eVA Vendor Customer Code: <span class="text-bone">{eva.vendorId}</span>
+        {eva.vlin && (
+          <>
+            <span class="mx-2">|</span>VLIN: <span class="text-bone">{eva.vlin}</span>
+          </>
+        )}
       </p>
     )
   }
