@@ -1,41 +1,6 @@
 ---
-import Icon from '@/components/shared/icons/icon.astro';
-import PageHero from '@/components/shared/page-hero.astro';
+import CheckEmailPage from '@/components/resources/check-email-page.astro';
 import { whitePaper } from '@/data/resources';
-import Layout from '@/layouts/layout.astro';
-import { pageTitle } from '@/utils/generate-meta-data';
-
-const page = whitePaper.checkEmail;
 ---
 
-<Layout title={pageTitle(page.meta.title)} description={page.meta.description} noindex>
-  <PageHero lines={page.lines} intro={page.intro} accent={1} />
-  <section class="shell pb-24 md:pb-32">
-    <div class="grid grid-cols-1 gap-12 border-t border-line pt-12 md:grid-cols-2 md:gap-10">
-      <div data-reveal>
-        <h2 class="font-mono text-label text-mute uppercase">{page.tipsTitle}</h2>
-        <ul class="mt-6 flex flex-col gap-4">
-          {page.tips.map((tip) => (
-            <li class="flex gap-3 text-lead text-bone">
-              <Icon name="check" class="mt-1.5 size-5 shrink-0 text-signal" />
-              {tip}
-            </li>
-          ))}
-        </ul>
-      </div>
-      <div data-reveal>
-        <h2 class="font-mono text-label text-mute uppercase">{page.nextTitle}</h2>
-        <ul class="mt-6">
-          {page.next.map((link) => (
-            <li>
-              <a href={link.href} class="group flex items-center justify-between gap-6 border-b border-line py-5 text-lead text-bone transition-colors duration-500 hover:text-signal">
-                {link.label}
-                <Icon name="arrow-right" class="size-5 shrink-0 text-signal" />
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  </section>
-</Layout>
+<CheckEmailPage resource={whitePaper} />

@@ -1,6 +1,7 @@
 ---
 import CaseCard from '@/components/cases/case-card.astro';
 import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
+import { serviceDeskChecklist } from '@/data/resources';
 import Icon from '@/components/shared/icons/icon.astro';
 import Cta from '@/components/shared/cta.astro';
 import PageHero from '@/components/shared/page-hero.astro';
@@ -75,6 +76,7 @@ const schema = {
   </section>
 
   {item.slug === 'biopharma-automation-readiness' && <WhitePaperCallout />}
+  {item.slug === 'help-desk-process-consolidation' && <WhitePaperCallout resource={serviceDeskChecklist} />}
 
   <section class="border-t border-line" aria-labelledby="challenge-title">
     <div class="shell grid grid-cols-1 gap-12 py-24 md:py-32 lg:grid-cols-2 lg:gap-16">
