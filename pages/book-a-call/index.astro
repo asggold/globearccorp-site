@@ -8,11 +8,12 @@ import { pageTitle } from '@/utils/generate-meta-data';
 
 const page = booking.page;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-// Cal.com sends people here after they book (set as "Redirect on booking" in each meeting type).
+// After a booking, the embed sends people to the confirmation page (see the script below).
 const embedConfig = {
   origin: booking.calOrigin,
   events: booking.events.map((e) => ({ id: e.id, calLink: `${booking.username}/${e.slug}` })),
   brand: site.accent,
+  confirmed: `${base}${booking.confirmedHref}/`,
 };
 ---
 
@@ -116,6 +117,15 @@ const embedConfig = {
         calLink: event.calLink,
         config: { layout: 'month_view', theme: 'dark' },
       });
+      // Send people to our own confirmation page once a booking goes through.
+      // (Cal.com's own redirect setting is a paid feature; the embed event is free.)
+      const done = () => {
+        if (window.__calBooked) return;
+        window.__calBooked = true;
+        setTimeout(() => { window.location.href = cfg.confirmed; }, 1500);
+      };
+      Cal.ns[id]('on', { action: 'bookingSuccessfulV2', callback: done });
+      Cal.ns[id]('on', { action: 'bookingSuccessful', callback: done });
       Cal.ns[id]('ui', {
         theme: 'dark',
         layout: 'month_view',

@@ -5,7 +5,7 @@ import { booking } from '@/data/booking';
 import Layout from '@/layouts/layout.astro';
 import { pageTitle } from '@/utils/generate-meta-data';
 
-// Cal.com sends visitors here after they book. Kept out of search results and the sitemap.
+// The booking page sends visitors here after they book. Kept out of search results and the sitemap.
 const page = booking.confirmed;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---

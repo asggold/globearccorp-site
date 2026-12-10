@@ -1,7 +1,7 @@
 // Online booking through Cal.com (the free plan).
 // Cal.com checks all of Alan's calendars, creates a Google Meet link for each booking,
-// sends the confirmation with alan@globearccorp.com as the reply-to, then sends the
-// visitor to the confirmation page below.
+// sends the confirmation with alan@globearccorp.com as the reply-to, and the booking page
+// then sends the visitor to the confirmation page below.
 //
 // live: false keeps the main buttons on the Request Consultation page until the
 // Cal.com account and both meeting types are set up and tested.
