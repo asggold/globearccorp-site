@@ -3,10 +3,10 @@
 // sends the confirmation with alan@globearccorp.com as the reply-to, and the booking page
 // then sends the visitor to the confirmation page below.
 //
-// live: false keeps the main buttons on the Request Consultation page until the
-// Cal.com account and both meeting types are set up and tested.
+// live: true sends the main buttons to the booking page (set Dec 10, 2026 after testing).
+// Set it to false to send them back to the Request Consultation form.
 export const booking = {
-  live: false,
+  live: true,
   username: 'globearccorp',
   href: '/book-a-call',
   confirmedHref: '/book-a-call/confirmed',
