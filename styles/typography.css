@@ -103,6 +103,54 @@
     background-color: var(--color-signal);
   }
 
+  .prose-kairo ol {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: prose-ol;
+  }
+
+  .prose-kairo ol > li {
+    counter-increment: prose-ol;
+    padding-left: 1.75em;
+  }
+
+  .prose-kairo ol > li::before {
+    content: counter(prose-ol) '.';
+    top: 0;
+    width: auto;
+    height: auto;
+    background: none;
+    color: var(--color-signal);
+    font-weight: 600;
+  }
+
+  .prose-kairo table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9em;
+    line-height: 1.45;
+  }
+
+  .prose-kairo th,
+  .prose-kairo td {
+    border: 1px solid var(--color-line);
+    padding: 0.65em 0.8em;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .prose-kairo thead th {
+    background: var(--color-ink-2);
+    color: var(--color-bone);
+    font-weight: 600;
+  }
+
+  .prose-kairo .table-scroll,
+  .prose-kairo table {
+    display: block;
+    overflow-x: auto;
+  }
+
   .prose-kairo .prose-video {
     margin-block: 2.5rem;
   }
