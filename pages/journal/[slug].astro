@@ -31,12 +31,13 @@ const article = {
   headline: post.data.title,
   description: post.data.excerpt,
   articleSection: post.data.category,
+  image: new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/og/journal/${post.id}.jpg`, Astro.site).href,
   author: { '@type': 'Person', name: founder.name, jobTitle: 'Founder' },
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
 };
 ---
 
-<Layout title={pageTitle(post.data.title)} description={post.data.excerpt}>
+<Layout title={pageTitle(post.data.title)} description={post.data.excerpt} image={`/og/journal/${post.id}.jpg`}>
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />
