@@ -13,6 +13,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "See how checking readiness first kept a company from automating the wrong things"
 relatedHref: "/case-studies/biopharma-automation-readiness"
+starter: "automation-readiness-review"
 ---
 
 I just returned from a family safari in Kenya, where we witnessed the incredible Great Migration. Watching thousands of wildebeest and zebra cross crocodile-infested rivers, I was struck by how many simply followed the herd, often unaware of the lurking risks. This reminded me of organizations that frequently redesign processes to follow the latest regulatory trend, sometimes losing sight of existing risks that haven’t gone away.

@@ -12,6 +12,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "Explore how enterprise architecture connects your strategy to execution"
 relatedHref: "/services/enterprise-architecture"
+starter: "current-state-foundation-sprint"
 ---
 
 Enterprise Architecture (EA) and Business Architecture have moved far beyond static models and tedious documentation. Today, their true power lies in enabling organizations to connect strategy with execution through clear process visibility, alignment of teams, and adaptive governance.

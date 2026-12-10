@@ -13,6 +13,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "See how mapping 24+ help desk processes led to faster incident resolution"
 relatedHref: "/case-studies/help-desk-process-consolidation"
+starter: "service-desk-consolidation-assessment"
 ---
 
 Ever notice how a giraffe’s vantage point lets it see across the savannah, spotting opportunities and threats long before others do? That’s the same edge business analysts and process improvement leaders can bring to your organizations.

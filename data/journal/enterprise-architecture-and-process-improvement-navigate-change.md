@@ -12,6 +12,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "Find where time and money really go before you restructure"
 relatedHref: "/services/business-operations-analysis"
+starter: "current-state-foundation-sprint"
 ---
 
 In today’s complex business environment, companies face ongoing pressures from tariffs, shifting demand, and economic uncertainty. While workforce reductions have been a visible response in many industries, the key to sustainable success lies deeper in process optimization and leveraging insights from Enterprise Architecture reporting.

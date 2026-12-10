@@ -12,6 +12,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "See how process standards made documentation faster and kept processes current"
 relatedHref: "/case-studies/process-modeling-standards-financial-services"
+starter: "automation-readiness-review"
 ---
 
 AI and automation are transforming how we run our businesses. Even the most advanced technology can’t work magic without something foundational. It needs clear, up-to-date, process documentation.
