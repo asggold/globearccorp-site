@@ -5,6 +5,7 @@ import PageHero from '@/components/shared/page-hero.astro';
 import Media from '@/components/shared/ui/media.astro';
 import CaseCard from '@/components/cases/case-card.astro';
 import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
+import { starterFor, starterPage } from '@/data/starter';
 import { serviceDeskChecklist } from '@/data/resources';
 import { caseStudiesFor } from '@/data/cases';
 import { servicesPage, services, type Service } from '@/data/services';
@@ -118,6 +119,31 @@ const faqSchema = {
     </section>
   )}
 
+  {
+    starterFor(service.slug).length > 0 && (
+      <section class="border-t border-line" aria-labelledby="starter-title">
+        <div class="shell py-16 md:py-20">
+          <h2 id="starter-title" class="font-mono text-label text-mute uppercase" data-reveal>{starterPage.serviceLink}</h2>
+          <ul class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {starterFor(service.slug).map((pk) => (
+              <li data-reveal>
+                <a
+                  href={`${starterPage.href}#${pk.slug}`}
+                  class="group flex h-full items-center justify-between gap-6 rounded-2xl border border-line bg-ink-2 p-5 transition-colors duration-500 hover:border-signal"
+                >
+                  <span>
+                    <span class="block font-display text-lg font-bold text-bone">{pk.name}</span>
+                    <span class="mt-1 block text-sm text-mute">{pk.duration} · {pk.price} fixed price</span>
+                  </span>
+                  <span class="shrink-0 text-signal transition-transform duration-500 group-hover:translate-x-1">&rarr;</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
   {service.slug === 'business-process-management' && <WhitePaperCallout />}
   {service.slug === 'business-operations-analysis' && <WhitePaperCallout resource={serviceDeskChecklist} />}
 

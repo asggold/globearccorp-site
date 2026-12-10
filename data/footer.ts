@@ -15,6 +15,7 @@ export const footerGroups: FooterGroup[] = [
       { label: 'Case studies', href: '/case-studies' },
       { label: 'Free white paper', href: '/resources/ai-readiness-white-paper' },
       { label: 'Free service desk checklist', href: '/resources/service-desk-consolidation-checklist' },
+      { label: 'Starter engagements', href: '/services/starter-engagements' },
       { label: 'Advisory engagements', href: '/services#engagements-title' },
       { label: 'How we work', href: '/#approach' },
       { label: 'Request a consultation', href: site.cta.primary.href },
