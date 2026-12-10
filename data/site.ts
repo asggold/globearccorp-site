@@ -1,4 +1,5 @@
 import type { SiteConfig } from '@/interface';
+import { booking } from '@/data/booking';
 
 export const site: SiteConfig = {
   name: 'GlobeArc Corp',
@@ -14,7 +15,8 @@ export const site: SiteConfig = {
   license: 'Licensed by the Virginia SCC as "GlobeArc Corp" and holds a Goochland County business license',
   accent: '#f3932b',
   cta: {
-    primary: { label: 'Request a consultation', href: '/request-consultation' },
+    // Main buttons go to the booking page once Cal.com is live (see data/booking.ts).
+    primary: { label: 'Request a consultation', href: booking.live ? booking.href : '/request-consultation' },
     secondary: { label: 'Our services', href: '/services' },
   },
   socials: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/company/globearccorp/', icon: 'linkedin' }],

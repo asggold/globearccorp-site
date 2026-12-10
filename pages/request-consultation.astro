@@ -1,6 +1,7 @@
 ---
 import Icon from '@/components/shared/icons/icon.astro';
 import PageHero from '@/components/shared/page-hero.astro';
+import { booking } from '@/data/booking';
 import { consultationPage as page } from '@/data/pages';
 import { procurement, site } from '@/data/site';
 import Layout from '@/layouts/layout.astro';
@@ -12,6 +13,17 @@ import { pageTitle } from '@/utils/generate-meta-data';
   <section class="shell pb-28 md:pb-40" aria-label={page.form.title}>
     <div class="grid grid-cols-1 gap-12 border-t border-line pt-10 lg:grid-cols-12 lg:gap-10">
       <aside class="lg:col-span-4" data-reveal>
+        {booking.live && (
+          <a
+            href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}${booking.href}`}
+            class="group mb-12 flex items-center justify-between gap-6 rounded-2xl border border-signal p-5 text-bone transition-colors duration-500 hover:bg-bone/5">
+            <span>
+              <span class="block font-display text-subtitle font-bold">Prefer to pick a time?</span>
+              <span class="mt-1 block text-mute">Book a 30-minute intro call or a 60-minute working session.</span>
+            </span>
+            <Icon name="arrow-right" class="size-5 shrink-0 text-signal" />
+          </a>
+        )}
         <h2 class="font-display text-subtitle font-bold text-bone">{page.contact.title}</h2>
         <dl class="mt-8 flex flex-col gap-6">
           <div>

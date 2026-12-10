@@ -1,0 +1,142 @@
+---
+import Icon from '@/components/shared/icons/icon.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import { booking } from '@/data/booking';
+import { site } from '@/data/site';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+
+const page = booking.page;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+// Cal.com sends people here after they book (set as "Redirect on booking" in each meeting type).
+const embedConfig = {
+  origin: booking.calOrigin,
+  events: booking.events.map((e) => ({ id: e.id, calLink: `${booking.username}/${e.slug}` })),
+  brand: site.accent,
+};
+---
+
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+  <PageHero lines={page.hero.lines} intro={page.hero.intro} />
+  <section class="shell pb-28 md:pb-40" aria-label={page.meta.title}>
+    <div class="grid grid-cols-1 gap-12 border-t border-line pt-10 lg:grid-cols-12 lg:gap-10">
+      <aside class="lg:col-span-4" data-reveal>
+        <h2 class="font-mono text-label text-mute uppercase">{page.chooseLabel}</h2>
+        <div class="mt-6 flex flex-col gap-4" role="group" aria-label={page.chooseLabel}>
+          {booking.events.map((event, i) => (
+            <button
+              type="button"
+              class="group rounded-2xl border border-line p-5 text-left transition-colors duration-500 hover:border-signal aria-pressed:border-signal aria-pressed:bg-bone/5"
+              aria-pressed={i === 0 ? 'true' : 'false'}
+              data-cal-choose={event.id}>
+              <span class="flex items-baseline justify-between gap-4">
+                <span class="font-display text-subtitle font-bold text-bone">{event.title}</span>
+                <span class="shrink-0 font-mono text-label text-signal uppercase">{event.length}</span>
+              </span>
+              <span class="mt-3 block text-mute">{event.description}</span>
+            </button>
+          ))}
+        </div>
+
+        <h2 class="mt-12 font-mono text-label text-mute uppercase">{page.expectTitle}</h2>
+        <ul class="mt-6 flex flex-col gap-3">
+          {page.expect.map((item) => (
+            <li class="flex gap-3 text-bone">
+              <Icon name="check" class="mt-1 size-4 shrink-0 text-signal" />
+              {item}
+            </li>
+          ))}
+        </ul>
+
+        <p class="mt-12 text-mute">
+          {page.fallback}{' '}
+          <a href={`${base}${page.fallbackLink.href}`} class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">
+            {page.fallbackLink.label}
+          </a>
+        </p>
+      </aside>
+
+      <div class="lg:col-span-8" data-reveal>
+        {booking.events.map((event, i) => (
+          <div
+            id={`cal-${event.id}`}
+            class="min-h-[680px] overflow-hidden rounded-3xl border border-line"
+            data-cal-panel={event.id}
+            hidden={i !== 0}>
+            <p class="p-8 text-mute" data-cal-loading>{page.loading}</p>
+          </div>
+        ))}
+        <noscript>
+          <p class="mt-6 text-mute">
+            {page.noScript} <a href={`mailto:${site.email}`} class="text-bone underline">{site.email}</a>.
+          </p>
+        </noscript>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ cfg: embedConfig }}>
+    // Cal.com's standard embed loader.
+    (function (C, A, L) {
+      let p = function (a, ar) { a.q.push(ar); };
+      let d = C.document;
+      C.Cal = C.Cal || function () {
+        let cal = C.Cal;
+        let ar = arguments;
+        if (!cal.loaded) {
+          cal.ns = {};
+          cal.q = cal.q || [];
+          d.head.appendChild(d.createElement('script')).src = A;
+          cal.loaded = true;
+        }
+        if (ar[0] === L) {
+          const api = function () { p(api, arguments); };
+          const namespace = ar[1];
+          api.q = api.q || [];
+          if (typeof namespace === 'string') {
+            cal.ns[namespace] = cal.ns[namespace] || api;
+            p(cal.ns[namespace], ar);
+            p(cal, ['initNamespace', namespace]);
+          } else p(cal, ar);
+          return;
+        }
+        p(cal, ar);
+      };
+    })(window, cfg.origin + '/embed/embed.js', 'init');
+
+    const loaded = {};
+    const load = (id) => {
+      if (loaded[id]) return;
+      const event = cfg.events.find((e) => e.id === id);
+      const panel = document.getElementById('cal-' + id);
+      panel.querySelector('[data-cal-loading]')?.remove();
+      Cal('init', id, { origin: cfg.origin });
+      Cal.ns[id]('inline', {
+        elementOrSelector: '#cal-' + id,
+        calLink: event.calLink,
+        config: { layout: 'month_view', theme: 'dark' },
+      });
+      Cal.ns[id]('ui', {
+        theme: 'dark',
+        layout: 'month_view',
+        hideEventTypeDetails: false,
+        cssVarsPerTheme: { dark: { 'cal-brand': cfg.brand } },
+      });
+      loaded[id] = true;
+    };
+
+    const buttons = document.querySelectorAll('[data-cal-choose]');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-cal-choose');
+        buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        document.querySelectorAll('[data-cal-panel]').forEach((panel) => {
+          panel.hidden = panel.getAttribute('data-cal-panel') !== id;
+        });
+        load(id);
+      });
+    });
+
+    load(cfg.events[0].id);
+  </script>
+</Layout>

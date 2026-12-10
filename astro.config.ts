@@ -2,6 +2,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { whitePaper } from './data/resources';
+import { booking } from './data/booking';
 
 // The live site runs at the root of www.globearccorp.com. For a preview on
 // asggold.github.io/globearccorp-site, the deploy workflow sets SITE_URL and SITE_BASE.
@@ -19,6 +20,8 @@ export default defineConfig({
       filter: (page) =>
         !/\/security\/?$/.test(page) &&
         !/\/check-your-email\/?$/.test(page) &&
+        !page.includes(booking.confirmedHref) &&
+        (booking.live || !page.includes(booking.href)) &&
         (whitePaper.live || !page.includes(whitePaper.href)),
     }),
   ],
