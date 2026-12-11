@@ -40,14 +40,14 @@ export interface Talk {
 
 export const upcoming: Talk[] = [
   {
-    title: 'AI Assisted BPM',
+    title: 'AI-Assisted BPM: From Describing a Process to Proving the Value of Improving It',
     host: 'ABPMP International',
     hostUrl: 'https://www.abpmp.org',
-    format: 'Webinar',
-    date: 'January 20, 2027, 2:00 PM ET',
+    format: 'Webinar (Zoom, recorded)',
+    date: 'Wednesday, January 20, 2027, 2:00 PM ET',
     startDate: '2027-01-20T14:00:00-05:00',
     description:
-      'A practitioner session for ABPMP’s global membership on how AI is changing business process management: modeling processes in plain language, asking questions of your process data, and comparing how the same process runs across regions.',
+      'A practitioner session for ABPMP’s global membership on how AI is changing business process work: building a process model from a plain-language description, asking questions of your process data, comparing how the same process runs across regions, and simulating the target state to show whether an improvement is worth the time and money.',
   },
 ];
 
