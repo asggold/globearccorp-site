@@ -38,6 +38,9 @@ export interface Talk {
   startDate: string;
   description: string;
   link?: string;
+  // Optional picture shown beside the upcoming talk (replaces the default speaking photo).
+  image?: string;
+  imageAlt?: string;
 }
 
 export const upcoming: Talk[] = [
@@ -50,6 +53,8 @@ export const upcoming: Talk[] = [
     startDate: '2027-01-20T14:00:00-05:00',
     description:
       'A practitioner session for ABPMP’s global membership on how AI is changing business process work: building a process model from a plain-language description, asking questions of your process data, comparing how the same process runs across regions, and simulating the target state to show whether an improvement is worth the time and money.',
+    image: '/images/photos/abpmp-webinar-four-moves.jpg',
+    imageAlt: 'Webinar slide: Four moves from description to decision. Describe, Ask, Compare and Prove.',
   },
 ];
 
