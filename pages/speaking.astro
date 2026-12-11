@@ -49,8 +49,19 @@ const events = upcoming.map((talk) => ({
                 )}
               </p>
               <p class="max-w-[56ch] text-lead text-mute">{talk.description}</p>
-              {talk.link && (
+              {talk.link ? (
                 <Button label={labels.register} href={talk.link} target="_blank" rel="noopener" class="mt-2 self-start" />
+              ) : (
+                <div class="mt-2 flex flex-col gap-3 self-start">
+                  <span
+                    class="btn cursor-default self-start border border-dashed border-line-strong text-bone"
+                    role="status"
+                    aria-disabled="true">
+                    {labels.registerSoon}
+                    <Icon name="clock" class="size-4 text-signal" />
+                  </span>
+                  <p class="max-w-[48ch] text-mute">{labels.registerSoonNote}</p>
+                </div>
               )}
             </li>
           ))}

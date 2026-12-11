@@ -6,6 +6,7 @@ import arrowUpRight from '@phosphor-icons/core/regular/arrow-up-right.svg?raw';
 import chartLineUp from '@phosphor-icons/core/regular/chart-line-up.svg?raw';
 import chatsCircle from '@phosphor-icons/core/regular/chats-circle.svg?raw';
 import check from '@phosphor-icons/core/regular/check.svg?raw';
+import clock from '@phosphor-icons/core/regular/clock.svg?raw';
 import cloud from '@phosphor-icons/core/regular/cloud.svg?raw';
 import creditCard from '@phosphor-icons/core/regular/credit-card.svg?raw';
 import database from '@phosphor-icons/core/regular/database.svg?raw';
@@ -40,6 +41,7 @@ export const icons = {
   kanban,
   lifebuoy,
   linkedin: linkedinLogo,
+  clock,
   lock: lockKey,
   minus,
   phone: phoneCall,

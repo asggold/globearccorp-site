@@ -21,6 +21,8 @@ export const speakingPage = {
     invite: 'Invite Alan to speak',
     read: 'Read the article',
     register: 'Register',
+    registerSoon: 'Registration opening soon',
+    registerSoonNote: 'The registration link will be posted here as soon as ABPMP opens registration.',
     linkedin: 'See the LinkedIn post',
   },
   image: '/images/photos/speaking-stage.jpg',
