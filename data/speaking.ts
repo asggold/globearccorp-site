@@ -103,8 +103,8 @@ export const bio = {
   imageAlt: 'Headshot of Alan Goldstein',
   headshot: '/images/alan-goldstein-headshot.jpg',
   paragraphs: [
-    'Alan Goldstein is the founder of GlobeArc Corp, a Richmond, Virginia advisory firm focused on business process management and enterprise architecture. He is also the founder and CEO of GlobeArc Software.',
-    'Over about 25 years, Alan has led process improvement, enterprise architecture and automation work for organizations in financial services, defense, government, pharmaceuticals and manufacturing, most recently helping a global biopharmaceutical company assess more than 250 processes for automation readiness. He is a certified Six Sigma Black Belt and ITIL practitioner and a graduate of Virginia Commonwealth University.',
+    'Alan Goldstein is the founder of GlobeArc Corp, an advisory firm in Richmond, Virginia, focused on business process management and enterprise architecture. He is also the founder and CEO of GlobeArc Software, a separate software company.',
+    'Alan has spent about 25 years leading process improvement, enterprise architecture and automation work in financial services, defense, government, pharmaceuticals and manufacturing. Most recently, he helped a global biopharmaceutical company assess more than 250 processes for automation readiness. He holds Six Sigma Black Belt and ITIL certifications and is a graduate of Virginia Commonwealth University.',
   ],
   email: `mailto:${site.email}?subject=Speaking%20request`,
 };
