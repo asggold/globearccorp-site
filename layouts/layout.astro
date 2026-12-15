@@ -62,7 +62,8 @@ const organization = {
     'Lean Six Sigma',
     'Risk and Controls',
   ],
-  sameAs: site.socials.map((social) => social.href),
+  hasMap: site.googleProfile,
+  sameAs: [...site.socials.map((social) => social.href), site.googleProfile],
 };
 ---
 

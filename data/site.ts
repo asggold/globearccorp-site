@@ -20,6 +20,8 @@ export const site: SiteConfig = {
     secondary: { label: 'Our services', href: '/services' },
   },
   socials: [{ label: 'LinkedIn', href: 'https://www.linkedin.com/company/globearccorp/', icon: 'linkedin' }],
+  // Google Business Profile (verified Dec 15, 2026). Add /review to the end for the review link.
+  googleProfile: 'https://g.page/r/Cb749KoW0D94EBM',
 };
 
 export const founder = {
