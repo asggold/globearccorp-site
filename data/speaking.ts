@@ -106,7 +106,7 @@ export const topics = [
 export const bio = {
   name: founder.name,
   title: `Founder, ${site.name}`,
-  image: '/images/photos/alan-headshot.jpg',
+  image: '/images/photos/alan-headshot-corp.jpg',
   imageAlt: 'Headshot of Alan Goldstein',
   headshot: '/images/alan-goldstein-headshot.jpg',
   paragraphs: [

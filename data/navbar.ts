@@ -7,7 +7,7 @@ export const navLinks: NavLink[] = [
   { label: 'Journal', href: '/journal' },
   { label: 'About', href: '/about' },
   { label: 'Speaking', href: '/speaking' },
-  { label: 'Contact', href: '/request-consultation' },
+  { label: 'Contact', href: '/book-a-call' },
 ];
 
 export const menuLinks: NavLink[] = [{ label: 'Home', href: '/' }, ...navLinks];
@@ -20,5 +20,6 @@ export const routeLabels: Record<string, string> = {
   '/journal': 'Journal',
   '/about': 'About',
   '/speaking': 'Speaking',
+  '/book-a-call': 'Contact',
   '/request-consultation': 'Contact',
 };
