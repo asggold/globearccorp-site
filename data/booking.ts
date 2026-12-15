@@ -11,6 +11,8 @@ export const booking = {
   href: '/book-a-call',
   confirmedHref: '/book-a-call/confirmed',
   calOrigin: 'https://app.cal.com',
+  // Cal.com's own booking pages, for the backup link and for AI agents and search engines.
+  publicOrigin: 'https://cal.com',
   events: [
     {
       id: 'intro',
@@ -50,7 +52,10 @@ export const booking = {
     fallback: 'Prefer to send a note instead?',
     fallbackLink: { label: 'Request a consultation', href: '/request-consultation' },
     loading: 'Loading available times…',
-    noScript: 'Turn on JavaScript to see available times, or email',
+    calendarFallback: 'Trouble seeing the calendar?',
+    calendarFallbackLink: 'Open it in a new tab',
+    noScript: 'The calendar needs JavaScript. You can book directly instead:',
+    noScriptEmail: 'Or email',
   },
   confirmed: {
     meta: {
