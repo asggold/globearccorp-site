@@ -39,8 +39,8 @@ export const caseStudies: CaseStudy[] = [
       { value: '0', label: 'builds wasted on processes that were not ready' },
     ],
     challenge: [
-      'Leadership wanted to scale AI and automation, and requests to automate were coming in from across the business. Before investing, they needed to know which processes were actually ready.',
-      'Most processes were not documented in a way automation could use. Few were modeled in BPMN, RACI charts usually named only who was Responsible, and supporting applications were typed in by hand instead of linked to the configuration management database (CMDB), so the same application often appeared under several names.',
+      'Teams across the business had more than 250 processes they wanted to automate, and the momentum to move ahead was strong. The open question was which of those processes were ready to automate now, and which would cost money and effort without paying off yet.',
+      'Like most organizations, the processes were documented for people to follow rather than for automation to run. Process models, RACI charts and the links between each process and its supporting applications needed more detail before a build team could rely on them.',
     ],
     value: [
       'Automation money and effort stayed off processes that were not ready, so no builds were wasted',
@@ -52,7 +52,7 @@ export const caseStudies: CaseStudy[] = [
     approach: [
       'Reviewed more than 250 processes against a foundation readiness check: BPMN models, complete RACI, linked applications and clear ownership',
       'Scored the ready processes on value, complexity and readiness, including where each process runs across sites, regions and organizational units and whether it supports a strategic initiative',
-      'Sorted every process into a clear decision: automate now, fix the foundation first, redesign then automate, or leave it alone',
+      'Sorted every process into a clear decision: automate now, fix the foundation first, redesign then automate, or leave it alone, and recommended waiting on every process that was not ready, with the reason for each',
       'Set the modeling, RACI and CMDB standards that move more processes into the "ready" group over time',
     ],
     services: ['business-process-management', 'enterprise-architecture', 'business-operations-analysis'],
