@@ -2,7 +2,7 @@
 order: 9
 title: "Why Process Documentation Is Your Secret Weapon for AI and Automation Readiness"
 excerpt: "Why clear, current process documentation is the fastest way to get value from AI and automation, and how to start even if yours is basic."
-category: AI
+category: AI in Practice
 readTime: 1 min read
 cover: /images/journal/process-documentation-for-ai-and-automation.jpg
 coverAlt: "A printed process flowchart with a pen"

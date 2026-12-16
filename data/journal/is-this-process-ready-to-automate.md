@@ -2,7 +2,7 @@
 order: -1
 title: "Is This Process Ready to Automate? 6 Questions to Ask Before You Build"
 excerpt: "Most processes on an automation wish list are not ready yet. Six questions, and a 30-minute conversation with the people who run the work, show which ones are."
-category: AI
+category: AI in Practice
 readTime: 5 min read
 cover: /images/journal/is-this-process-ready-to-automate.jpg
 coverAlt: "A drawbridge over an Amsterdam canal at sunset, with red signal lights on"

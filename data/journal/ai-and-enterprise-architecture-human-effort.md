@@ -2,7 +2,7 @@
 order: 7
 title: "AI and Enterprise Architecture: Why Human Effort Still Powers Your EA Foundation"
 excerpt: "Learn why getting your architecture data in shape comes first, and how to make AI pay off in your EA practice once it is."
-category: AI
+category: AI in Practice
 readTime: 2 min read
 cover: /images/journal/ai-and-enterprise-architecture-human-effort.jpg
 coverAlt: "Illustration of a person documenting architecture with a checklist and computer"

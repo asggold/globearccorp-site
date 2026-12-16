@@ -2,7 +2,7 @@
 order: 16
 title: "Beyond the AI Buzzword: What Real Value Looks Like in Enterprise Architecture"
 excerpt: "A practical test for telling AI features that make your architecture work faster and better from the ones that just check a box."
-category: AI
+category: AI in Practice
 readTime: 1 min read
 cover: /images/journal/beyond-the-ai-buzzword-real-value-in-ea.jpg
 coverAlt: "Pie chart of where AI adds value in enterprise architecture"
