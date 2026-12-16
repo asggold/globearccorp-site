@@ -7,6 +7,8 @@ on:
   schedule:
     # Monthly rebuild keeps /.well-known/security.txt's expiry date fresh.
     - cron: '17 9 1 * *'
+    # Daily morning rebuild (6:23 AM EST) publishes journal posts whose publishAt time has passed.
+    - cron: '23 11 * * *'
 
 permissions:
   contents: read

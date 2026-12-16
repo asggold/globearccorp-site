@@ -14,6 +14,7 @@ starter: "current-state-foundation-sprint"
 relatedLabel: "Read the case study: three business lines, one value stream"
 relatedHref: "/case-studies/manufacturing-value-stream-alignment"
 travelCredit: true
+publishAt: 2026-12-21T06:00:00-05:00
 ---
 
 *Cover photo: New York City at night from a plane window. From up here you can see how every street and neighborhood connects. A good current-state model gives you the same view of how your organization works.*

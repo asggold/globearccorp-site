@@ -11,6 +11,9 @@ const journal = defineCollection({
     order: z.number(),
     readTime: z.string(),
     travelCredit: z.boolean().optional(),
+    // Optional go-live time. The post stays out of the site until a build runs after this time
+    // (the deploy workflow rebuilds every morning), e.g. 2026-12-21T06:00:00-05:00.
+    publishAt: z.coerce.date().optional(),
     relatedLabel: z.string().optional(),
     relatedHref: z.string().optional(),
     starter: z.string().optional(),
