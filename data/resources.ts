@@ -32,7 +32,7 @@ export const whitePaper = {
   gainsTitle: 'What you will gain',
   gains: [
     'Avoid automating broken or low-value processes, and the rework that follows',
-    'Learn why only about 10 of 250+ processes at a global biopharmaceutical company were ready to automate',
+    'See how a readiness review of 250+ processes at a global biopharmaceutical company found the 10 ready to automate first',
     'Score your own processes with a 10-question foundation checklist',
     'Decide what to automate first with a value, complexity and readiness scorecard',
     'Give IT and automation teams what they need before they start building',
