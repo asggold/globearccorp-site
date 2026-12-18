@@ -59,7 +59,7 @@ export const services: Service[] = [
       'Processes anyone involved can find, follow and improve',
       'Automation and AI spending aimed at processes that are ready',
     ],
-    categories: ['Process Improvement', 'Risk Management'],
+    categories: ['Process Improvement', 'AI in Practice', 'Risk Management'],
     faqs: [
       {
         q: 'What is business process management (BPM)?',
@@ -185,7 +185,7 @@ export const services: Service[] = [
       'A prioritized list of improvements with sized benefits',
       'Options to manage cost without losing capability',
     ],
-    categories: ['Process Improvement', 'Enterprise Architecture'],
+    categories: ['Process Improvement', 'AI in Practice', 'Enterprise Architecture'],
     faqs: [
       {
         q: 'What is a process heatmap?',
