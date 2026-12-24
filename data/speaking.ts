@@ -22,7 +22,11 @@ export const speakingPage = {
     read: 'Read the article',
     register: 'Register',
     registerSoon: 'Registration opening soon',
-    registerSoonNote: 'The registration link will be posted here as soon as ABPMP opens registration.',
+    // {host} is replaced with the talk's host.
+    registerSoonNote: 'The registration link will be posted here as soon as {host} opens registration.',
+    past: 'Past talks',
+    watchRecording: 'Watch the recording',
+    noUpcoming: 'No public talks are scheduled right now. New sessions will be listed here as they are confirmed.',
     linkedin: 'See the LinkedIn post',
   },
   image: '/images/photos/speaking-stage.jpg',
@@ -38,12 +42,16 @@ export interface Talk {
   startDate: string;
   description: string;
   link?: string;
+  // Optional recording link, shown on the talk once it has moved to Past talks.
+  recording?: string;
   // Optional picture shown beside the upcoming talk (replaces the default speaking photo).
   image?: string;
   imageAlt?: string;
 }
 
-export const upcoming: Talk[] = [
+// Every talk goes in this one list. A talk shows under Upcoming until a few hours after its
+// startDate, then moves to Past talks on the next daily rebuild. Nothing needs to be moved by hand.
+export const talks: Talk[] = [
   {
     title: 'AI-Assisted BPM: From Describing a Process to Proving the Value of Improving It',
     host: 'ABPMP International',
