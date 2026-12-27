@@ -15,7 +15,7 @@ author:
 starter: "current-state-foundation-sprint"
 relatedLabel: "Read the case study: faster incident resolution with one way of working"
 relatedHref: "/case-studies/help-desk-process-consolidation"
-publishAt: 2027-01-05T06:00:00-05:00
+publishAt: 2027-01-05T00:00:00-05:00
 ---
 
 January is when every team writes its list. Onboarding takes too long. Month-end close runs late. The service desk handles the same issue three different ways. Approvals sit in someone's inbox for a week.

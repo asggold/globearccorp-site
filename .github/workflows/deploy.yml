@@ -7,8 +7,10 @@ on:
   schedule:
     # Monthly rebuild keeps /.well-known/security.txt's expiry date fresh.
     - cron: '17 9 1 * *'
-    # Daily morning rebuild (6:23 AM EST) publishes journal posts whose publishAt time has passed.
-    - cron: '23 11 * * *'
+    # Daily rebuild just after midnight Eastern (12:23 AM EST) publishes journal posts whose publishAt
+    # time has passed. GitHub often starts scheduled runs hours late, so running at midnight keeps
+    # new posts live well before morning LinkedIn and Google posts.
+    - cron: '23 5 * * *'
 
 permissions:
   contents: read
