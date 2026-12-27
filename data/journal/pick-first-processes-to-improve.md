@@ -7,7 +7,7 @@ excerpt: "Every team starts the year with a long list of processes to fix. Here 
 category: Process Improvement
 readTime: 6 min read
 cover: /images/journal/pick-first-processes-to-improve.jpg
-coverAlt: "Colorful sticky notes pinned to a cork board during a planning session"
+coverAlt: "Yellow road signs in Luxembourg pointing toward Vianden, Echternach, Clervaux, Gilsdorf and Larochette"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
@@ -15,8 +15,11 @@ author:
 starter: "current-state-foundation-sprint"
 relatedLabel: "Read the case study: faster incident resolution with one way of working"
 relatedHref: "/case-studies/help-desk-process-consolidation"
+travelCredit: true
 publishAt: 2027-01-05T00:00:00-05:00
 ---
+
+*Cover photo: road signs in Luxembourg, each pointing somewhere worth going. Picking which way to go first is the same choice every team faces with its improvement list in January.*
 
 January is when every team writes its list. Onboarding takes too long. Month-end close runs late. The service desk handles the same issue three different ways. Approvals sit in someone's inbox for a week.
 
