@@ -1,0 +1,153 @@
+---
+import Icon from '@/components/shared/icons/icon.astro';
+import Cta from '@/components/shared/cta.astro';
+import PageHero from '@/components/shared/page-hero.astro';
+import Button from '@/components/shared/ui/button.astro';
+import { capability as page } from '@/data/capability';
+import { site } from '@/data/site';
+import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
+
+const { labels, contact } = page;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'GlobeArc Corp Capability Statement',
+  url: `${site.url}/capability-statement`,
+  about: {
+    '@type': 'ProfessionalService',
+    name: site.name,
+    legalName: 'GlobeArc Corp.',
+    url: site.url,
+    naics: page.naics.map((n) => n.code).join(', '),
+    foundingDate: '2025',
+    knowsAbout: page.competencies.map((c) => c.title),
+    contactPoint: {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      name: contact.name,
+      email: contact.email,
+      telephone: '+1-804-241-9793',
+      areaServed: 'US',
+    },
+  },
+};
+---
+
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description} breadcrumbs={[{ name: 'Capability statement' }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <PageHero lines={page.hero.lines} intro={page.hero.intro} accent={1}>
+    <div class="md:col-span-6 md:row-start-1" data-intro>
+      <Button label={page.pdf.label} href={page.pdf.href} icon="arrow-down" target="_blank" rel="noopener" />
+    </div>
+  </PageHero>
+
+  <section class="border-t border-line" aria-labelledby="overview-title">
+    <div class="shell grid grid-cols-1 gap-12 py-24 md:py-28 lg:grid-cols-12 lg:gap-10">
+      <div class="lg:col-span-7">
+        <h2 id="overview-title" class="font-mono text-label text-mute uppercase" data-reveal>{page.overview.title}</h2>
+        <p class="mt-6 max-w-[60ch] text-lead text-bone" data-reveal>{page.overview.body}</p>
+        <h3 class="mt-12 font-mono text-label text-mute uppercase" data-reveal>{labels.differentiators}</h3>
+        <ul class="mt-5 flex flex-col gap-3">
+          {page.differentiators.map((d) => (
+            <li class="flex gap-3 text-bone" data-reveal>
+              <Icon name="check" class="mt-1 size-5 shrink-0 text-signal" />
+              {d}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <aside class="flex flex-col gap-8 rounded-3xl border border-line p-8 lg:col-span-4 lg:col-start-9" data-reveal>
+        <div>
+          <h2 class="font-mono text-label text-signal uppercase">{labels.companyData}</h2>
+          <dl class="mt-5 flex flex-col gap-3 text-sm">
+            {page.companyData.map((row) => (
+              <div class="flex flex-col gap-0.5">
+                <dt class="text-mute">{row.label}</dt>
+                <dd class="font-mono text-bone">{row.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <div>
+          <h2 class="font-mono text-label text-signal uppercase">{labels.naics}</h2>
+          <ul class="mt-4 flex flex-col gap-2 text-sm">
+            {page.naics.map((n) => (
+              <li><span class="font-mono text-bone">{n.code}</span> <span class="text-mute">{n.name}</span></li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-mono text-label text-signal uppercase">{labels.nigp}</h2>
+          <ul class="mt-4 flex flex-col gap-2 text-sm">
+            {page.nigp.map((n) => (
+              <li><span class="font-mono text-bone">{n.code}</span> <span class="text-mute">{n.name}</span></li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="competencies-title">
+    <div class="shell py-24 md:py-28">
+      <h2 id="competencies-title" class="font-display text-title font-bold text-bone" data-split>{labels.competencies}</h2>
+      <ol class="mt-14 grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        {page.competencies.map((c, i) => (
+          <li class="flex flex-col gap-4 border-t border-line-strong pt-6" data-reveal>
+            <span class="font-mono text-label text-signal">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="font-display text-[clamp(1.375rem,1.8vw,1.75rem)] leading-[1.1] font-bold tracking-[-0.02em] text-bone">{c.title}</h3>
+            <p class="max-w-[40ch] text-mute">{c.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="past-title">
+    <div class="shell py-24 md:py-28">
+      <h2 id="past-title" class="font-display text-title font-bold text-bone" data-split>{labels.pastPerformance}</h2>
+      <p class="mt-6 max-w-[60ch] text-mute" data-reveal>{page.pastPerformanceNote}</p>
+      <ul class="mt-10">
+        {page.pastPerformance.map((p) => (
+          <li class="grid grid-cols-1 gap-3 border-b border-line py-8 md:grid-cols-12 md:gap-10" data-reveal>
+            <h3 class="font-display text-[clamp(1.25rem,1.6vw,1.5rem)] leading-[1.15] font-bold text-bone md:col-span-5">{p.client}</h3>
+            <p class="max-w-[64ch] text-mute md:col-span-7">{p.work}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="border-t border-line" aria-labelledby="contracting-title">
+    <div class="shell grid grid-cols-1 gap-12 py-24 md:py-28 lg:grid-cols-12 lg:gap-10">
+      <div class="lg:col-span-6">
+        <h2 id="contracting-title" class="font-mono text-label text-mute uppercase" data-reveal>{page.contracting.title}</h2>
+        <ul class="mt-6 flex flex-col gap-3">
+          {page.contracting.items.map((item) => (
+            <li class="flex gap-3 text-lead text-bone" data-reveal>
+              <Icon name="check" class="mt-1.5 size-5 shrink-0 text-signal" />
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a href="/services/starter-engagements" class="mt-8 inline-flex items-center gap-2 text-bone underline decoration-signal underline-offset-4 hover:text-signal" data-reveal>
+          See the fixed-price starter engagements <Icon name="arrow-right" class="size-4" />
+        </a>
+      </div>
+      <div class="rounded-3xl border border-line p-8 lg:col-span-5 lg:col-start-8" data-reveal>
+        <h2 class="font-mono text-label text-signal uppercase">{contact.title}</h2>
+        <p class="mt-5 font-display text-subtitle font-bold text-bone">
+          {contact.name}
+          <span class="block text-lead font-normal text-mute">{contact.role}, {site.name}</span>
+        </p>
+        <ul class="mt-6 flex flex-col gap-2 text-bone">
+          <li><a href={`mailto:${contact.email}`} class="underline decoration-signal underline-offset-4 hover:text-signal">{contact.email}</a></li>
+          <li><a href={contact.phone.href} class="underline decoration-signal underline-offset-4 hover:text-signal">{contact.phone.label}</a></li>
+          <li class="text-mute">{contact.website}</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <Cta />
+</Layout>

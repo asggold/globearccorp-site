@@ -6,10 +6,37 @@ import Values from '@/components/about/values.astro';
 import Cta from '@/components/shared/cta.astro';
 import { aboutPage as page } from '@/data/pages';
 import Layout from '@/layouts/layout.astro';
+import { founder, site } from '@/data/site';
 import { pageTitle } from '@/utils/generate-meta-data';
+
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': `${site.url}/about#alan-goldstein`,
+  name: founder.name,
+  url: `${site.url}/about`,
+  image: `${site.url}${founder.image}`,
+  jobTitle: 'Founder and President',
+  worksFor: { '@type': 'ProfessionalService', name: site.name, url: site.url },
+  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Virginia Commonwealth University' },
+  hasCredential: founder.credentials.map((name) => ({ '@type': 'EducationalOccupationalCredential', name })),
+  knowsAbout: [
+    'Business Process Management',
+    'Process Modeling',
+    'BPMN',
+    'Enterprise Architecture',
+    'Application Portfolio Rationalization',
+    'Automation and AI Readiness',
+    'Lean Six Sigma',
+    'IT Service Management',
+  ],
+  homeLocation: { '@type': 'Place', name: 'Richmond, Virginia' },
+  sameAs: [founder.linkedin],
+};
 ---
 
-<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description} breadcrumbs={[{ name: 'About' }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(person)} />
   <AboutHero />
   <Timeline />
   <Values />

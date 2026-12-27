@@ -1,6 +1,7 @@
 ---
 order: 11
 title: "High-Value Reports for Rationalization and M&A in Enterprise Architecture"
+seoTitle: "5 EA Reports for Application Rationalization and M&A"
 excerpt: "Five reports that help you avoid integration surprises, lower costs and make faster, better decisions during rationalization and M&A."
 category: Enterprise Architecture
 readTime: 3 min read

@@ -1,6 +1,7 @@
 ---
 order: 17
 title: "Rethinking Business Processes: Integrating Risks and Controls"
+seoTitle: "How to Build Risks and Controls into Your Processes"
 excerpt: "How mapping risks and controls inside each process reduces surprises and makes your operations more resilient to change."
 category: Risk Management
 readTime: 1 min read

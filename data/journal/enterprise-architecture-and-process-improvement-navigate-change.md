@@ -1,6 +1,7 @@
 ---
 order: 12
 title: "Leveraging Enterprise Architecture and Process Improvement to Navigate Change"
+seoTitle: "Cut Costs Without Layoffs: EA and Process Improvement"
 excerpt: "Before cutting headcount, learn how process and architecture insight can lower costs without hurting productivity or resilience."
 category: Enterprise Architecture
 readTime: 1 min read

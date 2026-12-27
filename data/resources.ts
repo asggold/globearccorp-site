@@ -22,7 +22,7 @@ export const whitePaper = {
   meta: {
     title: 'Free White Paper: Is Your Process Ready for AI and Automation?',
     description:
-      'Free white paper from GlobeArc Corp: find out which processes are ready for AI and automation, what to fix first, and how to put your automation budget where it will pay off.',
+      'Free white paper: find out which processes are ready for AI and automation, what to fix first, and how to put your automation budget where it will pay off.',
   },
   hero: {
     lines: ['Is your process', 'ready for AI?'],
@@ -90,7 +90,7 @@ export const serviceDeskChecklist = {
   meta: {
     title: 'Free Checklist: Service Desk Process Consolidation',
     description:
-      'Free checklist from GlobeArc Corp: five phases and 29 steps to consolidate service desk processes, cut non-value-add work and resolve issues faster with one way of working.',
+      'Free checklist: five phases and 29 steps to consolidate service desk processes, cut non-value-add work and resolve issues faster with one way of working.',
   },
   hero: {
     lines: ['One way', 'of working.'],

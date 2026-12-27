@@ -1,6 +1,8 @@
 ---
 order: 0
 title: "What Does an Application Rationalization Assessment Cost? (And What Should It Include?)"
+seoTitle: "Application Rationalization Assessment: Cost and Scope"
+seoDescription: "An application rationalization assessment usually takes 2 to 8 weeks. How to estimate the cost, what it should include and how to get more for less."
 excerpt: "A focused application rationalization assessment usually takes 2 to 8 weeks. Here is how to estimate the cost, what it should include and how to get more value for less."
 category: Enterprise Architecture
 readTime: 6 min read
@@ -11,7 +13,7 @@ author:
   role: Founder, GlobeArc Corp
   image: /images/author-globearc.png
 relatedLabel: "See what is included in a fixed-price Application Rationalization Assessment"
-relatedHref: "/services/starter-engagements#application-rationalization-assessment"
+relatedHref: "/services/starter-engagements/application-rationalization-assessment"
 ---
 
 *Cover photo: a herd of zebras at Lewa Wildlife Conservancy in Kenya. From a distance they all look alike. Up close, each one is different, just like the applications in your portfolio.*
@@ -77,7 +79,7 @@ Whatever you pay, make sure you get these. If a proposal does not mention them, 
 
 ## What we charge, for transparency
 
-Since this article is about price, here is ours. The GlobeArc Corp [Application Rationalization Assessment](/services/starter-engagements#application-rationalization-assessment) is a fixed $24,000 for up to 150 applications over 4 weeks, about 15 consulting days of senior time. It includes everything in the list above. Whether you work with us or someone else, the questions in this article will help you compare proposals on equal terms.
+Since this article is about price, here is ours. The GlobeArc Corp [Application Rationalization Assessment](/services/starter-engagements/application-rationalization-assessment) is a fixed $24,000 for up to 150 applications over 4 weeks, about 15 consulting days of senior time. It includes everything in the list above. Whether you work with us or someone else, the questions in this article will help you compare proposals on equal terms.
 
 What has been the hardest part of getting a clear view of your application portfolio? I would like to hear what you have run into.
 

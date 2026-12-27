@@ -19,7 +19,7 @@ const schema = {
     '@type': 'Offer',
     price: pk.priceValue,
     priceCurrency: 'USD',
-    url: `${site.url}${page.href}/#${pk.slug}`,
+    url: `${site.url}${page.href}/${pk.slug}`,
     itemOffered: {
       '@type': 'Service',
       name: pk.name,
@@ -31,7 +31,7 @@ const schema = {
 };
 ---
 
-<Layout title={pageTitle(page.meta.title)} description={page.meta.description}>
+<Layout title={pageTitle(page.meta.title)} description={page.meta.description} breadcrumbs={[{ name: 'Services', href: '/services' }, { name: 'Starter engagements' }]}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   <PageHero lines={page.hero.lines} intro={page.hero.intro} accent={1} />
 
@@ -41,7 +41,7 @@ const schema = {
         packages.map((pk) => (
           <li data-reveal>
             <a
-              href={`#${pk.slug}`}
+              href={`${page.href}/${pk.slug}`}
               class="group flex h-full flex-col gap-5 rounded-3xl border border-line bg-ink-2 p-6 transition-colors duration-500 hover:border-signal md:p-8"
             >
               <h2 class="font-display text-subtitle font-bold text-bone">{pk.name}</h2>
@@ -185,6 +185,10 @@ const schema = {
               <p class="text-mute" data-reveal>
                 <span class="font-semibold text-bone">{L.scope}:</span> {pk.scope}
               </p>
+              <a href={`${page.href}/${pk.slug}`} class="inline-flex items-center gap-2 self-start text-bone underline decoration-signal underline-offset-4 hover:text-signal" data-reveal>
+                Full details and FAQs: {pk.name}
+                <Icon name="arrow-right" class="size-4" />
+              </a>
               <a
                 href={site.cta.primary.href}
                 class="inline-flex items-center gap-3 self-start rounded-full bg-signal px-6 py-3 font-medium text-ink transition-transform duration-500 hover:-translate-y-0.5"

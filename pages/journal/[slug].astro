@@ -37,7 +37,7 @@ const article = {
 };
 ---
 
-<Layout title={pageTitle(post.data.title)} description={post.data.excerpt} image={`/og/journal/${post.id}.jpg`}>
+<Layout title={pageTitle(post.data.seoTitle ?? post.data.title)} description={post.data.seoDescription ?? post.data.excerpt} image={`/og/journal/${post.id}.jpg`} breadcrumbs={[{ name: 'Journal', href: '/journal' }, { name: post.data.title }]}>
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />

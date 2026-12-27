@@ -1,6 +1,7 @@
 ---
 order: 6
 title: "Nobody Talks About This: The Real Bottlenecks in Digital Transformation"
+seoTitle: "The Hidden Bottlenecks in Digital Transformation"
 excerpt: "The hidden bottlenecks that stall digital transformation, from messy data to change fatigue, and how to clear them before they cost you."
 category: Digital Transformation
 readTime: 1 min read

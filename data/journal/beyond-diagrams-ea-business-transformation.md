@@ -1,6 +1,7 @@
 ---
 order: 1
 title: "Beyond Diagrams: How Enterprise and Business Architecture Drive Real Business Transformation"
+seoTitle: "How Business Architecture Drives Transformation"
 excerpt: "See how to turn enterprise and business architecture from static diagrams into a practice that links strategy to execution and keeps delivering value."
 category: Enterprise Architecture
 readTime: 1 min read

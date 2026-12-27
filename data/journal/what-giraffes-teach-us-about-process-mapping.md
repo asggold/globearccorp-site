@@ -1,6 +1,7 @@
 ---
 order: 8
 title: "See the Whole Picture: What Giraffes Teach Us About Process Mapping"
+seoTitle: "End-to-End Process Modeling: See the Whole Picture"
 excerpt: "How process mapping gives you a giraffe’s-eye view to spot problems and opportunities early, even if you are not a process expert."
 category: Process Improvement
 travelCredit: true

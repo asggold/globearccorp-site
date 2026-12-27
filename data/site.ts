@@ -5,9 +5,9 @@ export const site: SiteConfig = {
   name: 'GlobeArc Corp',
   legalName: 'GlobeArc Corp',
   url: 'https://www.globearccorp.com',
-  title: 'Business Process and Enterprise Architecture Consulting in Richmond, VA | GlobeArc Corp',
+  title: 'BPM & Enterprise Architecture Consulting, Richmond VA | GlobeArc Corp',
   description:
-    'GlobeArc Corp is a Richmond, Virginia consulting and advisory firm for business process management, enterprise architecture, operations analysis and M&A integration support.',
+    'Richmond, Virginia consulting firm for process modeling, business process management, enterprise architecture and automation readiness. Remote across the US.',
   email: 'info@globearccorp.com',
   phone: { label: '(804) 241-9793', href: 'tel:+18042419793' },
   hours: '8am to 6pm, Monday through Friday',
@@ -28,6 +28,8 @@ export const founder = {
   name: 'Alan Goldstein',
   role: 'Founder, GlobeArc Corp',
   credentials: ['Six Sigma Black Belt', 'ITIL'],
+  linkedin: 'https://www.linkedin.com/in/asggold/',
+  image: '/images/alan-goldstein-headshot.jpg',
 };
 
 export const travelPartner = {

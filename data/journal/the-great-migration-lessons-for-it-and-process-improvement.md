@@ -1,6 +1,7 @@
 ---
 order: 15
 title: "The Great Migration: Lessons for IT and Process Improvement"
+seoTitle: "See the Whole Landscape Before Chasing IT Trends"
 excerpt: "Lessons from Kenya’s Great Migration on seeing the full landscape before you follow the latest IT trend, so you avoid costly missteps."
 category: Risk Management
 travelCredit: true

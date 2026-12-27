@@ -21,9 +21,9 @@ export const services: Service[] = [
     title: 'Business Process Management',
     short:
       'Cut delays, rework and risk by mapping and improving your end-to-end processes, with controls built into the process itself.',
-    metaTitle: 'Business Process Management Consulting in Richmond, VA',
+    metaTitle: 'BPM Consulting and Process Modeling, Richmond VA',
     metaDescription:
-      'Business process management (BPM) consulting from GlobeArc Corp: process mapping, process improvement, risk and control mapping, and process documentation that prepares you for automation and AI.',
+      'BPM consulting in Richmond, VA and remote: process modeling, process improvement, risks and controls, and documentation that gets processes ready for automation.',
     heroLines: ['Business process', 'management.'],
     intro:
       'We help you map how work really gets done, end to end, then remove what slows it down and redesign it with the people who run it every day. Seeing the whole process is where faster, lower-cost and lower-risk work starts, and building it with your people is what makes the gains stick.',
@@ -37,7 +37,7 @@ export const services: Service[] = [
     ],
     includes: [
       {
-        title: 'Process discovery and mapping',
+        title: 'Process discovery and modeling',
         body: 'A shared, accurate picture of how work gets done today, built with the teams who do it and detailed enough to support real decisions.',
       },
       {
@@ -66,7 +66,7 @@ export const services: Service[] = [
         a: 'BPM is the discipline of documenting, analyzing, improving and governing the way work flows across an organization. It looks at the whole process from start to finish, across teams and systems, rather than one department at a time.',
       },
       {
-        q: 'How long does a process mapping and improvement engagement take?',
+        q: 'How long does a process modeling and improvement engagement take?',
         a: 'It depends on scope. Mapping and improving a single end-to-end process typically takes a few weeks, while a broader program across several processes is planned in phases. We agree on scope and timeline before any work starts.',
       },
       {
@@ -84,9 +84,9 @@ export const services: Service[] = [
     title: 'Enterprise Architecture Alignment',
     short:
       'Make every technology dollar count by connecting strategy to the capabilities, applications and data that deliver it.',
-    metaTitle: 'Enterprise Architecture Consulting in Richmond, VA',
+    metaTitle: 'Enterprise Architecture Consulting, Richmond VA',
     metaDescription:
-      'Enterprise architecture consulting from GlobeArc Corp: business capability mapping, application portfolio rationalization, and architecture reporting for mergers, acquisitions and transformation.',
+      'Enterprise architecture consulting in Richmond, VA and remote: capability mapping, application rationalization and architecture views for M&A and transformation.',
     heroLines: ['Enterprise', 'architecture.'],
     intro:
       'We help you build an architecture practice that answers real business questions, from which applications to retire to how two companies should come together. The result is less spent on overlapping technology and more on what moves your strategy.',
@@ -147,9 +147,9 @@ export const services: Service[] = [
     title: 'Business and Operations Analysis',
     short:
       'Find where time and money really go, remove bottlenecks and duplicated effort, and know the size of the prize before you invest.',
-    metaTitle: 'Business and Operations Analysis Consulting in Richmond, VA',
+    metaTitle: 'Operations Analysis Consulting, Richmond VA',
     metaDescription:
-      'Business and operations analysis from GlobeArc Corp: process heatmaps, value stream analysis, RACI models and process consolidation across teams, regions and business units.',
+      'Operations analysis in Richmond, VA and remote: process heatmaps, value streams, RACI models and process consolidation across teams, regions and units.',
     heroLines: ['Business and', 'operations analysis.'],
     intro:
       'We analyze your operations with the data you already have and the people who know the work, so you know where the time and money actually go before you restructure, reorganize or buy new tools, and where the biggest savings and gains are.',
@@ -210,9 +210,9 @@ export const services: Service[] = [
     title: 'Management and Strategic Consulting',
     short:
       'Turn strategy into results your teams own, with improvement that keeps paying off after the project ends.',
-    metaTitle: 'Management and Strategic Consulting in Richmond, VA',
+    metaTitle: 'Management and Strategy Consulting, Richmond VA',
     metaDescription:
-      'Management and strategic consulting from GlobeArc Corp: strategy deployment, objectives and measures, governance, continuous improvement programs and process improvement training.',
+      'Management consulting in Richmond, VA and remote: strategy deployment, objectives and measures, governance, continuous improvement and Six Sigma training.',
     heroLines: ['Management and', 'strategic consulting.'],
     intro:
       'Strategy only pays off when it reaches the work. We help leaders cascade objectives into measures teams can own, set up the governance to keep them on track, and build the skills to keep improving long after we leave.',
@@ -289,7 +289,7 @@ export const engagements = {
       body: 'Integrate faster and avoid paying twice, with capability, application and process analysis for mergers, acquisitions, divestitures and portfolio cleanup.',
     },
     {
-      title: 'Process mapping and documentation',
+      title: 'Process modeling and documentation',
       body: 'Consistent work and safer changes, from current process documentation your teams, auditors and automation projects can rely on.',
     },
     {
@@ -305,9 +305,9 @@ export const engagements = {
 
 export const servicesPage = {
   meta: {
-    title: 'Consulting Services',
+    title: 'Process and Architecture Consulting Services',
     description:
-      'Business process management, enterprise architecture, operations analysis and strategic consulting from GlobeArc Corp in Richmond, Virginia.',
+      'Business process management, enterprise architecture, operations analysis and strategy consulting from GlobeArc Corp, Richmond, VA and remote across the US.',
   },
   hero: {
     lines: ['Consulting', 'services.'],

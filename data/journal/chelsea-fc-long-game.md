@@ -1,6 +1,7 @@
 ---
 order: 3
 title: "Chelsea FC’s Long Game: Why Sustainable Success Starts with the Right Process"
+seoTitle: "Sustainable Process Improvement: Lessons from Chelsea"
 excerpt: "Why lasting results come from building the right systems and processes instead of quick fixes, and what that means for your organization."
 category: Leadership
 travelCredit: true

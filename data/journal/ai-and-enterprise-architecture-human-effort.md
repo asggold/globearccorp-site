@@ -1,6 +1,7 @@
 ---
 order: 7
 title: "AI and Enterprise Architecture: Why Human Effort Still Powers Your EA Foundation"
+seoTitle: "AI in Enterprise Architecture: Why People Still Matter"
 excerpt: "Learn why getting your architecture data in shape comes first, and how to make AI pay off in your EA practice once it is."
 category: AI in Practice
 readTime: 2 min read

@@ -18,6 +18,11 @@ export interface StarterPackage {
   scope: string;
   proof: { label: string; text: string; href: string; linkLabel: string };
   services: string[]; // service slugs this package is a natural first step for
+  // Standalone page (/services/starter-engagements/<slug>)
+  seoTitle: string;
+  seoDescription: string;
+  related: { label: string; href: string }[];
+  faqs?: { q: string; a: string }[];
 }
 
 export const starterPackages: StarterPackage[] = [
@@ -57,6 +62,17 @@ export const starterPackages: StarterPackage[] = [
       linkLabel: 'Read the case study',
     },
     services: ['business-process-management', 'business-operations-analysis'],
+    seoTitle: 'AI and Automation Readiness Assessment',
+    seoDescription: 'A fixed-price, 3-week automation readiness assessment that scores up to 30 processes and shows which to automate now and which to fix first.',
+    related: [
+      { label: 'Is this process ready to automate? 6 questions to ask', href: '/journal/is-this-process-ready-to-automate' },
+      { label: 'Process documentation for AI and automation readiness', href: '/journal/process-documentation-for-ai-and-automation' },
+      { label: 'Free white paper: Is your process ready for AI and automation?', href: '/resources/ai-readiness-white-paper' },
+    ],
+    faqs: [
+      { q: 'What makes a process ready to automate?', a: 'A process is ready when it is stable, runs often enough to pay back the build, follows clear rules, has reliable data, has manageable exceptions and has a clear owner. The review scores each candidate on those factors with the people who run the work.' },
+      { q: 'What if a process is not ready?', a: 'It goes on the "fix first" list with the specific gaps to close, such as missing documentation, unclear ownership or poor data, so you know exactly what it would take to automate it later.' },
+    ],
   },
   {
     slug: 'current-state-foundation-sprint',
@@ -73,7 +89,7 @@ export const starterPackages: StarterPackage[] = [
     steps: [
       { label: 'Week 1', text: 'Agree on scope and gather what already exists: org charts, process documents, application lists and strategy goals.' },
       { label: 'Week 2', text: 'Build the capability map and value streams with your subject matter experts.' },
-      { label: 'Week 3', text: 'Map the key processes and RACI, and connect them to the capabilities and applications they rely on.' },
+      { label: 'Week 3', text: 'Model the key processes and RACI, and connect them to the capabilities and applications they rely on.' },
       { label: 'Week 4', text: 'Review gaps, overlaps and quick wins with leadership, and hand over the model.' },
     ],
     deliverables: [
@@ -95,6 +111,17 @@ export const starterPackages: StarterPackage[] = [
       linkLabel: 'Read the case study',
     },
     services: ['enterprise-architecture', 'management-strategic-consulting', 'business-process-management'],
+    seoTitle: 'Current-State Process and Capability Modeling',
+    seoDescription: 'A fixed-price, 4-week sprint that models your capabilities, value streams, key processes and RACI before a tool selection or transformation.',
+    related: [
+      { label: 'Current-state process modeling: why a clear picture of today lets you change fast', href: '/journal/current-state-process-modeling' },
+      { label: 'End-to-end process modeling: see the whole picture', href: '/journal/what-giraffes-teach-us-about-process-mapping' },
+      { label: 'BPMN process standards case study', href: '/case-studies/process-modeling-standards-financial-services' },
+    ],
+    faqs: [
+      { q: 'Why model the current state before choosing a tool?', a: 'A tool gets configured around whatever picture of the business you give it. Starting from a shared, accurate model of capabilities, processes, systems and roles means decisions rest on facts and the new tool starts with clean content.' },
+      { q: 'What is the difference between a process map and a process model?', a: 'A map shows the steps. A model also connects each process to the capabilities, applications, data and people it depends on, so you can see what a change will touch before you make it.' },
+    ],
   },
   {
     slug: 'service-desk-consolidation-assessment',
@@ -110,7 +137,7 @@ export const starterPackages: StarterPackage[] = [
       'Shared service desks supporting several clients, sites or teams drift into many versions of the same process. Agents keep separate procedures, issues get handled differently depending on who called, and service levels cannot be compared.',
     steps: [
       { label: 'Week 1', text: 'Inventory every process variant and pull 3 to 6 months of ticket data as a baseline.' },
-      { label: 'Week 2', text: 'Map the variants side by side with the people who run them, and label every step Value Add, Business Value Add or Non-Value Add.' },
+      { label: 'Week 2', text: 'Model the variants side by side with the people who run them, and label every step Value Add, Business Value Add or Non-Value Add.' },
       { label: 'Week 3', text: 'Design the target set of standard processes and a phased rollout plan.' },
     ],
     deliverables: [
@@ -132,6 +159,16 @@ export const starterPackages: StarterPackage[] = [
       linkLabel: 'Read the case study',
     },
     services: ['business-operations-analysis', 'business-process-management'],
+    seoTitle: 'Service Desk Process Consolidation Assessment',
+    seoDescription: 'A fixed-price, 3-week assessment that compares up to 10 service desk process variants and designs one standard way of working.',
+    related: [
+      { label: 'Free checklist: Service desk process consolidation', href: '/resources/service-desk-consolidation-checklist' },
+      { label: 'Help desk process consolidation case study', href: '/case-studies/help-desk-process-consolidation' },
+    ],
+    faqs: [
+      { q: 'Which service desks is this for?', a: 'Any shared desk running several versions of the same process: IT service desks supporting multiple clients or sites, facilities help desks, HR service centers and customer support teams.' },
+      { q: 'Do we need ticket data?', a: 'Three to six months of ticket data gives the baseline for volumes, resolution times and service levels by variant. If data is limited, we work from what you have and note the gaps.' },
+    ],
   },
   {
     slug: 'application-rationalization-assessment',
@@ -170,6 +207,16 @@ export const starterPackages: StarterPackage[] = [
       linkLabel: 'See our case studies',
     },
     services: ['enterprise-architecture', 'management-strategic-consulting'],
+    seoTitle: 'Application Rationalization Assessment',
+    seoDescription: 'A fixed-price, 4-week application rationalization assessment for up to 150 applications, mapped to capabilities with a disposition for each.',
+    related: [
+      { label: 'What does an application rationalization assessment cost?', href: '/journal/application-rationalization-assessment-cost' },
+      { label: '5 EA reports for application rationalization and M&A', href: '/journal/high-value-reports-for-rationalization-and-ma' },
+    ],
+    faqs: [
+      { q: 'What does each disposition mean?', a: 'Tolerate keeps an application as it is, invest puts more into it, migrate moves its users and data to another application, and eliminate retires it. Each recommendation comes with the business value and technical fit scores behind it.' },
+      { q: 'Do we need a clean application inventory to start?', a: 'No. We start from the systems and spreadsheets you already have and build the inventory, costs and owners as part of the first week.' },
+    ],
   },
 ];
 
@@ -186,9 +233,9 @@ export const starterPage = {
   href: '/services/starter-engagements',
   pdf: '/downloads/starter-engagements/GlobeArc-Corp-Starter-Engagements.pdf',
   meta: {
-    title: 'Starter Engagements: Fixed-Scope, Fixed-Price Consulting',
+    title: 'Fixed-Price Process and EA Consulting Packages',
     description:
-      'Four fixed-price, 3 to 4 week consulting engagements from GlobeArc Corp in Richmond, Virginia: automation readiness, current-state foundation, service desk consolidation and application rationalization.',
+      'Four fixed-price, 3 to 4 week engagements: automation readiness review, current-state process modeling, service desk consolidation and application rationalization.',
   },
   hero: {
     lines: ['Starter', 'engagements.'],

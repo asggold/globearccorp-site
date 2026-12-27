@@ -1,6 +1,7 @@
 ---
 order: 14
 title: "Breaking Down Barriers: How BPM and EA Together Fuel Real Transformation"
+seoTitle: "BPM and Enterprise Architecture: Better Together"
 excerpt: "How pairing BPM with enterprise architecture gives you both the blueprint and the engine to turn transformation plans into results."
 category: Digital Transformation
 readTime: 1 min read

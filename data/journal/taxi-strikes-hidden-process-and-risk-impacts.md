@@ -1,6 +1,7 @@
 ---
 order: 5
 title: "What Taxi Strikes in Italy and Greece Taught Me About Hidden Process and Risk Impacts"
+seoTitle: "Hidden Process Risks: Lessons from Taxi Strikes"
 excerpt: "How to spot the hidden second and third level impacts of a disruption before they cost you, using lessons from taxi strikes in Italy and Greece."
 category: Risk Management
 travelCredit: true

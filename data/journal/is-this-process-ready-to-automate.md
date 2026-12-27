@@ -1,6 +1,7 @@
 ---
 order: -1
 title: "Is This Process Ready to Automate? 6 Questions to Ask Before You Build"
+seoTitle: "Is This Process Ready to Automate? 6 Questions"
 excerpt: "Most processes on an automation wish list are not ready yet. Six questions, and a 30-minute conversation with the people who run the work, show which ones are."
 category: AI in Practice
 readTime: 5 min read
@@ -87,6 +88,6 @@ Pick five processes from your automation wish list. For each one, sit down with 
 
 If you want to go further, our free white paper, [*Is Your Process Ready for AI and Automation?*](/resources/ai-readiness-white-paper), includes a 10-question foundation checklist and a scorecard for deciding what to automate first.
 
-For transparency: when organizations want an outside view across a whole business area, the GlobeArc Corp [Automation Readiness Review](/services/starter-engagements#automation-readiness-review) does this for up to 30 processes in 3 weeks, at a fixed $19,500. You get a readiness scorecard, a ranked shortlist with the reasons, a "fix first" list and a short roadmap for leadership.
+For transparency: when organizations want an outside view across a whole business area, the GlobeArc Corp [Automation Readiness Review](/services/starter-engagements/automation-readiness-review) does this for up to 30 processes in 3 weeks, at a fixed $19,500. You get a readiness scorecard, a ranked shortlist with the reasons, a "fix first" list and a short roadmap for leadership.
 
 Which of the six questions trips up your processes most often? I would like to hear what you have run into.

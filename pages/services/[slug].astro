@@ -11,6 +11,7 @@ import { caseStudiesFor } from '@/data/cases';
 import { servicesPage, services, type Service } from '@/data/services';
 import { site } from '@/data/site';
 import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
 import { getPosts } from '@/utils/collections';
 
 export function getStaticPaths() {
@@ -49,7 +50,7 @@ const faqSchema = {
 };
 ---
 
-<Layout title={`${service.metaTitle} | ${site.name}`} description={service.metaDescription}>
+<Layout title={pageTitle(service.metaTitle)} description={service.metaDescription} breadcrumbs={[{ name: 'Services', href: '/services' }, { name: service.title }]}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <PageHero lines={service.heroLines} intro={service.intro} />
@@ -128,7 +129,7 @@ const faqSchema = {
             {starterFor(service.slug).map((pk) => (
               <li data-reveal>
                 <a
-                  href={`${starterPage.href}#${pk.slug}`}
+                  href={`${starterPage.href}/${pk.slug}`}
                   class="group flex h-full items-center justify-between gap-6 rounded-2xl border border-line bg-ink-2 p-5 transition-colors duration-500 hover:border-signal"
                 >
                   <span>

@@ -1,6 +1,7 @@
 ---
 order: 13
 title: "The Lion’s Roar: What Drives Real Change in Business Processes and Architecture?"
+seoTitle: "What Drives Real Change in Processes and Architecture"
 excerpt: "What a lion’s roar on safari teaches about the clarity, leadership and adaptability that drive real change in processes and architecture."
 category: Leadership
 travelCredit: true

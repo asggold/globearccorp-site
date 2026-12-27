@@ -2,9 +2,9 @@ import { site } from '@/data/site';
 
 export const journalPage = {
   meta: {
-    title: 'Journal',
+    title: 'Process and Enterprise Architecture Articles',
     description:
-      'Articles from GlobeArc Corp, a Richmond, Virginia consulting firm, on business process management, enterprise architecture, risk and controls, and making AI and automation work.',
+      'Practical articles on business process management, process modeling, enterprise architecture and AI readiness, from 25 years of consulting work.',
   },
   hero: {
     lines: ['Notes on process,', 'architecture', 'and change.'],
@@ -17,9 +17,9 @@ export const journalPage = {
 
 export const aboutPage = {
   meta: {
-    title: 'About',
+    title: 'About Alan Goldstein, BPM and EA Consultant',
     description:
-      'Meet Alan Goldstein, founder of GlobeArc Corp: about 25 years of business process improvement and enterprise architecture consulting, Six Sigma Black Belt and ITIL certified, based near Richmond, Virginia.',
+      'Alan Goldstein founded GlobeArc Corp after about 25 years of process improvement and enterprise architecture work. Six Sigma Black Belt, ITIL, Richmond, VA.',
   },
   hero: {
     lines: ['Process first.', 'Then the tools.'],
@@ -47,7 +47,7 @@ export const aboutPage = {
 
 export const consultationPage = {
   meta: {
-    title: 'Request a consultation',
+    title: 'Request a Consultation',
     description:
       'Request a consultation with GlobeArc Corp in Richmond, Virginia about business process management, enterprise architecture or operations analysis.',
   },

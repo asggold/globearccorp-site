@@ -17,9 +17,11 @@ interface Props {
   image?: string;
   preloader?: boolean;
   noindex?: boolean;
+  // Optional breadcrumb trail for search results, e.g. [{ name: 'Services', href: '/services' }, { name: 'BPM' }]
+  breadcrumbs?: { name: string; href?: string }[];
 }
 
-const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, image, preloader = false, noindex = false } = Astro.props;
+const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, image, preloader = false, noindex = false, breadcrumbs } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const ogImage = new URL(`${base}${image ?? '/images/og-image.jpg'}`, Astro.site);
@@ -47,7 +49,10 @@ const organization = {
   ],
   founder: {
     '@type': 'Person',
+    '@id': `${site.url}/about#alan-goldstein`,
     name: founder.name,
+    url: `${site.url}/about`,
+    sameAs: [founder.linkedin],
     jobTitle: 'Founder',
     description: `Business process and enterprise architecture consultant. ${founder.credentials.join(' and ')} certified.`,
   },
@@ -61,10 +66,26 @@ const organization = {
     'Process Improvement',
     'Lean Six Sigma',
     'Risk and Controls',
+    'Process Modeling',
+    'BPMN',
+    'Automation Readiness',
+    'IT Service Management',
   ],
   hasMap: site.googleProfile,
   sameAs: [...site.socials.map((social) => social.href), site.googleProfile],
 };
+const breadcrumbSchema = breadcrumbs?.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [{ name: 'Home', href: '/' }, ...breadcrumbs].map((crumb, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: crumb.name,
+        item: new URL(crumb.href ?? Astro.url.pathname, Astro.site).href,
+      })),
+    }
+  : undefined;
 ---
 
 <!doctype html>
@@ -95,6 +116,7 @@ const organization = {
     <meta name="twitter:image" content={ogImage} />
     <meta name="generator" content={Astro.generator} />
     <script type="application/ld+json" set:html={JSON.stringify(organization)} />
+    {breadcrumbSchema && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
     <style is:inline set:html={accentVars}></style>
     <Font cssVariable="--font-display-face" preload />
     <Font cssVariable="--font-body-face" preload />

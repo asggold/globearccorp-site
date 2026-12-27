@@ -20,6 +20,7 @@ export const routeLabels: Record<string, string> = {
   '/journal': 'Journal',
   '/about': 'About',
   '/speaking': 'Speaking',
+  '/capability-statement': 'Capability statement',
   '/book-a-call': 'Contact',
   '/request-consultation': 'Contact',
 };

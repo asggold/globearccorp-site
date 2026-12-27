@@ -1,6 +1,7 @@
 ---
 order: 2
 title: "Lessons from the Penn State White Out: What Coordinated Team Effort Teaches Us About Business Success"
+seoTitle: "Cross-Team Coordination: Lessons from a Packed Stadium"
 excerpt: "What a packed stadium moving in sync teaches about coordination, shared commitment and turning a vision into results."
 category: Leadership
 readTime: 1 min read

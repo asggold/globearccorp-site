@@ -1,6 +1,7 @@
 ---
 order: 10
 title: "Elevating Airport Operations: Unleashing Value with BPM and Enterprise Architecture"
+seoTitle: "BPM and Enterprise Architecture for Airport Operations"
 excerpt: "How BPM and enterprise architecture help balance safety, compliance and efficiency, with ideas you can apply to any complex operation."
 category: Enterprise Architecture
 readTime: 1 min read

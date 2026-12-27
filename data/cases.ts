@@ -25,9 +25,9 @@ export const caseStudies: CaseStudy[] = [
     client: 'A global biopharmaceutical company',
     industry: 'life-sciences',
     title: 'Putting automation spend where it pays off',
-    metaTitle: 'Automation and AI Readiness Case Study: Global Biopharmaceutical Company',
+    metaTitle: 'Automation Readiness Case Study: Biopharma',
     metaDescription:
-      'How an automation readiness review of 250+ processes at a global biopharmaceutical company found the ~10 worth automating, prevented wasted builds and gave leadership a defensible AI and automation roadmap.',
+      'How a readiness review of 250+ processes at a global biopharmaceutical company found the 10 ready to automate first and avoided costly builds on the rest.',
     heroLines: ['Automation spend', 'that pays off.'],
     valueHeadline:
       'A readiness review of more than 250 processes found the roughly 10 worth automating, kept money and effort off the rest, and gave leadership a clear, defensible answer on where AI and automation would pay off.',
@@ -62,9 +62,9 @@ export const caseStudies: CaseStudy[] = [
     client: 'A federal flight test organization',
     industry: 'public-sector',
     title: 'More test flights from the same resources',
-    metaTitle: 'Flight Test Process Improvement Case Study: Federal Flight Test Organization',
+    metaTitle: 'Flight Test Process Improvement Case Study',
     metaDescription:
-      'How standardized flight test planning processes helped a federal flight test organization cover every test requirement with the aircraft, ranges and crews it already had, in two award-winning projects.',
+      'How standard flight test planning processes let a federal flight test organization fit more test flights into each cycle with the same aircraft and crews.',
     heroLines: ['More test flights,', 'same resources.'],
     valueHeadline:
       'Test units covered every requirement in the best way with the resources they already had, fitting more weapons testing and flight hours into each cycle. Both enterprise projects were recognized with a command-level team award.',
@@ -98,9 +98,9 @@ export const caseStudies: CaseStudy[] = [
     client: 'A Fortune 500 financial services and insurance company',
     industry: 'financial-services',
     title: 'Process standards the company now runs itself',
-    metaTitle: 'BPMN Process Standards and Training Case Study: Financial Services and Insurance',
+    metaTitle: 'BPMN Standards and Training Case Study: Insurance',
     metaDescription:
-      'How BPMN modeling standards and training at a Fortune 500 financial services and insurance company made processes consistent and easy to find, sped up documentation and became an internal program.',
+      'How BPMN modeling standards and training at a Fortune 500 insurer made processes consistent and easy to find, then became an internal program.',
     heroLines: ['Process standards', 'that last.'],
     valueHeadline:
       'BPMN standards and training made processes consistent and easy to find for everyone involved, made documentation faster, and became a program the company now runs on its own.',
@@ -133,9 +133,9 @@ export const caseStudies: CaseStudy[] = [
     client: 'A global facilities services provider',
     industry: 'manufacturing',
     title: 'Faster incident resolution with one way of working',
-    metaTitle: 'Help Desk Process Standardization Case Study: Global Facilities Services Provider',
+    metaTitle: 'Help Desk Process Consolidation Case Study',
     metaDescription:
-      'How merging 24+ client-specific help desk processes into 2 to 3 global processes sped up incident resolution, simplified agent training and lowered the cost of running a global call center.',
+      'How merging 24+ client-specific help desk processes into 2 to 3 global ones sped up incident resolution and lowered the cost of a global call center.',
     heroLines: ['Faster incident', 'resolution.'],
     valueHeadline:
       'Merging more than 24 client-specific help desk processes into 2 to 3 global processes got issues resolved faster, simplified agent training and lowered the cost of running the call center.',
@@ -168,9 +168,9 @@ export const caseStudies: CaseStudy[] = [
     client: 'A global manufacturer',
     industry: 'manufacturing',
     title: 'Three business lines, one value stream',
-    metaTitle: 'Value Stream Alignment Case Study: Global Manufacturer',
+    metaTitle: 'Value Stream Alignment Case Study: Manufacturing',
     metaDescription:
-      'How aligning medical, shipping container and mobile chip manufacturing into one value stream cut costs, removed duplicate work and let a global manufacturer change production quickly during COVID.',
+      'How one value stream across three manufacturing lines cut costs, removed duplicate work and let a global manufacturer switch production fast during COVID.',
     heroLines: ['Three business lines,', 'one value stream.'],
     valueHeadline:
       'Bringing three business lines into one value stream cut costs, removed duplicate work and let the company switch production quickly when COVID required it.',
@@ -204,9 +204,9 @@ export const caseStudies: CaseStudy[] = [
 
 export const caseStudiesPage = {
   meta: {
-    title: 'Case Studies',
+    title: 'BPM and Enterprise Architecture Case Studies',
     description:
-      'Business process and enterprise architecture consulting case studies from GlobeArc Corp: the value delivered for life sciences, federal, financial services and manufacturing organizations.',
+      'Process and enterprise architecture case studies: automation readiness, flight test planning, BPMN standards, help desk consolidation and value streams.',
   },
   hero: {
     lines: ['Case', 'studies.'],

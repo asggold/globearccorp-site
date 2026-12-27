@@ -1,6 +1,8 @@
 ---
 order: -2
 title: "Current-State Process Modeling: Why a Clear Picture of Today Lets You Change Fast"
+seoTitle: "Current-State Process Modeling: Why It Speeds Change"
+seoDescription: "What a good current-state process model includes, how long it should take and why documenting how work runs today lets you change fast when you need to."
 excerpt: "Documenting how your organization works today is not paperwork for a future project. It is what lets you change quickly when you have to. Here is what a good current-state model includes, how long it should take and what you should have at the end."
 category: Process Improvement
 readTime: 5 min read
@@ -70,6 +72,6 @@ If current-state work is stretching into months, the scope is usually too wide o
 
 Pick one business unit and one decision coming up in the next six months: a tool choice, a reorganization or an automation program. Gather what already exists, such as org charts, procedure documents and application lists. Then spend a few focused sessions with the people who run the most important processes and capture how the work really happens. Even a small, connected model will change the quality of the decisions that follow.
 
-For transparency: when organizations want help getting there quickly, the GlobeArc Corp [Current-State Foundation Sprint](/services/starter-engagements#current-state-foundation-sprint) builds a capability map, up to five value streams and up to eight key processes with RACI for one business unit in four weeks, at a fixed $25,000.
+For transparency: when organizations want help getting there quickly, the GlobeArc Corp [Current-State Foundation Sprint](/services/starter-engagements/current-state-foundation-sprint) builds a capability map, up to five value streams and up to eight key processes with RACI for one business unit in four weeks, at a fixed $25,000.
 
 What change is your organization facing in the next year, and how clearly can you see how the work runs today?

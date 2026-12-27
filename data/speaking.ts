@@ -2,9 +2,9 @@ import { founder, site } from '@/data/site';
 
 export const speakingPage = {
   meta: {
-    title: 'Speaking and Press',
+    title: 'Speaking and Press: Alan Goldstein on BPM and AI',
     description:
-      'Talks, webinars, programs and press featuring Alan Goldstein, founder of GlobeArc Corp, on AI-assisted business process management, process readiness for AI and enterprise architecture.',
+      'Talks, webinars and press with Alan Goldstein, founder of GlobeArc Corp, on AI-assisted business process management, AI readiness and enterprise architecture.',
   },
   hero: {
     lines: ['Speaking', 'and press.'],

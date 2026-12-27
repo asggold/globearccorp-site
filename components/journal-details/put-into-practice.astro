@@ -26,7 +26,7 @@ const pkg = starter ? starterPackages.find((p) => p.slug === starter) : undefine
       {pkg && (
         <p class="!mb-0 !mt-5 text-mute">
           Want help applying this?{' '}
-          <a href={`${starterPage.href}#${pkg.slug}`} class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">
+          <a href={`${starterPage.href}/${pkg.slug}`} class="text-bone underline decoration-signal underline-offset-4 hover:text-signal">
             {pkg.name}
           </a>{' '}
           is a {pkg.duration.replace(' weeks', '-week')}, {pkg.price} fixed-price starter engagement.

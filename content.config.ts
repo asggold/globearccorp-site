@@ -6,6 +6,9 @@ const journal = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './data/journal' }),
   schema: z.object({
     title: z.string(),
+    // Optional title and description for search results. The page heading keeps `title`.
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     excerpt: z.string(),
     category: z.string(),
     order: z.number(),

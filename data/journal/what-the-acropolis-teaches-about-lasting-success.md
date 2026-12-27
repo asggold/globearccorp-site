@@ -1,6 +1,7 @@
 ---
 order: 4
 title: "What the Acropolis Can Teach Us About Building Lasting Success"
+seoTitle: "Building Processes That Last: Lessons from the Acropolis"
 excerpt: "What the Acropolis teaches about building processes that last: strong foundations and steady upkeep that keep paying off."
 category: Process Improvement
 travelCredit: true

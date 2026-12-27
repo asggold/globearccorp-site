@@ -11,6 +11,7 @@ import { industries } from '@/data/industries';
 import { services } from '@/data/services';
 import { founder, site } from '@/data/site';
 import Layout from '@/layouts/layout.astro';
+import { pageTitle } from '@/utils/generate-meta-data';
 
 export function getStaticPaths() {
   return caseStudies.map((item) => ({ params: { slug: item.slug }, props: { item } }));
@@ -36,7 +37,7 @@ const schema = {
 };
 ---
 
-<Layout title={`${item.metaTitle} | ${site.name}`} description={item.metaDescription} image={item.image}>
+<Layout title={pageTitle(item.metaTitle)} description={item.metaDescription} image={item.image} breadcrumbs={[{ name: 'Case studies', href: '/case-studies' }, { name: item.metaTitle }]}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
   <PageHero lines={item.heroLines} accent={item.heroLines.length - 1}>
     <div class="md:col-span-6 md:col-start-7 lg:col-span-5 lg:col-start-8" data-intro>

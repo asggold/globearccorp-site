@@ -34,7 +34,7 @@ export const industries: Industry[] = [
     value: 'Deliver more of the mission with the people, assets and budget you already have.',
     body: 'Government organizations rarely get more resources, so the gains have to come from how the work is done. We help you see the whole process, cover every requirement efficiently, and build the skills to keep improving after we leave.',
     helpWith: [
-      'Mission process mapping and standardization across units',
+      'Mission process modeling and standardization across units',
       'Better use of limited assets such as aircraft, ranges, equipment and crews',
       'Lean Six Sigma programs and Black Belt training',
       'Capability and application views to guide modernization',
@@ -112,9 +112,9 @@ export const roles: Role[] = [
 
 export const whoWeHelpPage = {
   meta: {
-    title: 'Who We Help',
+    title: 'Industries: Life Sciences, Federal, Insurance',
     description:
-      'GlobeArc Corp helps life sciences, federal and public sector, financial services and manufacturing organizations get more value from their processes, architecture and automation.',
+      'Process and enterprise architecture consulting for life sciences, federal and public sector, financial services, insurance and manufacturing organizations.',
   },
   hero: {
     lines: ['Who we', 'help.'],
