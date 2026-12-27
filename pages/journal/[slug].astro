@@ -7,15 +7,15 @@ import RelatedPosts from '@/components/journal-details/related-posts.astro';
 import Cta from '@/components/shared/cta.astro';
 import WhitePaperCallout from '@/components/shared/white-paper-callout.astro';
 import Layout from '@/layouts/layout.astro';
-import { getPosts, type Post } from '@/utils/collections';
+import { getPosts, publishedOn, relatedPosts, type Post } from '@/utils/collections';
 import { founder, site } from '@/data/site';
 import { pageTitle } from '@/utils/generate-meta-data';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
-  return posts.map((post, i) => ({
+  return posts.map((post) => ({
     params: { slug: post.id },
-    props: { post, related: [posts[(i + 1) % posts.length], posts[(i + 2) % posts.length]] },
+    props: { post, related: relatedPosts(post, posts) },
   }));
 }
 
@@ -32,12 +32,21 @@ const article = {
   description: post.data.excerpt,
   articleSection: post.data.category,
   image: new URL(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/og/journal/${post.id}.jpg`, Astro.site).href,
-  author: { '@type': 'Person', name: founder.name, jobTitle: 'Founder' },
+  mainEntityOfPage: `${site.url}/journal/${post.id}`,
+  ...(publishedOn(post) && { datePublished: publishedOn(post)!.toISOString() }),
+  author: {
+    '@type': 'Person',
+    '@id': `${site.url}/about#alan-goldstein`,
+    name: founder.name,
+    url: `${site.url}/about`,
+    jobTitle: 'Founder',
+    sameAs: [founder.linkedin],
+  },
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
 };
 ---
 
-<Layout title={pageTitle(post.data.seoTitle ?? post.data.title)} description={post.data.seoDescription ?? post.data.excerpt} image={`/og/journal/${post.id}.jpg`} breadcrumbs={[{ name: 'Journal', href: '/journal' }, { name: post.data.title }]}>
+<Layout type="article" title={pageTitle(post.data.seoTitle ?? post.data.title)} description={post.data.seoDescription ?? post.data.excerpt} image={`/og/journal/${post.id}.jpg`} breadcrumbs={[{ name: 'Journal', href: '/journal' }, { name: post.data.title }]}>
   <script type="application/ld+json" set:html={JSON.stringify(article)} />
   <PostHeader post={post} />
   <PostBody post={post} />

@@ -1,3 +1,7 @@
+import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { AstroIntegration } from 'astro';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig, fontProviders } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
@@ -8,6 +12,27 @@ import { booking } from './data/booking';
 // asggold.github.io/globearccorp-site, the deploy workflow sets SITE_URL and SITE_BASE.
 const siteUrl = process.env.SITE_URL || 'https://www.globearccorp.com';
 const base = process.env.SITE_BASE || '/';
+
+// GitHub Pages redirects /about to /about/. This adds the slash to internal links (and our own URLs in
+// structured data and llms.txt) after each build, so every link goes straight to the final address.
+const directLinks = (): AstroIntegration => ({
+  name: 'direct-links',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      const root = fileURLToPath(dir);
+      const own = siteUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      for (const file of await readdir(root, { recursive: true })) {
+        if (!file.endsWith('.html') && !/(llms\.txt|rss\.xml)$/.test(file)) continue;
+        const path = join(root, file);
+        const text = await readFile(path, 'utf8');
+        const next = text
+          .replace(/(<a\b[^>]*?\shref=")(\/[\w\-/]*[\w-])(?=["#?])/g, '$1$2/')
+          .replace(new RegExp(`(${own}/[\\w\\-/]*[\\w-])(?=["#)<])`, 'g'), '$1/');
+        if (next !== text) await writeFile(path, next);
+      }
+    },
+  },
+});
 
 export default defineConfig({
   site: siteUrl,
@@ -24,6 +49,7 @@ export default defineConfig({
         (booking.live || !page.includes(booking.href)) &&
         (whitePaper.live || !page.includes(whitePaper.href)),
     }),
+    directLinks(),
   ],
   // Old Google Sites addresses, so existing links and search results still work.
   redirects: {

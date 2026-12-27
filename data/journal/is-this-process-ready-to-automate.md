@@ -15,6 +15,7 @@ starter: "automation-readiness-review"
 relatedLabel: "Read the case study: 250+ processes reviewed, about 10 ready to automate"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 travelCredit: true
+published: 2026-12-16T12:00:00-05:00
 ---
 
 *Cover photo: a drawbridge in Amsterdam at sunset. Nothing goes through until the bridge is ready and the light turns green. A process deserves the same check before you automate it.*

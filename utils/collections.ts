@@ -6,3 +6,12 @@ export const getPosts = async () =>
   );
 
 export type Post = CollectionEntry<'journal'>;
+
+export const publishedOn = (post: Post) => post.data.publishAt ?? post.data.published;
+
+// Two posts to read next: same topic first, then the newest of the rest.
+export const relatedPosts = (post: Post, posts: Post[]) => {
+  const others = posts.filter((p) => p.id !== post.id);
+  const same = others.filter((p) => p.data.category === post.data.category);
+  return [...same, ...others.filter((p) => !same.includes(p))].slice(0, 2);
+};

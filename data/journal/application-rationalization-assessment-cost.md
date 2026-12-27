@@ -14,6 +14,7 @@ author:
   image: /images/author-globearc.png
 relatedLabel: "See what is included in a fixed-price Application Rationalization Assessment"
 relatedHref: "/services/starter-engagements/application-rationalization-assessment"
+published: 2026-12-09T12:00:00-05:00
 ---
 
 *Cover photo: a herd of zebras at Lewa Wildlife Conservancy in Kenya. From a distance they all look alike. Up close, each one is different, just like the applications in your portfolio.*

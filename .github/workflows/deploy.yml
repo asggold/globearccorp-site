@@ -62,7 +62,6 @@ jobs:
   indexnow:
     runs-on: ubuntu-latest
     needs: deploy
-    if: github.event_name != 'schedule'
     continue-on-error: true
     steps:
       - name: Checkout repository
@@ -70,6 +69,15 @@ jobs:
       - name: Submit page list to IndexNow
         run: |
           if [ ! -f public/CNAME ]; then echo "Preview build, skipping."; exit 0; fi
+          # Scheduled daily runs only submit when a journal post went live in the last 24 hours.
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            NEW=0; NOW=$(date +%s)
+            for d in $(sed -n 's/^publishAt: *//p' data/journal/*.md); do
+              AGE=$(( NOW - $(date -d "$d" +%s) ))
+              if [ "$AGE" -ge 0 ] && [ "$AGE" -lt 86400 ]; then NEW=1; fi
+            done
+            if [ "$NEW" = 0 ]; then echo "No new post today, skipping."; exit 0; fi
+          fi
           HOST=www.globearccorp.com
           KEY=fc63a801eb1329c0a91fb3284f70a793
           sleep 60  # give GitHub Pages a moment to publish the new files

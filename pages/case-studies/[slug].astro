@@ -31,7 +31,7 @@ const schema = {
   '@type': 'Article',
   headline: item.title,
   description: item.metaDescription,
-  author: { '@type': 'Person', name: founder.name },
+  author: { '@type': 'Person', '@id': `${site.url}/about#alan-goldstein`, name: founder.name, url: `${site.url}/about` },
   publisher: { '@type': 'Organization', name: site.name, url: site.url },
   about: usedServices.map((s) => s.title),
 };

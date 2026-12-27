@@ -17,11 +17,12 @@ interface Props {
   image?: string;
   preloader?: boolean;
   noindex?: boolean;
+  type?: 'website' | 'article';
   // Optional breadcrumb trail for search results, e.g. [{ name: 'Services', href: '/services' }, { name: 'BPM' }]
   breadcrumbs?: { name: string; href?: string }[];
 }
 
-const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, image, preloader = false, noindex = false, breadcrumbs } = Astro.props;
+const { title = DEFAULT_TITLE, description = DEFAULT_DESCRIPTION, image, preloader = false, noindex = false, type = 'website', breadcrumbs } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const ogImage = new URL(`${base}${image ?? '/images/og-image.jpg'}`, Astro.site);
@@ -102,7 +103,8 @@ const breadcrumbSchema = breadcrumbs?.length
     <link rel="icon" href={`${base}/favicon-192.png`} type="image/png" sizes="192x192" />
     <link rel="icon" href={`${base}/favicon-48.png`} type="image/png" sizes="48x48" />
     <link rel="apple-touch-icon" href={`${base}/apple-touch-icon.png`} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} Journal`} href={`${base}/rss.xml`} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:url" content={canonical} />
     <meta property="og:title" content={title} />
