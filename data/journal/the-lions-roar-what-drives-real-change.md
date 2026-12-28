@@ -14,6 +14,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "Turn strategy into results your teams own"
 relatedHref: "/services/management-strategic-consulting"
+published: 2025-08-07T12:00:00-04:00
 ---
 
 <figure class="prose-video">

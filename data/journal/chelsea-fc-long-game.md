@@ -14,6 +14,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "See how a global manufacturer built one value stream that cut costs and adapted fast during COVID"
 relatedHref: "/case-studies/manufacturing-value-stream-alignment"
+published: 2025-09-25T12:00:00-04:00
 ---
 
 When Chelsea FC’s new ownership group took over just a few years ago, they inherited a club with an incredible history but also real challenges. The transition could have stalled momentum, but instead the organization doubled down on building for the future by investing in young talent, reshaping leadership, and committing to long-term strategy rather than chasing short-term fixes.

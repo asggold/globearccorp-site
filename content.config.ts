@@ -17,7 +17,7 @@ const journal = defineCollection({
     // Optional go-live time. The post stays out of the site until a build runs after this time
     // (the deploy workflow rebuilds every morning), e.g. 2026-12-21T06:00:00-05:00.
     publishAt: z.coerce.date().optional(),
-    // Date first published on this site, for posts without publishAt. Leave out when the date is not known.
+    // Date first published (on LinkedIn for the 2025 posts), for posts without publishAt. Leave out when the date is not known.
     published: z.coerce.date().optional(),
     relatedLabel: z.string().optional(),
     relatedHref: z.string().optional(),

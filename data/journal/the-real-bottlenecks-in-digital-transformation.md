@@ -14,6 +14,7 @@ author:
 relatedLabel: "Get the free white paper on knowing what is ready before you spend"
 relatedHref: "/resources/ai-readiness-white-paper"
 starter: "automation-readiness-review"
+published: 2025-09-02T12:00:00-04:00
 ---
 
 Everyone is talking about new technologies, AI, and automation but few discuss the real challenges stalling progress. Most digital transformation efforts slow down not because of software, but because of the “hidden bottlenecks” nobody wants to address.

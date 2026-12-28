@@ -14,6 +14,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "Find the hidden costs in your operations before a disruption does"
 relatedHref: "/services/business-operations-analysis"
+published: 2025-09-10T12:00:00-04:00
 ---
 
 Traveling through Italy and Greece recently, the well publicized taxi and transportation strikes immediately highlight some obvious disruptions. Things like long waits, canceled rides, and frustrated travelers quickly come to mind. However, as I navigated these cities, I realized the true impact of these strikes goes deeper and mirrors challenges many organizations face with hidden process risks and overlooked dependencies.

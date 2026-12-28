@@ -14,6 +14,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "See how a 6-month review standard keeps processes current"
 relatedHref: "/case-studies/process-modeling-standards-financial-services"
+published: 2025-09-17T12:00:00-04:00
 ---
 
 Standing at the foot of the Acropolis in Greece, it’s impossible not to be inspired by its sheer scale and durability. These ancient structures have endured wars, disasters, and endless change for over two millennia and not by accident, but through careful planning, ongoing maintenance, and adaptability.

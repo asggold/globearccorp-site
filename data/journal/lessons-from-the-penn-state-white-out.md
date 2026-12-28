@@ -13,6 +13,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "See how strategy reaches the work when every team knows its part"
 relatedHref: "/services/management-strategic-consulting"
+published: 2025-10-01T12:00:00-04:00
 ---
 
 The Penn State White Out is more than just a football game, it’s a masterclass in coordination, shared commitment, and branding. Although the output of the game itself was not what I was hoping for, the day from ESPN’s College Game Day to the Penn State White Out was amazing. The sea of fans dressed head-to-toe in white, the white pom-poms, and the white fireworks, creates an atmosphere unlike any other, a visual symbol of unity designed to intimidate opponents and energize the home team.

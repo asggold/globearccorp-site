@@ -13,6 +13,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "Explore risk and control mapping inside your own processes"
 relatedHref: "/services/business-process-management"
+published: 2025-07-08T12:00:00-04:00
 ---
 
 After 25 years of working with organizations to review and improve their business processes, one pattern stands out: many companies treat risk management and process design as separate disciplines. While most organizations have systems to flag and manage risks, and build complex process maps with decision gateways, these efforts often focus only on today’s known challenges.

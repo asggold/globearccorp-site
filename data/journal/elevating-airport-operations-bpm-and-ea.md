@@ -13,6 +13,7 @@ author:
   image: /images/author-alan.jpg
 relatedLabel: "See how a federal flight test organization fit more test flights into every cycle"
 relatedHref: "/case-studies/federal-flight-test-planning"
+published: 2025-08-18T12:00:00-04:00
 ---
 
 With air travel back on the rise, airports are under even more pressure to optimize operations and deliver seamless passenger experiences in a fast-changing world.

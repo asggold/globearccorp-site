@@ -14,6 +14,7 @@ author:
 relatedLabel: "Explore how process management makes work faster, cheaper and lower risk"
 relatedHref: "/services/business-process-management"
 starter: "current-state-foundation-sprint"
+published: 2025-08-05T12:00:00-04:00
 ---
 
 In today’s hyper-competitive business environment, incremental change isn’t enough. Lasting transformation demands both a blueprint and an execution engine. That’s where the worlds of Business Process Management (BPM) and Enterprise Architecture (EA) converge.

@@ -14,6 +14,7 @@ author:
 relatedLabel: "See where AI and automation were worth the investment in a 250+ process review"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 starter: "automation-readiness-review"
+published: 2025-07-14T12:00:00-04:00
 ---
 
 In today’s tech landscape, “AI-enabled” has become the feature du jour across enterprise tools. Yet beneath the marketing hype, a critical question emerges: Are these AI capabilities genuinely adding value to your workflow, or simply checking a box on a feature list?

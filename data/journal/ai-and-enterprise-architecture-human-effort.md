@@ -14,6 +14,7 @@ author:
 relatedLabel: "See how a readiness review kept automation spend on the processes that pay off"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 starter: "current-state-foundation-sprint"
+published: 2025-08-28T12:00:00-04:00
 ---
 
 With all the discussions around companies pushing everything towards AI, we need to realize there is no real “easy button” for using AI to get your company’s architecture into your Enterprise Architecture (EA) tool. AI tools are transforming EA by helping with analysis, planning, and generating reports once your architecture data is ready, but the real work starts much earlier when getting the information into your EA tool in the first place.
