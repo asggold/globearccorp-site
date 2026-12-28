@@ -11,7 +11,7 @@ coverAlt: "New York City's lit streets and neighborhoods seen from a plane windo
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 starter: "current-state-foundation-sprint"
 relatedLabel: "Read the case study: three business lines, one value stream"
 relatedHref: "/case-studies/manufacturing-value-stream-alignment"

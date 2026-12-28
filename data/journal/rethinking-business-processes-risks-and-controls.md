@@ -10,7 +10,7 @@ coverAlt: "Illustration of a process flow with risk warnings and a control shiel
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Explore risk and control mapping inside your own processes"
 relatedHref: "/services/business-process-management"
 ---

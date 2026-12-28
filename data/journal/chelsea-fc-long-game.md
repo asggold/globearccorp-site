@@ -11,7 +11,7 @@ coverAlt: "Alan Goldstein at a Chelsea FC match at Stamford Bridge"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how a global manufacturer built one value stream that cut costs and adapted fast during COVID"
 relatedHref: "/case-studies/manufacturing-value-stream-alignment"
 ---

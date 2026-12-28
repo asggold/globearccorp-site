@@ -11,7 +11,7 @@ coverAlt: "Alan Goldstein in front of the Parthenon on the Acropolis in Athens"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how a 6-month review standard keeps processes current"
 relatedHref: "/case-studies/process-modeling-standards-financial-services"
 ---

@@ -10,7 +10,7 @@ coverAlt: "Infographic on optimizing airport operations with BPM and enterprise 
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how a federal flight test organization fit more test flights into every cycle"
 relatedHref: "/case-studies/federal-flight-test-planning"
 ---

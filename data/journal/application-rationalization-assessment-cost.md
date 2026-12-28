@@ -11,7 +11,7 @@ coverAlt: "A herd of zebras grazing at Lewa Wildlife Conservancy in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See what is included in a fixed-price Application Rationalization Assessment"
 relatedHref: "/services/starter-engagements/application-rationalization-assessment"
 published: 2026-12-09T12:00:00-05:00

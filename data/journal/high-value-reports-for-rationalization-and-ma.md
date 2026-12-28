@@ -10,7 +10,7 @@ coverAlt: "Infographic of M&A benefits: cost optimization, risk reduction, syner
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how enterprise architecture supports faster, lower-risk integrations"
 relatedHref: "/services/enterprise-architecture"
 starter: "application-rationalization-assessment"

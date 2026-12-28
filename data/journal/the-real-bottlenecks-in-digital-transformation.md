@@ -10,7 +10,7 @@ coverAlt: "A cheetah hidden in tall grass on safari"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Get the free white paper on knowing what is ready before you spend"
 relatedHref: "/resources/ai-readiness-white-paper"
 starter: "automation-readiness-review"

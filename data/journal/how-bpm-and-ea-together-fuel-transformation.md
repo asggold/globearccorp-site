@@ -10,7 +10,7 @@ coverAlt: "Infographic of BPM and EA gears driving cost savings, operational exc
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Explore how process management makes work faster, cheaper and lower risk"
 relatedHref: "/services/business-process-management"
 starter: "current-state-foundation-sprint"

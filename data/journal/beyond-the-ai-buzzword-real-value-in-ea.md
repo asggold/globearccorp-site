@@ -10,7 +10,7 @@ coverAlt: "Pie chart of where AI adds value in enterprise architecture"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See where AI and automation were worth the investment in a 250+ process review"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 starter: "automation-readiness-review"

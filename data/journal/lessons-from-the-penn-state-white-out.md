@@ -10,7 +10,7 @@ coverAlt: "Beaver Stadium filled with fans dressed in white for the Penn State W
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how strategy reaches the work when every team knows its part"
 relatedHref: "/services/management-strategic-consulting"
 ---

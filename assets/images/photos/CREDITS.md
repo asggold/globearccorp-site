@@ -14,3 +14,5 @@ Photos from Unsplash, used under the Unsplash License (free for commercial use, 
 | timeline-2016.jpg | https://unsplash.com/photos/woman-drawing-a-flowchart-on-a-whiteboard-46G4xEr122c |
 | timeline-2018.jpg | https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-in-a-room-nl_BzA2z6LE |
 | timeline-2025.jpg | https://unsplash.com/photos/bridge-over-water-near-city-buildings-during-night-time-dqgVnnRzPio |
+
+case-decision-table.jpg is an original GlobeArc Corp illustration with example values, not client data.

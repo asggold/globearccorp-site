@@ -10,7 +10,7 @@ coverAlt: "Infographic comparing process improvement with layoffs as cost strate
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Find where time and money really go before you restructure"
 relatedHref: "/services/business-operations-analysis"
 starter: "current-state-foundation-sprint"

@@ -11,7 +11,7 @@ coverAlt: "Yellow road signs in Luxembourg pointing toward Vianden, Echternach, 
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 starter: "current-state-foundation-sprint"
 relatedLabel: "Read the case study: faster incident resolution with one way of working"
 relatedHref: "/case-studies/help-desk-process-consolidation"
@@ -57,7 +57,7 @@ Two of these factors are easy to underrate.
 
 **Variation.** At a global call center supporting facilities management for many client companies, agents were following 24 or more client-specific versions of the help desk process. Consolidating them into two or three global processes sped up incident resolution, let agents be trained once and made service levels comparable across clients. When the same work is done many different ways, standardizing it is often the fastest win on the list.
 
-**Key-person risk.** An insurance company I worked with made underwriting and coverage decisions on a complex, multi-tab spreadsheet. Only one team understood it, versions were emailed back and forth, and applicants waited while data was re-keyed. Moving those decision rules into an automated rules engine took about six months, kept the same decisions and made decisioning much faster, with fewer handoffs and no dependence on one team. Processes like that are a risk long before they are an improvement opportunity.
+**Key-person risk.** An insurance company I worked with made underwriting and coverage decisions on a complex, multi-tab spreadsheet. Only one team understood it, versions were emailed back and forth, and applicants waited while data was re-keyed. Moving those decision rules into an automated rules engine took about six months, kept the same decisions and made decisioning much faster, with fewer handoffs and no dependence on one team ([read the case study](/case-studies/insurance-underwriting-decision-automation)). Processes like that are a risk long before they are an improvement opportunity.
 
 ## 4. Pick two or three, not ten
 

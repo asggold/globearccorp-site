@@ -10,7 +10,7 @@ coverAlt: "Illustration of a person documenting architecture with a checklist an
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how a readiness review kept automation spend on the processes that pay off"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 starter: "current-state-foundation-sprint"

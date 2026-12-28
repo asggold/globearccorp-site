@@ -11,7 +11,7 @@ coverAlt: "A giraffe on the savannah in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how mapping 24+ help desk processes led to faster incident resolution"
 relatedHref: "/case-studies/help-desk-process-consolidation"
 starter: "service-desk-consolidation-assessment"

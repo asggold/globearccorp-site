@@ -86,7 +86,7 @@ export const caseStudies: CaseStudy[] = [
       'Standard processes reused across other units',
     ],
     approach: [
-      'Mapped the end-to-end flight test planning process with the teams who plan, engineer and fly the tests',
+      'Modeled the end-to-end flight test planning process with the teams who plan, engineer and fly the tests',
       'Found where handoffs, rework and scheduling gaps were costing flight time',
       'Designed standard processes that other units could adopt',
       'Led two enterprise implementation projects to put the new processes into everyday use',
@@ -129,6 +129,41 @@ export const caseStudies: CaseStudy[] = [
     services: ['business-process-management'],
   },
   {
+    slug: 'insurance-underwriting-decision-automation',
+    client: 'A U.S. insurance company',
+    industry: 'financial-services',
+    title: 'Faster underwriting decisions without the spreadsheet',
+    metaTitle: 'Underwriting Decision Automation Case Study',
+    metaDescription:
+      'How an insurer moved underwriting and coverage decisions out of a complex spreadsheet into DMN models and a rules engine, and gave applicants faster answers.',
+    heroLines: ['Faster decisions,', 'same rules.'],
+    valueHeadline:
+      'Moving underwriting and coverage rules out of a multi-tab spreadsheet and into an automated rules engine got applicants their decisions much faster, with fewer handoffs and no dependence on one team.',
+    image: '/images/photos/case-decision-table.jpg',
+    imageAlt: 'Illustration of a decision table that turns applicant details, risk factors and requested coverage into a coverage decision',
+    stats: [
+      { value: '~6 months', label: 'to move the decisions into the rules engine' },
+      { value: 'Same', label: 'decisions, made much faster' },
+    ],
+    challenge: [
+      'Several underwriting and coverage decisions, including whether to accept an applicant and what coverage values to offer, ran on one complex spreadsheet with many tabs. Applicants faced long delays while they waited for an answer.',
+      'Data was re-keyed by hand, versions were emailed back and forth, and errors crept in from time to time. Only one team knew how the spreadsheet worked, so every decision depended on them.',
+    ],
+    value: [
+      'Applicants got decisions much faster',
+      'The business kept the same decisions, so the way it accepted and covered risk did not change',
+      'Fewer handoffs between the application and the answer',
+      'No more dependence on the one team that knew how the spreadsheet worked',
+    ],
+    approach: [
+      'Reviewed the underwriting and coverage decision processes and found where the spreadsheet was causing the delays',
+      'Recommended separating the decision rules from the process and modeling them in DMN (Decision Model and Notation), the standard for documenting business decisions',
+      'Recommended running those models in an automated rules engine in place of the spreadsheet',
+      'The company made the change in about six months, keeping the same decisions',
+    ],
+    services: ['business-process-management', 'business-operations-analysis'],
+  },
+  {
     slug: 'help-desk-process-consolidation',
     client: 'A global facilities services provider',
     industry: 'manufacturing',
@@ -156,7 +191,7 @@ export const caseStudies: CaseStudy[] = [
       'Lower cost to run the call center',
     ],
     approach: [
-      'Mapped each client help desk process with the teams who ran them',
+      'Modeled each client help desk process with the teams who ran them',
       'Found the steps every client shared and the differences that actually mattered',
       'Designed 2 to 3 global processes aligned to ITIL incident and problem management',
       'Rolled the standard processes out to the agents and the reporting',
@@ -193,7 +228,7 @@ export const caseStudies: CaseStudy[] = [
       'Better visibility for leadership across all three lines',
     ],
     approach: [
-      'Mapped each business line’s value stream end to end',
+      'Modeled each business line’s value stream end to end',
       'Identified the shared steps, resources and roles across the three lines',
       'Designed a single value stream that kept what was unique to each line',
       'Aligned roles and handoffs to the new value stream',
@@ -206,7 +241,7 @@ export const caseStudiesPage = {
   meta: {
     title: 'BPM and Enterprise Architecture Case Studies',
     description:
-      'Process and enterprise architecture case studies: automation readiness, flight test planning, BPMN standards, help desk consolidation and value streams.',
+      'Process and enterprise architecture case studies: automation readiness, flight test planning, BPMN standards, underwriting decisions, help desks and value streams.',
   },
   hero: {
     lines: ['Case', 'studies.'],

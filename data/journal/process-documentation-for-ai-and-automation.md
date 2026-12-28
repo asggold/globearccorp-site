@@ -10,7 +10,7 @@ coverAlt: "A printed process flowchart with a pen"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how process standards made documentation faster and kept processes current"
 relatedHref: "/case-studies/process-modeling-standards-financial-services"
 starter: "automation-readiness-review"

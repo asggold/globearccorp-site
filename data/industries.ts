@@ -53,11 +53,13 @@ export const industries: Industry[] = [
     helpWith: [
       'Process modeling standards and training programs',
       'Risk and control mapping inside each process',
+      'Decision modeling (DMN) for underwriting, coverage and other rules-based decisions',
       'IT operations and incident management processes based on ITIL',
       'Application portfolio rationalization and M&A integration',
     ],
     experience: [
       'BPMN standards and training for a Fortune 500 financial services and insurance company',
+      'Underwriting and coverage decisions moved from a spreadsheet to an automated rules engine at a U.S. insurance company',
       'IT operations reengineering at a major U.S. bank that earned a company award',
     ],
     services: ['business-process-management', 'enterprise-architecture', 'management-strategic-consulting'],

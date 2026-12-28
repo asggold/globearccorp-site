@@ -11,7 +11,7 @@ coverAlt: "Wildebeest and zebras during the Great Migration in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "See how checking readiness first kept a company from automating the wrong things"
 relatedHref: "/case-studies/biopharma-automation-readiness"
 starter: "automation-readiness-review"

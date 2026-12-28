@@ -10,7 +10,7 @@ coverAlt: "A drawbridge over an Amsterdam canal at sunset, with red signal light
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 starter: "automation-readiness-review"
 relatedLabel: "Read the case study: 250+ processes reviewed, about 10 ready to automate"
 relatedHref: "/case-studies/biopharma-automation-readiness"

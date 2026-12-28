@@ -11,7 +11,7 @@ coverAlt: "A male lion roaring in tall grass in Kenya"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Turn strategy into results your teams own"
 relatedHref: "/services/management-strategic-consulting"
 ---

@@ -10,7 +10,7 @@ coverAlt: "GlobeArc Corp graphic connecting global reach, process optimization a
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Explore how enterprise architecture connects your strategy to execution"
 relatedHref: "/services/enterprise-architecture"
 starter: "current-state-foundation-sprint"

@@ -11,7 +11,7 @@ coverAlt: "Water taxis and a vaporetto on the Grand Canal in Venice"
 author:
   name: Alan Goldstein
   role: Founder, GlobeArc Corp
-  image: /images/author-globearc.png
+  image: /images/author-alan.jpg
 relatedLabel: "Find the hidden costs in your operations before a disruption does"
 relatedHref: "/services/business-operations-analysis"
 ---
